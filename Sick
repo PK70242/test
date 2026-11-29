@@ -5,6 +5,10 @@
 #EXTINF:-1, tamilrocket_Live.m3u
 https://raw.githubusercontent.com/pocket-tamil/m3u_source/refs/heads/main/live-events.m3u
 
+#EXTINF: -1 tvg-id="Cricbuzz" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/600_144.png" group-title="CRICKET", Cricbuzz
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/302020.ts
+
+
 #EXTINF:-1 tvg-id="willowsports" tvg-name="WILLOW SPORTS" tvg-logo="https://i.ibb.co/mV3bdZvn/images-3.png" group-title="CRICKET",WILLOW SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -16,15 +20,28 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 #EXTINF:-1 tvg-id="willowsports" tvg-name="WILLOW SPORTS" tvg-logo="https://i.ibb.co/mV3bdZvn/images-3.png" group-title="CRICKET",WILLOW SPORTS BKP2
 https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
 
+
+
+
+#EXTINF:-1 tvg-id="SONY SPORTS TEN 3 HD.in" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png" group-title="CRICKET",SONY SPORTS 3 Hindi HD
+https://sliv.tgaadi.workers.dev/ten3hd.m3u8
+
+#EXTINF:-1 tvg-name="STAR SPORTS 1 HINDI 4K*" tvg-logo=" group-title="CRICKET",Star Sports 1 Hindi HD
+https://streamhub.dhruvpatil681.workers.dev/1966.m3u8
+
+#EXTINF:-1 tvg-name="STAR SPORTS 2 HINDI 4K*" tvg-logo=" group-title="CRICKET",Star Sports 2 Hindi HD
+https://streamhub.dhruvpatil681.workers.dev/7614.m3u8
+
+
+
+#EXTINF:-1 tvg-id="foxcricket.in" tvg-logo="https://i.ibb.co/Qcy3Dcg/Od-KOXawp-400x400-modified.png" group-title="CRICKET",Fox Sports 501 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GR7E6CW6C7XSQL3R36FTRRWW/19146/index.m3u8
+
 #EXTINF:-1 tvg-id="skycricket" tvg-name="SKY CRICKET" tvg-logo="https://i.ibb.co/Q37mF9Ty/images-1.png" group-title="CRICKET",SKY CRICKET
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
 
-
 #EXTINF:-1 group-title="CRICKET" tvg-logo="https://i.imgur.com/RDRTfkg.png",SKY CRICKET2
 https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8%3Fs%3DESeK2qWTROnqUU-EqdtYBw%26e%3D2075227853%26scheme%3Dhttps
-
-#EXTINF: -1 tvg-id="Cricbuzz" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/600_144.png" group-title="CRICKET", Cricbuzz
-http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/302020.ts
 
 #EXTINF:-1 tvg-id="fancode1" tvg-name="FANCODE 1" tvg-logo="https://i.ibb.co/jvS7zkgW/images.png" group-title="CRICKET",FANCODE 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -39,9 +56,9 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
 
-#EXTINF:-1 tvg-id="foxcricket.in" tvg-logo="https://i.ibb.co/Qcy3Dcg/Od-KOXawp-400x400-modified.png" group-title="CRICKET",Fox Sports 501 HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GR7E6CW6C7XSQL3R36FTRRWW/19146/index.m3u8
 
+#EXTINF:-1 tvg-id="019de785-3962-77a1-8f50-c541bb5a02c7" tvg-name="T Sports HD" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg" group-title="Football, Bangla, Channels, Cricket, Sports",T Sports HD [PAID]
+https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
 
 #EXTINF:-1 tvg-name="Geo Super" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/V2.0/new/geo.jpg" group-title="CRICKET",Geo Super
 https://vt-ip.vodep39240327.workers.dev/1100.m3u8
@@ -51,6 +68,15 @@ https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102512&u=ee5437
 #EXTINF:-1 tvg-id="a3d48c46-7902-45e2-abf9-0fab60c4d117" tvg-name="A sports" tvg-logo="https://s3.aynaott.com/storage/64de30d2df9b2a888cb73f17614a9a8b" group-title="CRICKET",A2 sports
 https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102655&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=833b5dd42540ad3eaf690e4b371d5fec
 
+#EXTINF:-1 tvg-id="019de785-39bc-7bd5-b9e5-bab23ceba9ea" tvg-name="PTV Sports" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_5704c544bcbe25521134b299a0298be7_playmist_ptv_sports_400x400.jpg" group-title="Sports, Cricket, Channels, Football",T Sports
+https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-name="STAR SPORTS 1 ENGLISH 4K*" tvg-logo=" group-title="CRICKET",Star Sports 1 HD
 https://streamhub.dhruvpatil681.workers.dev/1088.m3u8
 
@@ -59,10 +85,6 @@ https://streamhub.dhruvpatil681.workers.dev/1966.m3u8
 
 #EXTINF:-1 tvg-name="STAR SPORTS 2 ENGLISH 4K*" tvg-logo=" group-title="CRICKET",Star Sports 2 HD
 https://streamhub.dhruvpatil681.workers.dev/1450.m3u8
-
-#EXTINF:-1 tvg-name="STAR SPORTS 2 HINDI 4K*" tvg-logo=" group-title="CRICKET",Star Sports 2 Hindi HD
-https://streamhub.dhruvpatil681.workers.dev/7614.m3u8
-
 
 #EXTINF:-1 tvg-name="STAR SPORTS SELECT 1 4K*" tvg-logo=" group-title="CRICKET",Star Sports Select 1 HD
 https://streamhub.dhruvpatil681.workers.dev/1451.m3u8
@@ -78,13 +100,10 @@ https://sliv.tgaadi.workers.dev/ten1hd.m3u8
 #EXTINF:-1 tvg-id="SONY SPORTS TEN 2 HD.in" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen2_HD_Logo_CLR.png" group-title="CRICKET",SONY SPORTS 2 HD
 https://sliv.tgaadi.workers.dev/ten2hd.m3u8
 
-
-#EXTINF:-1 tvg-id="SONY SPORTS TEN 3 HD.in" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png" group-title="CRICKET",SONY SPORTS 3 Hindi HD
-https://sliv.tgaadi.workers.dev/ten3hd.m3u8
-
-
 #EXTINF:-1 tvg-id="SONY SPORTS TEN 5 HD.in" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen5_HD_Logo_CLR.png" group-title="CRICKET",SONY SPORTS 5 HD
 https://sliv.tgaadi.workers.dev/sonysixhd.m3u8
+
+
 
 #EXTINF:-1 tvg-id="tntsports1" tvg-name="TNT SPORTS 1" tvg-logo="https://i.ibb.co/x8j2VVnJ/images-1.png" group-title="CRICKET",TNT SPORTS 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -118,6 +137,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+
 
 
 #EXTINF:-1 tvg-id="223" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-941-j5mhk5fc-v1/imageContent-941-j5mhk5fc-m1.png" group-title="CRICKET",DD Sports
@@ -219,7 +239,38 @@ https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809397.m3u8
 #EXTINF:-1 group-title="Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVFleoiAWTHl91Vrv_BFgX6b45aKyrus86umMdCbXJ8E_6UG4DrFY0DKw&s=10",PTV SPORTS HD
 https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809398.m3u8
 
+#EXTINF:-1 tvg-id="DDSports.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports",DD Sports (1080p)
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 
+#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports",DD Sports HD (1080p)
+https://cdn.pishow.tv/ott/live/1161/master.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002E9LQS.png?lock=720x540" group-title="Sports",Eurosport (720p)
+https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8
+
+#EXTINF:-1 tvg-id="FoxSports.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Sports",Fox Sports (1080p)
+http://138.59.227.20:8000/play/a085/index.m3u8
+
+#EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-logo="https://i.imgur.com/O9BapV9.png" group-title="Sports",Fox Sports 1 (720p)
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+
+#EXTINF:-1 tvg-id="FoxSports2.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Sports",Fox Sports 2 (United States) (720p)
+https://tvsen7.aynascope.net/foxsports2/index.m3u8
+
+#EXTINF:-1 tvg-id="Kabaddi24x7.in@SD" tvg-logo="https://papaji.freetvindia.com/media/kabaddi_24x7.png" group-title="Sports",Kabaddi 24x7 (720p)
+https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
+
+#EXTINF:-1 tvg-id="PKSports.pk@SD" tvg-logo="https://i.imgur.com/qtbSnrY.png" group-title="Sports",PK Sports (720p)
+https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="StarSports2Telugu.in@HD" tvg-logo="https://i.imgur.com/m7DvvqF.png" group-title="Sports",Star Sports 2 Telugu HD (576p)
+https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8
+
+#EXTINF:-1 tvg-id="Willow.us@SD" tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png" group-title="Sports",Willow (720p)
+http://tvsen5.aynascope.net/willowhd/index.m3u8
+
+#EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports",Willow Sports (1080p)
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
 
 
 
