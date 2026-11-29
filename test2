@@ -1,4 +1,1442 @@
 #EXTM3U
 
-#EXTINF:-1 group-title="[LIVE] BDIX ♛" tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/ra2x_pQBrjBfS2_RWG9l/posters/795170c2-ec78-457e-9fa0-54a23d23361c.webp",[BD] Sony Ten Cricket
-https://bldcmprod-cdn.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8
+#Playlist: Larzo
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lakewood-plaza-turbo/images/0/0a/HBO_Max_logo.png" group-title="H B O - اتش بي او ▶",HBO TOP TEN
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192728.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lakewood-plaza-turbo/images/0/0a/HBO_Max_logo.png" group-title="H B O - اتش بي او ▶",HBO NOW MOVIES
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192729.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lakewood-plaza-turbo/images/0/0a/HBO_Max_logo.png" group-title="H B O - اتش بي او ▶",HBO ACTION
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192730.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lakewood-plaza-turbo/images/0/0a/HBO_Max_logo.png" group-title="H B O - اتش بي او ▶",HBO History
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192731.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lakewood-plaza-turbo/images/0/0a/HBO_Max_logo.png" group-title="H B O - اتش بي او ▶",HBO CRIME
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192732.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lakewood-plaza-turbo/images/0/0a/HBO_Max_logo.png" group-title="H B O - اتش بي او ▶",HBO MAX
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192733.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lakewood-plaza-turbo/images/0/0a/HBO_Max_logo.png" group-title="H B O - اتش بي او ▶",HBO ARABIC
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192734.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lakewood-plaza-turbo/images/0/0a/HBO_Max_logo.png" group-title="H B O - اتش بي او ▶",HBO ASIAN
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192735.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lakewood-plaza-turbo/images/0/0a/HBO_Max_logo.png" group-title="H B O - اتش بي او ▶",HBO BOLLYWOOD
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192736.ts
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lakewood-plaza-turbo/images/0/0a/HBO_Max_logo.png" group-title="H B O - اتش بي او ▶",HBO Animation
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192737.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX HOME CINEMA
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192644.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX CINEMA
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192645.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX CIMA
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192646.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX ACTION
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192647.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX AFLAM
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192648.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX COMEDY
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192649.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX DRAMA
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192650.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX FAMILY
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192651.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX FILM
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192652.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX MIX
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192653.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX SHOW
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192654.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX TIME
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192655.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX ALWAN
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192656.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX ZAMAN
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192657.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX CLASSIC
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192658.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX MASRAHIAAT
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/192659.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | ACTION 1
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/459.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | ACTION 3
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/461.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | ACTION 4
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/462.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | ACTION 5
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/463.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | DOCUMENTARY
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/464.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | FAMILY
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/465.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | ANIME
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/466.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | HORROR 1
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/467.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | HORROR 2
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/468.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | SCi-Fi
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/469.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NETFLIX | WAR
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/470.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NET | BOX OFFICE 1
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/2859.ts
+#EXTINF:-1 tvg-logo="http://pic.tvtrips.xyz/TV/NETFLIX.png" group-title="NETFLIX - نتفلكس ▶",NET | ACTION 2
+http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/2858.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="-HBO MAX FHD 1" tvg-logo="https://lo1.in/rom/hbo.png" group-title="HBO - اتش بي او",-HBO MAX FHD 1
+http://a.norzro.cfd:80/8667593288/2505245402/835862
+#EXTINF:-1 tvg-id="" tvg-name="-HBO MAX FHD 2" tvg-logo="https://lo1.in/rom/hbo.png" group-title="HBO - اتش بي او",-HBO MAX FHD 2
+http://a.norzro.cfd:80/8667593288/2505245402/835863
+#EXTINF:-1 tvg-id="" tvg-name="-HBO MAX FHD 3" tvg-logo="https://lo1.in/rom/hbo.png" group-title="HBO - اتش بي او",-HBO MAX FHD 3
+http://a.norzro.cfd:80/8667593288/2505245402/835864
+#EXTINF:-1 tvg-id="" tvg-name="-HBO MAX FHD 4" tvg-logo="https://lo1.in/rom/hbo.png" group-title="HBO - اتش بي او",-HBO MAX FHD 4
+http://a.norzro.cfd:80/8667593288/2505245402/835865
+#EXTINF:-1 tvg-id="" tvg-name="-HBO MAX FHD 5" tvg-logo="https://lo1.in/rom/hbo.png" group-title="HBO - اتش بي او",-HBO MAX FHD 5
+http://a.norzro.cfd:80/8667593288/2505245402/835866
+#EXTINF:-1 tvg-id="" tvg-name="-HBO MAX FHD 6" tvg-logo="https://lo1.in/rom/hbo.png" group-title="HBO - اتش بي او",-HBO MAX FHD 6
+http://a.norzro.cfd:80/8667593288/2505245402/835867
+#EXTINF:-1 tvg-id="" tvg-name="-HBO MAX FHD 7" tvg-logo="https://lo1.in/rom/hbo.png" group-title="HBO - اتش بي او",-HBO MAX FHD 7
+http://a.norzro.cfd:80/8667593288/2505245402/835868
+#EXTINF:-1 tvg-id="" tvg-name="-APPLE TV FHD 1" tvg-logo="https://lo1.in/us/appplus.png" group-title="APPLE TV+ - أبل بلس",-APPLE TV FHD 1
+http://a.norzro.cfd:80/8667593288/2505245402/835856
+#EXTINF:-1 tvg-id="" tvg-name="-APPLE TV FHD 2" tvg-logo="https://lo1.in/us/appplus.png" group-title="APPLE TV+ - أبل بلس",-APPLE TV FHD 2
+http://a.norzro.cfd:80/8667593288/2505245402/835857
+#EXTINF:-1 tvg-id="" tvg-name="-APPLE TV FHD 3" tvg-logo="https://lo1.in/us/appplus.png" group-title="APPLE TV+ - أبل بلس",-APPLE TV FHD 3
+http://a.norzro.cfd:80/8667593288/2505245402/835858
+#EXTINF:-1 tvg-id="" tvg-name="-APPLE TV FHD 4" tvg-logo="https://lo1.in/us/appplus.png" group-title="APPLE TV+ - أبل بلس",-APPLE TV FHD 4
+http://a.norzro.cfd:80/8667593288/2505245402/835859
+#EXTINF:-1 tvg-id="" tvg-name="-APPLE TV FHD 5" tvg-logo="https://lo1.in/us/appplus.png" group-title="APPLE TV+ - أبل بلس",-APPLE TV FHD 5
+http://a.norzro.cfd:80/8667593288/2505245402/835860
+#EXTINF:-1 tvg-id="" tvg-name="-APPLE TV FHD 6" tvg-logo="https://lo1.in/us/appplus.png" group-title="APPLE TV+ - أبل بلس",-APPLE TV FHD 6
+http://a.norzro.cfd:80/8667593288/2505245402/835861
+
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Action" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Action
+http://a.norzro.cfd:80/8667593288/2505245402/487989
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Action +" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Action +
+http://a.norzro.cfd:80/8667593288/2505245402/487990
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Action 1" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Action 1
+http://a.norzro.cfd:80/8667593288/2505245402/487987
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 10" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ACTION 10
+http://a.norzro.cfd:80/8667593288/2505245402/488006
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 11" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ACTION 11
+http://a.norzro.cfd:80/8667593288/2505245402/488005
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 12" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ACTION 12
+http://a.norzro.cfd:80/8667593288/2505245402/488015
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 13" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ACTION 13
+http://a.norzro.cfd:80/8667593288/2505245402/488014
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 14" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ACTION 14
+http://a.norzro.cfd:80/8667593288/2505245402/488013
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Action 2" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Action 2
+http://a.norzro.cfd:80/8667593288/2505245402/487986
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Action 3" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Action 3
+http://a.norzro.cfd:80/8667593288/2505245402/487985
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Action 4" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Action 4
+http://a.norzro.cfd:80/8667593288/2505245402/487984
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Action 5" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Action 5
+http://a.norzro.cfd:80/8667593288/2505245402/487983
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Action 6" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Action 6
+http://a.norzro.cfd:80/8667593288/2505245402/487982
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 7" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ACTION 7
+http://a.norzro.cfd:80/8667593288/2505245402/488009
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 8" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ACTION 8
+http://a.norzro.cfd:80/8667593288/2505245402/488008
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ACTION 9" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ACTION 9
+http://a.norzro.cfd:80/8667593288/2505245402/488007
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Action Top" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Action Top
+http://a.norzro.cfd:80/8667593288/2505245402/487988
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ANIME 1" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ANIME 1
+http://a.norzro.cfd:80/8667593288/2505245402/488002
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ANIME 2" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ANIME 2
+http://a.norzro.cfd:80/8667593288/2505245402/488001
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ANIME 3" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ANIME 3
+http://a.norzro.cfd:80/8667593288/2505245402/488000
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ANIME 4" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ANIME 4
+http://a.norzro.cfd:80/8667593288/2505245402/487999
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ANIME 5" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ANIME 5
+http://a.norzro.cfd:80/8667593288/2505245402/487998
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX ANIME 6" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX ANIME 6
+http://a.norzro.cfd:80/8667593288/2505245402/487997
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Comedy" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Comedy
+http://a.norzro.cfd:80/8667593288/2505245402/487974
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Comedy 1" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Comedy 1
+http://a.norzro.cfd:80/8667593288/2505245402/487973
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Comedy 2" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Comedy 2
+http://a.norzro.cfd:80/8667593288/2505245402/487972
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Comedy 3" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Comedy 3
+http://a.norzro.cfd:80/8667593288/2505245402/487971
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Comedy 4" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Comedy 4
+http://a.norzro.cfd:80/8667593288/2505245402/487970
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Comedy 5" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Comedy 5
+http://a.norzro.cfd:80/8667593288/2505245402/487969
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Comedy 6" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Comedy 6
+http://a.norzro.cfd:80/8667593288/2505245402/487968
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Drama" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Drama
+http://a.norzro.cfd:80/8667593288/2505245402/487960
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX DRAMA 1" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX DRAMA 1
+http://a.norzro.cfd:80/8667593288/2505245402/487994
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX DRAMA 2" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX DRAMA 2
+http://a.norzro.cfd:80/8667593288/2505245402/487993
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX DRAMA 3" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX DRAMA 3
+http://a.norzro.cfd:80/8667593288/2505245402/487992
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX DRAMA 4" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX DRAMA 4
+http://a.norzro.cfd:80/8667593288/2505245402/487991
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX DRAMA 5" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX DRAMA 5
+http://a.norzro.cfd:80/8667593288/2505245402/488012
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Drama+" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Drama+
+http://a.norzro.cfd:80/8667593288/2505245402/487959
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX FICTION 1" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX FICTION 1
+http://a.norzro.cfd:80/8667593288/2505245402/488011
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX FICTION 2" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX FICTION 2
+http://a.norzro.cfd:80/8667593288/2505245402/488010
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Horror" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Horror
+http://a.norzro.cfd:80/8667593288/2505245402/487981
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Horror 1" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Horror 1
+http://a.norzro.cfd:80/8667593288/2505245402/487980
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Horror 2" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Horror 2
+http://a.norzro.cfd:80/8667593288/2505245402/487979
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Horror 3" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Horror 3
+http://a.norzro.cfd:80/8667593288/2505245402/487978
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Horror 4" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Horror 4
+http://a.norzro.cfd:80/8667593288/2505245402/487977
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Horror 5" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Horror 5
+http://a.norzro.cfd:80/8667593288/2505245402/487976
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Horror 6" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Horror 6
+http://a.norzro.cfd:80/8667593288/2505245402/487975
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX HORROR 7" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX HORROR 7
+http://a.norzro.cfd:80/8667593288/2505245402/488004
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX HORROR 8" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX HORROR 8
+http://a.norzro.cfd:80/8667593288/2505245402/488003
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Kids" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Kids
+http://a.norzro.cfd:80/8667593288/2505245402/487967
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Kids 1" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Kids 1
+http://a.norzro.cfd:80/8667593288/2505245402/487966
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Kids 2" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Kids 2
+http://a.norzro.cfd:80/8667593288/2505245402/487965
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Kids 3" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Kids 3
+http://a.norzro.cfd:80/8667593288/2505245402/487964
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Kids 4" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Kids 4
+http://a.norzro.cfd:80/8667593288/2505245402/487963
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Kids 5" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Kids 5
+http://a.norzro.cfd:80/8667593288/2505245402/487962
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Kids 6" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",Netflix Kids 6
+http://a.norzro.cfd:80/8667593288/2505245402/487961
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX S-FICTION 1" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX S-FICTION 1
+http://a.norzro.cfd:80/8667593288/2505245402/487996
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX S-FICTION 2" tvg-logo="https://lo1.in/ger/ntfx.png" group-title="Netflix VIP - نتفلكس",NETFLIX S-FICTION 2
+http://a.norzro.cfd:80/8667593288/2505245402/487995
+
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID BOLLYWOOD 1" tvg-logo="https://i.logos-download.com/114380/32248-s1280-cc3f27fbe840f227fd2b7e0f9ceefa1f.avif/MBC_Shahid_Logo_2020-s1280.avif" group-title="Shahid VIP - شاهد",SHAHID BOLLYWOOD 1
+http://a.norzro.cfd:80/8667593288/2505245402/487902
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID BOLLYWOOD 2" tvg-logo="https://i.logos-download.com/114380/32248-s1280-cc3f27fbe840f227fd2b7e0f9ceefa1f.avif/MBC_Shahid_Logo_2020-s1280.avif" group-title="Shahid VIP - شاهد",SHAHID BOLLYWOOD 2
+http://a.norzro.cfd:80/8667593288/2505245402/487901
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID BOLLYWOOD 3" tvg-logo="https://i.logos-download.com/114380/32248-s1280-cc3f27fbe840f227fd2b7e0f9ceefa1f.avif/MBC_Shahid_Logo_2020-s1280.avif" group-title="Shahid VIP - شاهد",SHAHID BOLLYWOOD 3
+http://a.norzro.cfd:80/8667593288/2505245402/487900
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID BOLLYWOOD 4" tvg-logo="https://i.logos-download.com/114380/32248-s1280-cc3f27fbe840f227fd2b7e0f9ceefa1f.avif/MBC_Shahid_Logo_2020-s1280.avif" group-title="Shahid VIP - شاهد",SHAHID BOLLYWOOD 4
+http://a.norzro.cfd:80/8667593288/2505245402/487899
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID BOLLYWOOD 5" tvg-logo="https://i.logos-download.com/114380/32248-s1280-cc3f27fbe840f227fd2b7e0f9ceefa1f.avif/MBC_Shahid_Logo_2020-s1280.avif" group-title="Shahid VIP - شاهد",SHAHID BOLLYWOOD 5
+http://a.norzro.cfd:80/8667593288/2505245402/487898
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID BOLLYWOOD 6" tvg-logo="https://i.logos-download.com/114380/32248-s1280-cc3f27fbe840f227fd2b7e0f9ceefa1f.avif/MBC_Shahid_Logo_2020-s1280.avif" group-title="Shahid VIP - شاهد",SHAHID BOLLYWOOD 6
+http://a.norzro.cfd:80/8667593288/2505245402/487897
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID BOLLYWOOD 7" tvg-logo="https://i.logos-download.com/114380/32248-s1280-cc3f27fbe840f227fd2b7e0f9ceefa1f.avif/MBC_Shahid_Logo_2020-s1280.avif" group-title="Shahid VIP - شاهد",SHAHID BOLLYWOOD 7
+http://a.norzro.cfd:80/8667593288/2505245402/487896
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID BOLLYWOOD 8" tvg-logo="https://i.logos-download.com/114380/32248-s1280-cc3f27fbe840f227fd2b7e0f9ceefa1f.avif/MBC_Shahid_Logo_2020-s1280.avif" group-title="Shahid VIP - شاهد",SHAHID BOLLYWOOD 8
+http://a.norzro.cfd:80/8667593288/2505245402/487895
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID BOLLYWOOD 9" tvg-logo="https://i.logos-download.com/114380/32248-s1280-cc3f27fbe840f227fd2b7e0f9ceefa1f.avif/MBC_Shahid_Logo_2020-s1280.avif" group-title="Shahid VIP - شاهد",SHAHID BOLLYWOOD 9
+http://a.norzro.cfd:80/8667593288/2505245402/487894
+
+http://a.norzro.cfd:80/8667593288/2505245402/652426
+#EXTINF:-1 tvg-id="" tvg-name="IN: 1ST NEWS RAJASTHAN" tvg-logo="" group-title="INDIA - الهند",IN: 1ST NEWS RAJASTHAN
+http://a.norzro.cfd:80/8667593288/2505245402/652655
+#EXTINF:-1 tvg-id="" tvg-name="IN: 3 TAMIL TV" tvg-logo="" group-title="INDIA - الهند",IN: 3 TAMIL TV
+http://a.norzro.cfd:80/8667593288/2505245402/652821
+#EXTINF:-1 tvg-id="" tvg-name="IN: 5AAB TV" tvg-logo="" group-title="INDIA - الهند",IN: 5AAB TV
+http://a.norzro.cfd:80/8667593288/2505245402/652820
+#EXTINF:-1 tvg-id="" tvg-name="IN: 9X JALWA" tvg-logo="" group-title="INDIA - الهند",IN: 9X JALWA
+http://a.norzro.cfd:80/8667593288/2505245402/652819
+#EXTINF:-1 tvg-id="" tvg-name="IN: 9X JHAKAAS" tvg-logo="" group-title="INDIA - الهند",IN: 9X JHAKAAS
+http://a.norzro.cfd:80/8667593288/2505245402/652818
+#EXTINF:-1 tvg-id="" tvg-name="IN: 9XM" tvg-logo="" group-title="INDIA - الهند",IN: 9XM
+http://a.norzro.cfd:80/8667593288/2505245402/652816
+#EXTINF:-1 tvg-id="" tvg-name="IN: 9X TASHAN" tvg-logo="" group-title="INDIA - الهند",IN: 9X TASHAN
+http://a.norzro.cfd:80/8667593288/2505245402/652817
+#EXTINF:-1 tvg-id="" tvg-name="IN: 9X Tashan (VIP)" tvg-logo="" group-title="INDIA - الهند",IN: 9X Tashan (VIP)
+http://a.norzro.cfd:80/8667593288/2505245402/652569
+#EXTINF:-1 tvg-id="" tvg-name="IN: AAJ TAK" tvg-logo="" group-title="INDIA - الهند",IN: AAJ TAK
+http://a.norzro.cfd:80/8667593288/2505245402/652815
+#EXTINF:-1 tvg-id="" tvg-name="IN: AASTHA" tvg-logo="" group-title="INDIA - الهند",IN: AASTHA
+http://a.norzro.cfd:80/8667593288/2505245402/652814
+#EXTINF:-1 tvg-id="" tvg-name="IN: ABP ANANDA" tvg-logo="" group-title="INDIA - الهند",IN: ABP ANANDA
+http://a.norzro.cfd:80/8667593288/2505245402/652813
+#EXTINF:-1 tvg-id="" tvg-name="IN: ABP Ganga" tvg-logo="" group-title="INDIA - الهند",IN: ABP Ganga
+http://a.norzro.cfd:80/8667593288/2505245402/652559
+#EXTINF:-1 tvg-id="" tvg-name="IN: ABP NEWS" tvg-logo="" group-title="INDIA - الهند",IN: ABP NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652812
+#EXTINF:-1 tvg-id="" tvg-name="IN: ABP NEWS INDIA" tvg-logo="" group-title="INDIA - الهند",IN: ABP NEWS INDIA
+http://a.norzro.cfd:80/8667593288/2505245402/652625
+#EXTINF:-1 tvg-id="" tvg-name="IN: ABP Sanjha" tvg-logo="" group-title="INDIA - الهند",IN: ABP Sanjha
+http://a.norzro.cfd:80/8667593288/2505245402/652560
+#EXTINF:-1 tvg-id="" tvg-name="IN: ADITHYA" tvg-logo="" group-title="INDIA - الهند",IN: ADITHYA
+http://a.norzro.cfd:80/8667593288/2505245402/652811
+#EXTINF:-1 tvg-id="" tvg-name="IN: Ajyal" tvg-logo="" group-title="INDIA - الهند",IN: Ajyal
+http://a.norzro.cfd:80/8667593288/2505245402/652574
+#EXTINF:-1 tvg-id="" tvg-name="IN: AKAAL CHANNEL UK" tvg-logo="" group-title="INDIA - الهند",IN: AKAAL CHANNEL UK
+http://a.norzro.cfd:80/8667593288/2505245402/652810
+#EXTINF:-1 tvg-id="" tvg-name="IN: Amrita TV" tvg-logo="" group-title="INDIA - الهند",IN: Amrita TV
+http://a.norzro.cfd:80/8667593288/2505245402/652648
+#EXTINF:-1 tvg-id="" tvg-name="IN: AND PICTURES HD" tvg-logo="" group-title="INDIA - الهند",IN: AND PICTURES HD
+http://a.norzro.cfd:80/8667593288/2505245402/652624
+#EXTINF:-1 tvg-id="" tvg-name="IN: ANIMAL PLANET HD" tvg-logo="" group-title="INDIA - الهند",IN: ANIMAL PLANET HD
+http://a.norzro.cfd:80/8667593288/2505245402/652623
+#EXTINF:-1 tvg-id="" tvg-name="IN: ASIANET" tvg-logo="" group-title="INDIA - الهند",IN: ASIANET
+http://a.norzro.cfd:80/8667593288/2505245402/652809
+#EXTINF:-1 tvg-id="" tvg-name="IN: ASIANET MOVIES" tvg-logo="" group-title="INDIA - الهند",IN: ASIANET MOVIES
+http://a.norzro.cfd:80/8667593288/2505245402/652808
+#EXTINF:-1 tvg-id="" tvg-name="IN: ASIANET NEWS" tvg-logo="" group-title="INDIA - الهند",IN: ASIANET NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652807
+#EXTINF:-1 tvg-id="" tvg-name="IN: ASIANET PLUS" tvg-logo="" group-title="INDIA - الهند",IN: ASIANET PLUS
+http://a.norzro.cfd:80/8667593288/2505245402/652806
+#EXTINF:-1 tvg-id="" tvg-name="IN: A Sports  HD" tvg-logo="" group-title="INDIA - الهند",IN: A Sports  HD
+http://a.norzro.cfd:80/8667593288/2505245402/652609
+#EXTINF:-1 tvg-id="" tvg-name="IN: Astro Cricket HD" tvg-logo="" group-title="INDIA - الهند",IN: Astro Cricket HD
+http://a.norzro.cfd:80/8667593288/2505245402/652607
+#EXTINF:-1 tvg-id="" tvg-name="IN: ATN Bangla" tvg-logo="" group-title="INDIA - الهند",IN: ATN Bangla
+http://a.norzro.cfd:80/8667593288/2505245402/652805
+#EXTINF:-1 tvg-id="" tvg-name="IN: Ayush TV" tvg-logo="" group-title="INDIA - الهند",IN: Ayush TV
+http://a.norzro.cfd:80/8667593288/2505245402/652647
+#EXTINF:-1 tvg-id="" tvg-name="IN: B4U Kadak" tvg-logo="" group-title="INDIA - الهند",IN: B4U Kadak
+http://a.norzro.cfd:80/8667593288/2505245402/652646
+#EXTINF:-1 tvg-id="" tvg-name="IN: B4U KADAK HD" tvg-logo="" group-title="INDIA - الهند",IN: B4U KADAK HD
+http://a.norzro.cfd:80/8667593288/2505245402/652613
+#EXTINF:-1 tvg-id="" tvg-name="IN: B4U MOVIES" tvg-logo="" group-title="INDIA - الهند",IN: B4U MOVIES
+http://a.norzro.cfd:80/8667593288/2505245402/652804
+#EXTINF:-1 tvg-id="" tvg-name="IN: B4U MUSIC" tvg-logo="" group-title="INDIA - الهند",IN: B4U MUSIC
+http://a.norzro.cfd:80/8667593288/2505245402/652803
+#EXTINF:-1 tvg-id="" tvg-name="IN: B4U PLUS" tvg-logo="" group-title="INDIA - الهند",IN: B4U PLUS
+http://a.norzro.cfd:80/8667593288/2505245402/652802
+#EXTINF:-1 tvg-id="" tvg-name="IN: Balle Balle" tvg-logo="" group-title="INDIA - الهند",IN: Balle Balle
+http://a.norzro.cfd:80/8667593288/2505245402/652573
+#EXTINF:-1 tvg-id="" tvg-name="IN: Bein Boomerang HD" tvg-logo="" group-title="INDIA - الهند",IN: Bein Boomerang HD
+http://a.norzro.cfd:80/8667593288/2505245402/652579
+#EXTINF:-1 tvg-id="" tvg-name="IN: BIG MAGIC" tvg-logo="" group-title="INDIA - الهند",IN: BIG MAGIC
+http://a.norzro.cfd:80/8667593288/2505245402/652674
+#EXTINF:-1 tvg-id="" tvg-name="IN: BOLLYWOOD CLASSIC" tvg-logo="" group-title="INDIA - الهند",IN: BOLLYWOOD CLASSIC
+http://a.norzro.cfd:80/8667593288/2505245402/652801
+#EXTINF:-1 tvg-id="" tvg-name="IN: BOLLYWOOD HD" tvg-logo="" group-title="INDIA - الهند",IN: BOLLYWOOD HD
+http://a.norzro.cfd:80/8667593288/2505245402/652616
+#EXTINF:-1 tvg-id="" tvg-name="IN: BOLLYWOOD NOW" tvg-logo="" group-title="INDIA - الهند",IN: BOLLYWOOD NOW
+http://a.norzro.cfd:80/8667593288/2505245402/652666
+#EXTINF:-1 tvg-id="" tvg-name="IN: BOLLYWOOD PREMIER" tvg-logo="" group-title="INDIA - الهند",IN: BOLLYWOOD PREMIER
+http://a.norzro.cfd:80/8667593288/2505245402/652667
+#EXTINF:-1 tvg-id="" tvg-name="IN: BOOGLE BOLLYWOOD" tvg-logo="" group-title="INDIA - الهند",IN: BOOGLE BOLLYWOOD
+http://a.norzro.cfd:80/8667593288/2505245402/652800
+#EXTINF:-1 tvg-id="" tvg-name="IN: BT SPORT 1 HD" tvg-logo="" group-title="INDIA - الهند",IN: BT SPORT 1 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652602
+#EXTINF:-1 tvg-id="" tvg-name="IN: BT SPORTS 3 HD" tvg-logo="" group-title="INDIA - الهند",IN: BT SPORTS 3 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652601
+#EXTINF:-1 tvg-id="" tvg-name="IN: CARTOON NETWORK" tvg-logo="" group-title="INDIA - الهند",IN: CARTOON NETWORK
+http://a.norzro.cfd:80/8667593288/2505245402/652799
+#EXTINF:-1 tvg-id="" tvg-name="IN: CHANNEL NEWS ASIA" tvg-logo="" group-title="INDIA - الهند",IN: CHANNEL NEWS ASIA
+http://a.norzro.cfd:80/8667593288/2505245402/652798
+#EXTINF:-1 tvg-id="" tvg-name="IN: Channel Y" tvg-logo="" group-title="INDIA - الهند",IN: Channel Y
+http://a.norzro.cfd:80/8667593288/2505245402/652654
+#EXTINF:-1 tvg-id="" tvg-name="IN: CHARDIKLA TIME TV" tvg-logo="" group-title="INDIA - الهند",IN: CHARDIKLA TIME TV
+http://a.norzro.cfd:80/8667593288/2505245402/652797
+#EXTINF:-1 tvg-id="" tvg-name="IN: Chardikla Time TV (VIP)" tvg-logo="" group-title="INDIA - الهند",IN: Chardikla Time TV (VIP)
+http://a.norzro.cfd:80/8667593288/2505245402/652570
+#EXTINF:-1 tvg-id="" tvg-name="IN: CNBC AWAAZ" tvg-logo="" group-title="INDIA - الهند",IN: CNBC AWAAZ
+http://a.norzro.cfd:80/8667593288/2505245402/652796
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLOR CINEPLEX HD" tvg-logo="" group-title="INDIA - الهند",IN: COLOR CINEPLEX HD
+http://a.norzro.cfd:80/8667593288/2505245402/652669
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS." tvg-logo="" group-title="INDIA - الهند",IN: COLORS.
+http://a.norzro.cfd:80/8667593288/2505245402/652795
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS (4K)" tvg-logo="" group-title="INDIA - الهند",IN: COLORS (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652682
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS CINEPLEX" tvg-logo="" group-title="INDIA - الهند",IN: COLORS CINEPLEX
+http://a.norzro.cfd:80/8667593288/2505245402/652794
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS CINEPLEX (UK)" tvg-logo="" group-title="INDIA - الهند",IN: COLORS CINEPLEX (UK)
+http://a.norzro.cfd:80/8667593288/2505245402/652668
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS EUROPE" tvg-logo="" group-title="INDIA - الهند",IN: COLORS EUROPE
+http://a.norzro.cfd:80/8667593288/2505245402/652793
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS GUJARATI" tvg-logo="" group-title="INDIA - الهند",IN: COLORS GUJARATI
+http://a.norzro.cfd:80/8667593288/2505245402/652792
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS HINDI DUB" tvg-logo="" group-title="INDIA - الهند",IN: COLORS HINDI DUB
+http://a.norzro.cfd:80/8667593288/2505245402/652650
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS Infinity" tvg-logo="" group-title="INDIA - الهند",IN: COLORS Infinity
+http://a.norzro.cfd:80/8667593288/2505245402/652566
+#EXTINF:-1 tvg-id="" tvg-name="IN: Colors Kannada" tvg-logo="" group-title="INDIA - الهند",IN: Colors Kannada
+http://a.norzro.cfd:80/8667593288/2505245402/652645
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS KANNADA CINEMA" tvg-logo="" group-title="INDIA - الهند",IN: COLORS KANNADA CINEMA
+http://a.norzro.cfd:80/8667593288/2505245402/652791
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS MARATHI" tvg-logo="" group-title="INDIA - الهند",IN: COLORS MARATHI
+http://a.norzro.cfd:80/8667593288/2505245402/652790
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS RISHTEY" tvg-logo="" group-title="INDIA - الهند",IN: COLORS RISHTEY
+http://a.norzro.cfd:80/8667593288/2505245402/652789
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS RISHTEY (UK)" tvg-logo="" group-title="INDIA - الهند",IN: COLORS RISHTEY (UK)
+http://a.norzro.cfd:80/8667593288/2505245402/652675
+#EXTINF:-1 tvg-id="" tvg-name="IN: COLORS (UK)" tvg-logo="" group-title="INDIA - الهند",IN: COLORS (UK)
+http://a.norzro.cfd:80/8667593288/2505245402/652681
+#EXTINF:-1 tvg-id="" tvg-name="IN: DD Bangla" tvg-logo="" group-title="INDIA - الهند",IN: DD Bangla
+http://a.norzro.cfd:80/8667593288/2505245402/652644
+#EXTINF:-1 tvg-id="" tvg-name="IN: DD Malayalam" tvg-logo="" group-title="INDIA - الهند",IN: DD Malayalam
+http://a.norzro.cfd:80/8667593288/2505245402/652643
+#EXTINF:-1 tvg-id="" tvg-name="IN: DD NEWS" tvg-logo="" group-title="INDIA - الهند",IN: DD NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652788
+#EXTINF:-1 tvg-id="" tvg-name="IN: DD PUNJABI" tvg-logo="" group-title="INDIA - الهند",IN: DD PUNJABI
+http://a.norzro.cfd:80/8667593288/2505245402/652787
+#EXTINF:-1 tvg-id="" tvg-name="IN: DD SPORTS" tvg-logo="" group-title="INDIA - الهند",IN: DD SPORTS
+http://a.norzro.cfd:80/8667593288/2505245402/652786
+#EXTINF:-1 tvg-id="" tvg-name="IN: DD SPORTS FHD" tvg-logo="" group-title="INDIA - الهند",IN: DD SPORTS FHD
+http://a.norzro.cfd:80/8667593288/2505245402/652591
+#EXTINF:-1 tvg-id="" tvg-name="IN: DESI CHANNEL" tvg-logo="" group-title="INDIA - الهند",IN: DESI CHANNEL
+http://a.norzro.cfd:80/8667593288/2505245402/652642
+#EXTINF:-1 tvg-id="" tvg-name="IN: Desi Plus" tvg-logo="" group-title="INDIA - الهند",IN: Desi Plus
+http://a.norzro.cfd:80/8667593288/2505245402/652785
+#EXTINF:-1 tvg-id="" tvg-name="IN: dia News" tvg-logo="" group-title="INDIA - الهند",IN: dia News
+http://a.norzro.cfd:80/8667593288/2505245402/652641
+#EXTINF:-1 tvg-id="" tvg-name="IN: Disney Channel" tvg-logo="" group-title="INDIA - الهند",IN: Disney Channel
+http://a.norzro.cfd:80/8667593288/2505245402/652575
+#EXTINF:-1 tvg-id="" tvg-name="IN: E24" tvg-logo="" group-title="INDIA - الهند",IN: E24
+http://a.norzro.cfd:80/8667593288/2505245402/652784
+#EXTINF:-1 tvg-id="" tvg-name="IN: EPIC" tvg-logo="" group-title="INDIA - الهند",IN: EPIC
+http://a.norzro.cfd:80/8667593288/2505245402/652783
+#EXTINF:-1 tvg-id="" tvg-name="IN: ET NOW" tvg-logo="" group-title="INDIA - الهند",IN: ET NOW
+http://a.norzro.cfd:80/8667593288/2505245402/652782
+#EXTINF:-1 tvg-id="" tvg-name="IN: ETV Abhiruchi (VIP)" tvg-logo="" group-title="INDIA - الهند",IN: ETV Abhiruchi (VIP)
+http://a.norzro.cfd:80/8667593288/2505245402/652571
+#EXTINF:-1 tvg-id="" tvg-name="IN: ETV Bangla" tvg-logo="" group-title="INDIA - الهند",IN: ETV Bangla
+http://a.norzro.cfd:80/8667593288/2505245402/652781
+#EXTINF:-1 tvg-id="" tvg-name="IN: FAST SPORTS FHD" tvg-logo="" group-title="INDIA - الهند",IN: FAST SPORTS FHD
+http://a.norzro.cfd:80/8667593288/2505245402/652592
+#EXTINF:-1 tvg-id="" tvg-name="IN: &FLIX" tvg-logo="" group-title="INDIA - الهند",IN: &FLIX
+http://a.norzro.cfd:80/8667593288/2505245402/652823
+#EXTINF:-1 tvg-id="" tvg-name="IN: FOOD FOOD HD" tvg-logo="" group-title="INDIA - الهند",IN: FOOD FOOD HD
+http://a.norzro.cfd:80/8667593288/2505245402/652622
+#EXTINF:-1 tvg-id="" tvg-name="IN: FOX LIFE HD" tvg-logo="" group-title="INDIA - الهند",IN: FOX LIFE HD
+http://a.norzro.cfd:80/8667593288/2505245402/652621
+#EXTINF:-1 tvg-id="" tvg-name="IN: FRANCE 24" tvg-logo="" group-title="INDIA - الهند",IN: FRANCE 24
+http://a.norzro.cfd:80/8667593288/2505245402/652780
+#EXTINF:-1 tvg-id="" tvg-name="IN: GAUNDA PUNJAB TV" tvg-logo="" group-title="INDIA - الهند",IN: GAUNDA PUNJAB TV
+http://a.norzro.cfd:80/8667593288/2505245402/652779
+#EXTINF:-1 tvg-id="" tvg-name="IN: GEMINI HD" tvg-logo="" group-title="INDIA - الهند",IN: GEMINI HD
+http://a.norzro.cfd:80/8667593288/2505245402/652662
+#EXTINF:-1 tvg-id="" tvg-name="IN: GEMINI MOVIES" tvg-logo="" group-title="INDIA - الهند",IN: GEMINI MOVIES
+http://a.norzro.cfd:80/8667593288/2505245402/652778
+#EXTINF:-1 tvg-id="" tvg-name="IN: GEO SUPER HD" tvg-logo="" group-title="INDIA - الهند",IN: GEO SUPER HD
+http://a.norzro.cfd:80/8667593288/2505245402/652610
+#EXTINF:-1 tvg-id="" tvg-name="IN: HARVEST TV USA" tvg-logo="" group-title="INDIA - الهند",IN: HARVEST TV USA
+http://a.norzro.cfd:80/8667593288/2505245402/652777
+#EXTINF:-1 tvg-id="" tvg-name="IN: HBO" tvg-logo="" group-title="INDIA - الهند",IN: HBO
+http://a.norzro.cfd:80/8667593288/2505245402/652776
+#EXTINF:-1 tvg-id="" tvg-name="IN: HISTORY CHANNEL" tvg-logo="" group-title="INDIA - الهند",IN: HISTORY CHANNEL
+http://a.norzro.cfd:80/8667593288/2505245402/652775
+#EXTINF:-1 tvg-id="" tvg-name="IN: HISTORY TV18 HD" tvg-logo="" group-title="INDIA - الهند",IN: HISTORY TV18 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652620
+#EXTINF:-1 tvg-id="" tvg-name="IN: IBC 24" tvg-logo="" group-title="INDIA - الهند",IN: IBC 24
+http://a.norzro.cfd:80/8667593288/2505245402/652656
+#EXTINF:-1 tvg-id="" tvg-name="IN: IBC TAMIL" tvg-logo="" group-title="INDIA - الهند",IN: IBC TAMIL
+http://a.norzro.cfd:80/8667593288/2505245402/652774
+#EXTINF:-1 tvg-id="" tvg-name="IN: INDIA NEWS" tvg-logo="" group-title="INDIA - الهند",IN: INDIA NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652773
+#EXTINF:-1 tvg-id="" tvg-name="IN: INDIA TODAY" tvg-logo="" group-title="INDIA - الهند",IN: INDIA TODAY
+http://a.norzro.cfd:80/8667593288/2505245402/652772
+#EXTINF:-1 tvg-id="" tvg-name="IN: INDIA TV" tvg-logo="" group-title="INDIA - الهند",IN: INDIA TV
+http://a.norzro.cfd:80/8667593288/2505245402/652771
+#EXTINF:-1 tvg-id="" tvg-name="IN: Indywood TV" tvg-logo="" group-title="INDIA - الهند",IN: Indywood TV
+http://a.norzro.cfd:80/8667593288/2505245402/652562
+#EXTINF:-1 tvg-id="" tvg-name="IN: INH 24x7" tvg-logo="" group-title="INDIA - الهند",IN: INH 24x7
+http://a.norzro.cfd:80/8667593288/2505245402/652561
+#EXTINF:-1 tvg-id="" tvg-name="IN: Ishwar TV (Spiritua)" tvg-logo="" group-title="INDIA - الهند",IN: Ishwar TV (Spiritua)
+http://a.norzro.cfd:80/8667593288/2505245402/652563
+#EXTINF:-1 tvg-id="" tvg-name="IN: JANAM TV" tvg-logo="" group-title="INDIA - الهند",IN: JANAM TV
+http://a.norzro.cfd:80/8667593288/2505245402/652770
+#EXTINF:-1 tvg-id="" tvg-name="IN: JANTA TV" tvg-logo="" group-title="INDIA - الهند",IN: JANTA TV
+http://a.norzro.cfd:80/8667593288/2505245402/652769
+#EXTINF:-1 tvg-id="" tvg-name="IN: JAYA MAX" tvg-logo="" group-title="INDIA - الهند",IN: JAYA MAX
+http://a.norzro.cfd:80/8667593288/2505245402/652768
+#EXTINF:-1 tvg-id="" tvg-name="IN: JAYA TV" tvg-logo="" group-title="INDIA - الهند",IN: JAYA TV
+http://a.norzro.cfd:80/8667593288/2505245402/652640
+#EXTINF:-1 tvg-id="" tvg-name="IN: Jhanjar Music" tvg-logo="" group-title="INDIA - الهند",IN: Jhanjar Music
+http://a.norzro.cfd:80/8667593288/2505245402/652664
+#EXTINF:-1 tvg-id="" tvg-name="IN: JIO CRICKET HD" tvg-logo="" group-title="PAKISTAN - باكستان",IN: JIO CRICKET HD
+http://a.norzro.cfd:80/8667593288/2505245402/652418
+#EXTINF:-1 tvg-id="" tvg-name="IN: JUS PUNJABI" tvg-logo="" group-title="INDIA - الهند",IN: JUS PUNJABI
+http://a.norzro.cfd:80/8667593288/2505245402/652767
+#EXTINF:-1 tvg-id="" tvg-name="IN: KAIRALI WE TV" tvg-logo="" group-title="INDIA - الهند",IN: KAIRALI WE TV
+http://a.norzro.cfd:80/8667593288/2505245402/652766
+#EXTINF:-1 tvg-id="" tvg-name="IN: KALAIGNAR TV" tvg-logo="" group-title="INDIA - الهند",IN: KALAIGNAR TV
+http://a.norzro.cfd:80/8667593288/2505245402/652765
+#EXTINF:-1 tvg-id="" tvg-name="IN: KANNADA: Public Music" tvg-logo="" group-title="INDIA - الهند",IN: KANNADA: Public Music
+http://a.norzro.cfd:80/8667593288/2505245402/652564
+#EXTINF:-1 tvg-id="" tvg-name="IN: Kanshi TV" tvg-logo="" group-title="INDIA - الهند",IN: Kanshi TV
+http://a.norzro.cfd:80/8667593288/2505245402/652764
+#EXTINF:-1 tvg-id="" tvg-name="IN: Kappa TV" tvg-logo="" group-title="INDIA - الهند",IN: Kappa TV
+http://a.norzro.cfd:80/8667593288/2505245402/652658
+#EXTINF:-1 tvg-id="" tvg-name="IN: Kaumudy TV" tvg-logo="" group-title="INDIA - الهند",IN: Kaumudy TV
+http://a.norzro.cfd:80/8667593288/2505245402/652639
+#EXTINF:-1 tvg-id="" tvg-name="IN: Khakee the Bihar Chapter" tvg-logo="" group-title="INDIA - الهند",IN: Khakee the Bihar Chapter
+http://a.norzro.cfd:80/8667593288/2505245402/652521
+#EXTINF:-1 tvg-id="" tvg-name="IN: KITE VICTERS" tvg-logo="" group-title="INDIA - الهند",IN: KITE VICTERS
+http://a.norzro.cfd:80/8667593288/2505245402/652763
+#EXTINF:-1 tvg-id="" tvg-name="IN: KTV HD" tvg-logo="" group-title="INDIA - الهند",IN: KTV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652663
+#EXTINF:-1 tvg-id="" tvg-name="IN: Kuwait Kids" tvg-logo="" group-title="INDIA - الهند",IN: Kuwait Kids
+http://a.norzro.cfd:80/8667593288/2505245402/652576
+#EXTINF:-1 tvg-id="" tvg-name="IN: LIVING FOODZ" tvg-logo="" group-title="INDIA - الهند",IN: LIVING FOODZ
+http://a.norzro.cfd:80/8667593288/2505245402/652762
+#EXTINF:-1 tvg-id="" tvg-name="IN: MANORANJAN TV" tvg-logo="" group-title="INDIA - الهند",IN: MANORANJAN TV
+http://a.norzro.cfd:80/8667593288/2505245402/652761
+#EXTINF:-1 tvg-id="" tvg-name="IN: Masha & The Bear 24/7" tvg-logo="" group-title="INDIA - الهند",IN: Masha & The Bear 24/7
+http://a.norzro.cfd:80/8667593288/2505245402/652577
+#EXTINF:-1 tvg-id="" tvg-name="IN: Mastiii" tvg-logo="" group-title="INDIA - الهند",IN: Mastiii
+http://a.norzro.cfd:80/8667593288/2505245402/652665
+#EXTINF:-1 tvg-id="" tvg-name="IN: Mathrubhumi News" tvg-logo="" group-title="INDIA - الهند",IN: Mathrubhumi News
+http://a.norzro.cfd:80/8667593288/2505245402/652638
+#EXTINF:-1 tvg-id="" tvg-name="IN: MBC BOLLYWOOD" tvg-logo="" group-title="INDIA - الهند",IN: MBC BOLLYWOOD
+http://a.norzro.cfd:80/8667593288/2505245402/652760
+#EXTINF:-1 tvg-id="" tvg-name="IN: MOVIES NOW HD" tvg-logo="" group-title="INDIA - الهند",IN: MOVIES NOW HD
+http://a.norzro.cfd:80/8667593288/2505245402/652619
+#EXTINF:-1 tvg-id="" tvg-name="IN: MTV India" tvg-logo="" group-title="INDIA - الهند",IN: MTV India
+http://a.norzro.cfd:80/8667593288/2505245402/652637
+#EXTINF:-1 tvg-id="" tvg-name="IN: MUSIC INDIA" tvg-logo="" group-title="INDIA - الهند",IN: MUSIC INDIA
+http://a.norzro.cfd:80/8667593288/2505245402/652759
+#EXTINF:-1 tvg-id="" tvg-name="IN: NAT GEO" tvg-logo="" group-title="INDIA - الهند",IN: NAT GEO
+http://a.norzro.cfd:80/8667593288/2505245402/652758
+#EXTINF:-1 tvg-id="" tvg-name="IN: NDTV 24X7" tvg-logo="" group-title="INDIA - الهند",IN: NDTV 24X7
+http://a.norzro.cfd:80/8667593288/2505245402/652757
+#EXTINF:-1 tvg-id="" tvg-name="IN: NDTV INDIA" tvg-logo="" group-title="INDIA - الهند",IN: NDTV INDIA
+http://a.norzro.cfd:80/8667593288/2505245402/652756
+#EXTINF:-1 tvg-id="" tvg-name="IN: NEWS 18 INDIA" tvg-logo="" group-title="INDIA - الهند",IN: NEWS 18 INDIA
+http://a.norzro.cfd:80/8667593288/2505245402/652572
+#EXTINF:-1 tvg-id="" tvg-name="IN: NEWS 24" tvg-logo="" group-title="INDIA - الهند",IN: NEWS 24
+http://a.norzro.cfd:80/8667593288/2505245402/652755
+#EXTINF:-1 tvg-id="" tvg-name="IN: NEWS NATION" tvg-logo="" group-title="INDIA - الهند",IN: NEWS NATION
+http://a.norzro.cfd:80/8667593288/2505245402/652754
+#EXTINF:-1 tvg-id="" tvg-name="IN: & PICTURES" tvg-logo="" group-title="INDIA - الهند",IN: & PICTURES
+http://a.norzro.cfd:80/8667593288/2505245402/652825
+#EXTINF:-1 tvg-id="" tvg-name="IN: PITAARA TV" tvg-logo="" group-title="INDIA - الهند",IN: PITAARA TV
+http://a.norzro.cfd:80/8667593288/2505245402/652753
+#EXTINF:-1 tvg-id="" tvg-name="IN: PRIME ASIA TV" tvg-logo="" group-title="INDIA - الهند",IN: PRIME ASIA TV
+http://a.norzro.cfd:80/8667593288/2505245402/652752
+#EXTINF:-1 tvg-id="" tvg-name="IN: & PRIVE" tvg-logo="" group-title="INDIA - الهند",IN: & PRIVE
+http://a.norzro.cfd:80/8667593288/2505245402/652824
+#EXTINF:-1 tvg-id="" tvg-name="IN: PTC NEWS (PUNJABI)" tvg-logo="" group-title="INDIA - الهند",IN: PTC NEWS (PUNJABI)
+http://a.norzro.cfd:80/8667593288/2505245402/652751
+#EXTINF:-1 tvg-id="" tvg-name="IN: PTC PUNJABI" tvg-logo="" group-title="INDIA - الهند",IN: PTC PUNJABI
+http://a.norzro.cfd:80/8667593288/2505245402/652750
+#EXTINF:-1 tvg-id="" tvg-name="IN: PTV SPORTS HD" tvg-logo="" group-title="INDIA - الهند",IN: PTV SPORTS HD
+http://a.norzro.cfd:80/8667593288/2505245402/652611
+#EXTINF:-1 tvg-id="" tvg-name="IN: Punjab - GDNS Ludhiana (Spiritua)" tvg-logo="" group-title="INDIA - الهند",IN: Punjab - GDNS Ludhiana (Spiritua)
+http://a.norzro.cfd:80/8667593288/2505245402/652565
+#EXTINF:-1 tvg-id="" tvg-name="IN: PUNJABI TV" tvg-logo="" group-title="INDIA - الهند",IN: PUNJABI TV
+http://a.norzro.cfd:80/8667593288/2505245402/652749
+#EXTINF:-1 tvg-id="" tvg-name="IN: Punjab - Prime Asia TV" tvg-logo="" group-title="INDIA - الهند",IN: Punjab - Prime Asia TV
+http://a.norzro.cfd:80/8667593288/2505245402/652522
+#EXTINF:-1 tvg-id="" tvg-name="IN: Punjab - Sada TV" tvg-logo="" group-title="INDIA - الهند",IN: Punjab - Sada TV
+http://a.norzro.cfd:80/8667593288/2505245402/652523
+#EXTINF:-1 tvg-id="" tvg-name="IN: Punjab - Sangat TV (Spiritua)" tvg-logo="" group-title="INDIA - الهند",IN: Punjab - Sangat TV (Spiritua)
+http://a.norzro.cfd:80/8667593288/2505245402/652524
+#EXTINF:-1 tvg-id="" tvg-name="IN: Punjab - Sikh Spiritual Centre Rexdale" tvg-logo="" group-title="INDIA - الهند",IN: Punjab - Sikh Spiritual Centre Rexdale
+http://a.norzro.cfd:80/8667593288/2505245402/652525
+#EXTINF:-1 tvg-id="" tvg-name="IN: Punjab - Steelbird Music" tvg-logo="" group-title="INDIA - الهند",IN: Punjab - Steelbird Music
+http://a.norzro.cfd:80/8667593288/2505245402/652526
+#EXTINF:-1 tvg-id="" tvg-name="IN: Puthiya Thalamurai" tvg-logo="" group-title="INDIA - الهند",IN: Puthiya Thalamurai
+http://a.norzro.cfd:80/8667593288/2505245402/652661
+#EXTINF:-1 tvg-id="" tvg-name="IN: RAJ DIGITAL PLUS" tvg-logo="" group-title="INDIA - الهند",IN: RAJ DIGITAL PLUS
+http://a.norzro.cfd:80/8667593288/2505245402/652636
+#EXTINF:-1 tvg-id="" tvg-name="IN: Raj Musix" tvg-logo="" group-title="INDIA - الهند",IN: Raj Musix
+http://a.norzro.cfd:80/8667593288/2505245402/652635
+#EXTINF:-1 tvg-id="" tvg-name="IN: Raj News" tvg-logo="" group-title="INDIA - الهند",IN: Raj News
+http://a.norzro.cfd:80/8667593288/2505245402/652634
+#EXTINF:-1 tvg-id="" tvg-name="IN: RAJ NEWS KANNADA" tvg-logo="" group-title="INDIA - الهند",IN: RAJ NEWS KANNADA
+http://a.norzro.cfd:80/8667593288/2505245402/652748
+#EXTINF:-1 tvg-id="" tvg-name="IN: Raj News Telugu" tvg-logo="" group-title="INDIA - الهند",IN: Raj News Telugu
+http://a.norzro.cfd:80/8667593288/2505245402/652659
+#EXTINF:-1 tvg-id="" tvg-name="IN: RAJ TV" tvg-logo="" group-title="INDIA - الهند",IN: RAJ TV
+http://a.norzro.cfd:80/8667593288/2505245402/652747
+#EXTINF:-1 tvg-id="" tvg-name="IN: Republic Bharat" tvg-logo="" group-title="INDIA - الهند",IN: Republic Bharat
+http://a.norzro.cfd:80/8667593288/2505245402/652527
+#EXTINF:-1 tvg-id="" tvg-name="IN: Rishtey Cineplex" tvg-logo="" group-title="INDIA - الهند",IN: Rishtey Cineplex
+http://a.norzro.cfd:80/8667593288/2505245402/652528
+#EXTINF:-1 tvg-id="" tvg-name="IN: RISHTEY EUROPE" tvg-logo="" group-title="INDIA - الهند",IN: RISHTEY EUROPE
+http://a.norzro.cfd:80/8667593288/2505245402/652746
+#EXTINF:-1 tvg-id="" tvg-name="IN: SAB" tvg-logo="" group-title="INDIA - الهند",IN: SAB
+http://a.norzro.cfd:80/8667593288/2505245402/652745
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sadhna TV (Spiritua)" tvg-logo="" group-title="INDIA - الهند",IN: Sadhna TV (Spiritua)
+http://a.norzro.cfd:80/8667593288/2505245402/652537
+#EXTINF:-1 tvg-id="" tvg-name="IN: SAKSHI TV" tvg-logo="" group-title="INDIA - الهند",IN: SAKSHI TV
+http://a.norzro.cfd:80/8667593288/2505245402/652744
+#EXTINF:-1 tvg-id="" tvg-name="IN: SANGAT TV" tvg-logo="" group-title="INDIA - الهند",IN: SANGAT TV
+http://a.norzro.cfd:80/8667593288/2505245402/652743
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sangeet Bangla" tvg-logo="" group-title="INDIA - الهند",IN: Sangeet Bangla
+http://a.norzro.cfd:80/8667593288/2505245402/652633
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sanskaar TV (Spiritua)" tvg-logo="" group-title="INDIA - الهند",IN: Sanskaar TV (Spiritua)
+http://a.norzro.cfd:80/8667593288/2505245402/652538
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sanskar" tvg-logo="" group-title="INDIA - الهند",IN: Sanskar
+http://a.norzro.cfd:80/8667593288/2505245402/652742
+#EXTINF:-1 tvg-id="" tvg-name="IN: SANSKAR TV" tvg-logo="" group-title="INDIA - الهند",IN: SANSKAR TV
+http://a.norzro.cfd:80/8667593288/2505245402/652618
+#EXTINF:-1 tvg-id="" tvg-name="IN: SARDARI TV" tvg-logo="" group-title="INDIA - الهند",IN: SARDARI TV
+http://a.norzro.cfd:80/8667593288/2505245402/652741
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sarv Dharam Sangam (Spiritua)" tvg-logo="" group-title="INDIA - الهند",IN: Sarv Dharam Sangam (Spiritua)
+http://a.norzro.cfd:80/8667593288/2505245402/652539
+#EXTINF:-1 tvg-id="" tvg-name="IN: SKY SPORTS 3 4K" tvg-logo="" group-title="INDIA - الهند",IN: SKY SPORTS 3 4K
+http://a.norzro.cfd:80/8667593288/2505245402/652595
+#EXTINF:-1 tvg-id="" tvg-name="IN: SKY SPORTS CRICKET 4K" tvg-logo="" group-title="INDIA - الهند",IN: SKY SPORTS CRICKET 4K
+http://a.norzro.cfd:80/8667593288/2505245402/652597
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sky Sports Cricket FHD" tvg-logo="" group-title="INDIA - الهند",IN: Sky Sports Cricket FHD
+http://a.norzro.cfd:80/8667593288/2505245402/652596
+#EXTINF:-1 tvg-id="" tvg-name="IN: SKY SPORTS HD CRICKET" tvg-logo="" group-title="INDIA - الهند",IN: SKY SPORTS HD CRICKET
+http://a.norzro.cfd:80/8667593288/2505245402/652598
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONIC NICKELODEON" tvg-logo="" group-title="INDIA - الهند",IN: SONIC NICKELODEON
+http://a.norzro.cfd:80/8667593288/2505245402/652740
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY AATH" tvg-logo="" group-title="INDIA - الهند",IN: SONY AATH
+http://a.norzro.cfd:80/8667593288/2505245402/652632
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY HD" tvg-logo="" group-title="INDIA - الهند",IN: SONY HD
+http://a.norzro.cfd:80/8667593288/2505245402/652617
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY MARATHI" tvg-logo="" group-title="INDIA - الهند",IN: SONY MARATHI
+http://a.norzro.cfd:80/8667593288/2505245402/652739
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony Max" tvg-logo="" group-title="INDIA - الهند",IN: Sony Max
+http://a.norzro.cfd:80/8667593288/2505245402/652542
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony MAX2" tvg-logo="" group-title="INDIA - الهند",IN: Sony MAX2
+http://a.norzro.cfd:80/8667593288/2505245402/652541
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY MAX 2" tvg-logo="" group-title="INDIA - الهند",IN: SONY MAX 2
+http://a.norzro.cfd:80/8667593288/2505245402/652738
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY MAX HD" tvg-logo="" group-title="INDIA - الهند",IN: SONY MAX HD
+http://a.norzro.cfd:80/8667593288/2505245402/652615
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY MIX" tvg-logo="" group-title="INDIA - الهند",IN: SONY MIX
+http://a.norzro.cfd:80/8667593288/2505245402/652737
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony Pal" tvg-logo="" group-title="INDIA - الهند",IN: Sony Pal
+http://a.norzro.cfd:80/8667593288/2505245402/652543
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY pal HD" tvg-logo="" group-title="INDIA - الهند",IN: SONY pal HD
+http://a.norzro.cfd:80/8667593288/2505245402/652614
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY PIX" tvg-logo="" group-title="INDIA - الهند",IN: SONY PIX
+http://a.norzro.cfd:80/8667593288/2505245402/652529
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony SAB" tvg-logo="" group-title="INDIA - الهند",IN: Sony SAB
+http://a.norzro.cfd:80/8667593288/2505245402/652544
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY SAB (4K)" tvg-logo="" group-title="INDIA - الهند",IN: SONY SAB (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652680
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY SAB UK" tvg-logo="" group-title="INDIA - الهند",IN: SONY SAB UK
+http://a.norzro.cfd:80/8667593288/2505245402/652736
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY SET (4K)" tvg-logo="" group-title="INDIA - الهند",IN: SONY SET (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652677
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony SPORT1 HD" tvg-logo="" group-title="INDIA - الهند",IN: Sony SPORT1 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652540
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY SPORTS 1 HD" tvg-logo="" group-title="INDIA - الهند",IN: SONY SPORTS 1 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652605
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY SPORTS 3 HD" tvg-logo="" group-title="INDIA - الهند",IN: SONY SPORTS 3 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652604
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY SPORTS 5 HD" tvg-logo="" group-title="INDIA - الهند",IN: SONY SPORTS 5 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652603
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY TEN 1" tvg-logo="" group-title="INDIA - الهند",IN: SONY TEN 1
+http://a.norzro.cfd:80/8667593288/2505245402/652735
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY TEN 1 HD (4K)" tvg-logo="" group-title="INDIA - الهند",IN: SONY TEN 1 HD (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652589
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony Ten 2" tvg-logo="" group-title="INDIA - الهند",IN: Sony Ten 2
+http://a.norzro.cfd:80/8667593288/2505245402/652546
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY TEN 2 HD (4K)" tvg-logo="" group-title="INDIA - الهند",IN: SONY TEN 2 HD (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652588
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony Ten 3" tvg-logo="" group-title="INDIA - الهند",IN: Sony Ten 3
+http://a.norzro.cfd:80/8667593288/2505245402/652547
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY TEN 3 HD (4K)" tvg-logo="" group-title="INDIA - الهند",IN: SONY TEN 3 HD (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652587
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY TV ASIA" tvg-logo="" group-title="INDIA - الهند",IN: SONY TV ASIA
+http://a.norzro.cfd:80/8667593288/2505245402/652734
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY TV HD" tvg-logo="" group-title="INDIA - الهند",IN: SONY TV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652676
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony TV (UK)" tvg-logo="" group-title="INDIA - الهند",IN: Sony TV (UK)
+http://a.norzro.cfd:80/8667593288/2505245402/652545
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony TV UK" tvg-logo="" group-title="INDIA - الهند",IN: Sony TV UK
+http://a.norzro.cfd:80/8667593288/2505245402/652733
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony Wah" tvg-logo="" group-title="INDIA - الهند",IN: Sony Wah
+http://a.norzro.cfd:80/8667593288/2505245402/652548
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sony Yay" tvg-logo="" group-title="INDIA - الهند",IN: Sony Yay
+http://a.norzro.cfd:80/8667593288/2505245402/652549
+#EXTINF:-1 tvg-id="" tvg-name="IN: SONY YAY!" tvg-logo="" group-title="INDIA - الهند",IN: SONY YAY!
+http://a.norzro.cfd:80/8667593288/2505245402/652530
+#EXTINF:-1 tvg-id="" tvg-name="IN: SPORTS 18 HD" tvg-logo="" group-title="INDIA - الهند",IN: SPORTS 18 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652590
+#EXTINF:-1 tvg-id="" tvg-name="IN: SRI SANKARA TV" tvg-logo="" group-title="INDIA - الهند",IN: SRI SANKARA TV
+http://a.norzro.cfd:80/8667593288/2505245402/652732
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR BHARAT" tvg-logo="" group-title="INDIA - الهند",IN: STAR BHARAT
+http://a.norzro.cfd:80/8667593288/2505245402/652731
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Bharat (UK)" tvg-logo="" group-title="INDIA - الهند",IN: Star Bharat (UK)
+http://a.norzro.cfd:80/8667593288/2505245402/652550
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR GOLD" tvg-logo="" group-title="INDIA - الهند",IN: STAR GOLD
+http://a.norzro.cfd:80/8667593288/2505245402/652730
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR GOLD 2" tvg-logo="" group-title="INDIA - الهند",IN: STAR GOLD 2
+http://a.norzro.cfd:80/8667593288/2505245402/652670
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR GOLD HD" tvg-logo="" group-title="INDIA - الهند",IN: STAR GOLD HD
+http://a.norzro.cfd:80/8667593288/2505245402/652631
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR GOLD HD UK" tvg-logo="" group-title="INDIA - الهند",IN: STAR GOLD HD UK
+http://a.norzro.cfd:80/8667593288/2505245402/652671
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR GOLD SELECT" tvg-logo="" group-title="INDIA - الهند",IN: STAR GOLD SELECT
+http://a.norzro.cfd:80/8667593288/2505245402/652729
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Gold (UK)" tvg-logo="" group-title="INDIA - الهند",IN: Star Gold (UK)
+http://a.norzro.cfd:80/8667593288/2505245402/652551
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR JALSHA" tvg-logo="" group-title="INDIA - الهند",IN: STAR JALSHA
+http://a.norzro.cfd:80/8667593288/2505245402/652728
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Jalsha Movies" tvg-logo="" group-title="INDIA - الهند",IN: Star Jalsha Movies
+http://a.norzro.cfd:80/8667593288/2505245402/652727
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR Maa Gold" tvg-logo="" group-title="INDIA - الهند",IN: STAR Maa Gold
+http://a.norzro.cfd:80/8667593288/2505245402/652531
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR MAA MOVIES" tvg-logo="" group-title="INDIA - الهند",IN: STAR MAA MOVIES
+http://a.norzro.cfd:80/8667593288/2505245402/652726
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR Movies" tvg-logo="" group-title="INDIA - الهند",IN: STAR Movies
+http://a.norzro.cfd:80/8667593288/2505245402/652630
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR PLUS" tvg-logo="" group-title="INDIA - الهند",IN: STAR PLUS
+http://a.norzro.cfd:80/8667593288/2505245402/652725
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR PLUS (4K)" tvg-logo="" group-title="INDIA - الهند",IN: STAR PLUS (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652683
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR PLUS (UK)" tvg-logo="" group-title="INDIA - الهند",IN: STAR PLUS (UK)
+http://a.norzro.cfd:80/8667593288/2505245402/652651
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR SPORTS 1" tvg-logo="" group-title="INDIA - الهند",IN: STAR SPORTS 1
+http://a.norzro.cfd:80/8667593288/2505245402/652532
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR SPORTS 1 HD" tvg-logo="" group-title="INDIA - الهند",IN: STAR SPORTS 1 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652626
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Sports 1 ᴴᴰ (4K)" tvg-logo="" group-title="INDIA - الهند",IN: Star Sports 1 ᴴᴰ (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652586
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR SPORTS 1 HD HINDI  (4K)" tvg-logo="" group-title="INDIA - الهند",IN: STAR SPORTS 1 HD HINDI  (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652583
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Sports 1 [Live During Events Only]" tvg-logo="" group-title="INDIA - الهند",IN: Star Sports 1 [Live During Events Only]
+http://a.norzro.cfd:80/8667593288/2505245402/652724
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR SPORTS 2" tvg-logo="" group-title="INDIA - الهند",IN: STAR SPORTS 2
+http://a.norzro.cfd:80/8667593288/2505245402/652533
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR SPORTS 2 HD" tvg-logo="" group-title="INDIA - الهند",IN: STAR SPORTS 2 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652723
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR SPORTS 2 HD (4K)" tvg-logo="" group-title="INDIA - الهند",IN: STAR SPORTS 2 HD (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652582
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR SPORTS 3" tvg-logo="" group-title="INDIA - الهند",IN: STAR SPORTS 3
+http://a.norzro.cfd:80/8667593288/2505245402/652722
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Sports 3 ᴴᴰ (4K)" tvg-logo="" group-title="INDIA - الهند",IN: Star Sports 3 ᴴᴰ (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652585
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Sports 3 Hindi" tvg-logo="" group-title="INDIA - الهند",IN: Star Sports 3 Hindi
+http://a.norzro.cfd:80/8667593288/2505245402/652721
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Sports Hindi 1" tvg-logo="" group-title="INDIA - الهند",IN: Star Sports Hindi 1
+http://a.norzro.cfd:80/8667593288/2505245402/652552
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR SPORTS SELECT 1" tvg-logo="" group-title="INDIA - الهند",IN: STAR SPORTS SELECT 1
+http://a.norzro.cfd:80/8667593288/2505245402/652534
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR SPORTS SELECT 1 (4K)" tvg-logo="" group-title="INDIA - الهند",IN: STAR SPORTS SELECT 1 (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652581
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Sports Select 2" tvg-logo="" group-title="INDIA - الهند",IN: Star Sports Select 2
+http://a.norzro.cfd:80/8667593288/2505245402/652553
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Sports Select 2 (4K)" tvg-logo="" group-title="INDIA - الهند",IN: Star Sports Select 2 (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652584
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR SPORTS SELECT 2 [Live During Events Only]" tvg-logo="" group-title="INDIA - الهند",IN: STAR SPORTS SELECT 2 [Live During Events Only]
+http://a.norzro.cfd:80/8667593288/2505245402/652720
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR UTSAV" tvg-logo="" group-title="INDIA - الهند",IN: STAR UTSAV
+http://a.norzro.cfd:80/8667593288/2505245402/652653
+#EXTINF:-1 tvg-id="" tvg-name="IN: Star Utsav Movies" tvg-logo="" group-title="INDIA - الهند",IN: Star Utsav Movies
+http://a.norzro.cfd:80/8667593288/2505245402/652719
+#EXTINF:-1 tvg-id="" tvg-name="IN: STAR VIJAY" tvg-logo="" group-title="INDIA - الهند",IN: STAR VIJAY
+http://a.norzro.cfd:80/8667593288/2505245402/652718
+#EXTINF:-1 tvg-id="" tvg-name="IN: STARZPLAY CricLife 1 (MATCH TIME)" tvg-logo="" group-title="INDIA - الهند",IN: STARZPLAY CricLife 1 (MATCH TIME)
+http://a.norzro.cfd:80/8667593288/2505245402/652535
+#EXTINF:-1 tvg-id="" tvg-name="IN: SUN LIFE" tvg-logo="" group-title="INDIA - الهند",IN: SUN LIFE
+http://a.norzro.cfd:80/8667593288/2505245402/652717
+#EXTINF:-1 tvg-id="" tvg-name="IN: SUN TV" tvg-logo="" group-title="INDIA - الهند",IN: SUN TV
+http://a.norzro.cfd:80/8667593288/2505245402/652716
+#EXTINF:-1 tvg-id="" tvg-name="IN: SUN TV (USA)" tvg-logo="" group-title="INDIA - الهند",IN: SUN TV (USA)
+http://a.norzro.cfd:80/8667593288/2505245402/652536
+#EXTINF:-1 tvg-id="" tvg-name="IN: SUPERSPORTS CRICKET [Live During Events Only]" tvg-logo="" group-title="INDIA - الهند",IN: SUPERSPORTS CRICKET [Live During Events Only]
+http://a.norzro.cfd:80/8667593288/2505245402/652606
+#EXTINF:-1 tvg-id="" tvg-name="IN: SURYA TV Malayam" tvg-logo="" group-title="INDIA - الهند",IN: SURYA TV Malayam
+http://a.norzro.cfd:80/8667593288/2505245402/652657
+#EXTINF:-1 tvg-id="" tvg-name="IN: SVBC" tvg-logo="" group-title="INDIA - الهند",IN: SVBC
+http://a.norzro.cfd:80/8667593288/2505245402/652629
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAKBEER TV UK" tvg-logo="" group-title="INDIA - الهند",IN: TAKBEER TV UK
+http://a.norzro.cfd:80/8667593288/2505245402/652715
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Aditya TV" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Aditya TV
+http://a.norzro.cfd:80/8667593288/2505245402/652554
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Jaya Max" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Jaya Max
+http://a.norzro.cfd:80/8667593288/2505245402/652555
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Jaya Plus" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Jaya Plus
+http://a.norzro.cfd:80/8667593288/2505245402/652556
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Jaya TV" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Jaya TV
+http://a.norzro.cfd:80/8667593288/2505245402/652557
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- KTV" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- KTV
+http://a.norzro.cfd:80/8667593288/2505245402/652558
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Makkal TV" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Makkal TV
+http://a.norzro.cfd:80/8667593288/2505245402/652496
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Nambikkai" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Nambikkai
+http://a.norzro.cfd:80/8667593288/2505245402/652497
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Polimer News" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Polimer News
+http://a.norzro.cfd:80/8667593288/2505245402/652498
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Puthuyugam TV" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Puthuyugam TV
+http://a.norzro.cfd:80/8667593288/2505245402/652499
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Raj Digital Plus" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Raj Digital Plus
+http://a.norzro.cfd:80/8667593288/2505245402/652500
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Raj Musix" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Raj Musix
+http://a.norzro.cfd:80/8667593288/2505245402/652501
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Raj TV" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Raj TV
+http://a.norzro.cfd:80/8667593288/2505245402/652502
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL_Seithigal TV" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL_Seithigal TV
+http://a.norzro.cfd:80/8667593288/2505245402/652509
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Sun Life" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Sun Life
+http://a.norzro.cfd:80/8667593288/2505245402/652504
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Sun Music" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Sun Music
+http://a.norzro.cfd:80/8667593288/2505245402/652505
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Sun News" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Sun News
+http://a.norzro.cfd:80/8667593288/2505245402/652506
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Sun TV" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Sun TV
+http://a.norzro.cfd:80/8667593288/2505245402/652507
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- SVBC (Spiritua)" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- SVBC (Spiritua)
+http://a.norzro.cfd:80/8667593288/2505245402/652503
+#EXTINF:-1 tvg-id="" tvg-name="IN: TAMIL- Tunes 6" tvg-logo="" group-title="INDIA - الهند",IN: TAMIL- Tunes 6
+http://a.norzro.cfd:80/8667593288/2505245402/652508
+#EXTINF:-1 tvg-id="" tvg-name="IN: TELUGU- ABN Andhra Jyothi" tvg-logo="" group-title="INDIA - الهند",IN: TELUGU- ABN Andhra Jyothi
+http://a.norzro.cfd:80/8667593288/2505245402/652510
+#EXTINF:-1 tvg-id="" tvg-name="IN: TELUGU- CARTOON NETWORK" tvg-logo="" group-title="INDIA - الهند",IN: TELUGU- CARTOON NETWORK
+http://a.norzro.cfd:80/8667593288/2505245402/652511
+#EXTINF:-1 tvg-id="" tvg-name="IN: TELUGU- Gemini Movies" tvg-logo="" group-title="INDIA - الهند",IN: TELUGU- Gemini Movies
+http://a.norzro.cfd:80/8667593288/2505245402/652512
+#EXTINF:-1 tvg-id="" tvg-name="IN: TELUGU- Maa Gold" tvg-logo="" group-title="INDIA - الهند",IN: TELUGU- Maa Gold
+http://a.norzro.cfd:80/8667593288/2505245402/652513
+#EXTINF:-1 tvg-id="" tvg-name="IN: TELUGU- Maha Movies" tvg-logo="" group-title="INDIA - الهند",IN: TELUGU- Maha Movies
+http://a.norzro.cfd:80/8667593288/2505245402/652514
+#EXTINF:-1 tvg-id="" tvg-name="IN: TELUGU- TV9 Telugu" tvg-logo="" group-title="INDIA - الهند",IN: TELUGU- TV9 Telugu
+http://a.norzro.cfd:80/8667593288/2505245402/652515
+#EXTINF:-1 tvg-id="" tvg-name="IN: TEN 1" tvg-logo="" group-title="INDIA - الهند",IN: TEN 1
+http://a.norzro.cfd:80/8667593288/2505245402/652714
+#EXTINF:-1 tvg-id="" tvg-name="IN: TEN 2" tvg-logo="" group-title="INDIA - الهند",IN: TEN 2
+http://a.norzro.cfd:80/8667593288/2505245402/652713
+#EXTINF:-1 tvg-id="" tvg-name="IN: TEN SPORTS HD (PK)" tvg-logo="" group-title="INDIA - الهند",IN: TEN SPORTS HD (PK)
+http://a.norzro.cfd:80/8667593288/2505245402/652608
+#EXTINF:-1 tvg-id="" tvg-name="IN: Times Now" tvg-logo="" group-title="INDIA - الهند",IN: Times Now
+http://a.norzro.cfd:80/8667593288/2505245402/652517
+#EXTINF:-1 tvg-id="" tvg-name="IN: TLC Hindi" tvg-logo="" group-title="INDIA - الهند",IN: TLC Hindi
+http://a.norzro.cfd:80/8667593288/2505245402/652516
+#EXTINF:-1 tvg-id="" tvg-name="IN: Tom And Jerry" tvg-logo="" group-title="INDIA - الهند",IN: Tom And Jerry
+http://a.norzro.cfd:80/8667593288/2505245402/652578
+#EXTINF:-1 tvg-id="" tvg-name="IN: TRAVEL XP" tvg-logo="" group-title="INDIA - الهند",IN: TRAVEL XP
+http://a.norzro.cfd:80/8667593288/2505245402/652712
+#EXTINF:-1 tvg-id="" tvg-name="IN: Travel XP Hindi" tvg-logo="" group-title="INDIA - الهند",IN: Travel XP Hindi
+http://a.norzro.cfd:80/8667593288/2505245402/652518
+#EXTINF:-1 tvg-id="" tvg-name="IN: &TV" tvg-logo="" group-title="INDIA - الهند",IN: &TV
+http://a.norzro.cfd:80/8667593288/2505245402/652822
+#EXTINF:-1 tvg-id="" tvg-name="IN: TV9" tvg-logo="" group-title="INDIA - الهند",IN: TV9
+http://a.norzro.cfd:80/8667593288/2505245402/652660
+#EXTINF:-1 tvg-id="" tvg-name="IN: TV9 GUJARATI" tvg-logo="" group-title="INDIA - الهند",IN: TV9 GUJARATI
+http://a.norzro.cfd:80/8667593288/2505245402/652711
+#EXTINF:-1 tvg-id="" tvg-name="IN: TV9 TELUGU" tvg-logo="" group-title="INDIA - الهند",IN: TV9 TELUGU
+http://a.norzro.cfd:80/8667593288/2505245402/652710
+#EXTINF:-1 tvg-id="" tvg-name="IN: Udaya" tvg-logo="" group-title="INDIA - الهند",IN: Udaya
+http://a.norzro.cfd:80/8667593288/2505245402/652709
+#EXTINF:-1 tvg-id="" tvg-name="IN: UTSAV BHARAT" tvg-logo="" group-title="INDIA - الهند",IN: UTSAV BHARAT
+http://a.norzro.cfd:80/8667593288/2505245402/652708
+#EXTINF:-1 tvg-id="" tvg-name="IN: UTSAV BHARAT UK" tvg-logo="" group-title="INDIA - الهند",IN: UTSAV BHARAT UK
+http://a.norzro.cfd:80/8667593288/2505245402/652678
+#EXTINF:-1 tvg-id="" tvg-name="IN: UTSAV GOLD" tvg-logo="" group-title="INDIA - الهند",IN: UTSAV GOLD
+http://a.norzro.cfd:80/8667593288/2505245402/652707
+#EXTINF:-1 tvg-id="" tvg-name="IN: UTSAV PLUS" tvg-logo="" group-title="INDIA - الهند",IN: UTSAV PLUS
+http://a.norzro.cfd:80/8667593288/2505245402/652706
+#EXTINF:-1 tvg-id="" tvg-name="IN: UTV" tvg-logo="" group-title="INDIA - الهند",IN: UTV
+http://a.norzro.cfd:80/8667593288/2505245402/652705
+#EXTINF:-1 tvg-id="" tvg-name="IN: UTV MOVIES" tvg-logo="" group-title="INDIA - الهند",IN: UTV MOVIES
+http://a.norzro.cfd:80/8667593288/2505245402/652704
+#EXTINF:-1 tvg-id="" tvg-name="IN: WATAN HD" tvg-logo="" group-title="INDIA - الهند",IN: WATAN HD
+http://a.norzro.cfd:80/8667593288/2505245402/652593
+#EXTINF:-1 tvg-id="" tvg-name="IN: WILLOW 4K" tvg-logo="" group-title="INDIA - الهند",IN: WILLOW 4K
+http://a.norzro.cfd:80/8667593288/2505245402/652600
+#EXTINF:-1 tvg-id="" tvg-name="IN: WILLOW CRICKET" tvg-logo="" group-title="INDIA - الهند",IN: WILLOW CRICKET
+http://a.norzro.cfd:80/8667593288/2505245402/652703
+#EXTINF:-1 tvg-id="" tvg-name="IN: WILLOW CRICKET HD" tvg-logo="" group-title="INDIA - الهند",IN: WILLOW CRICKET HD
+http://a.norzro.cfd:80/8667593288/2505245402/652652
+#EXTINF:-1 tvg-id="" tvg-name="IN: WILLOW HD (4K)" tvg-logo="" group-title="INDIA - الهند",IN: WILLOW HD (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652580
+#EXTINF:-1 tvg-id="" tvg-name="IN: Willow Xtra CRICKET" tvg-logo="" group-title="INDIA - الهند",IN: Willow Xtra CRICKET
+http://a.norzro.cfd:80/8667593288/2505245402/652594
+#EXTINF:-1 tvg-id="" tvg-name="IN: WILLOW XTRA HD" tvg-logo="" group-title="INDIA - الهند",IN: WILLOW XTRA HD
+http://a.norzro.cfd:80/8667593288/2505245402/652599
+#EXTINF:-1 tvg-id="" tvg-name="IN: Wion TV" tvg-logo="" group-title="INDIA - الهند",IN: Wion TV
+http://a.norzro.cfd:80/8667593288/2505245402/652519
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE 24 KALAK" tvg-logo="" group-title="INDIA - الهند",IN: ZEE 24 KALAK
+http://a.norzro.cfd:80/8667593288/2505245402/652702
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE ACTION" tvg-logo="" group-title="INDIA - الهند",IN: ZEE ACTION
+http://a.norzro.cfd:80/8667593288/2505245402/652701
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE ANMOL" tvg-logo="" group-title="INDIA - الهند",IN: ZEE ANMOL
+http://a.norzro.cfd:80/8667593288/2505245402/652679
+#EXTINF:-1 tvg-id="" tvg-name="IN: Zee Anmol Cinema" tvg-logo="" group-title="INDIA - الهند",IN: Zee Anmol Cinema
+http://a.norzro.cfd:80/8667593288/2505245402/652520
+#EXTINF:-1 tvg-id="" tvg-name="IN: Zee Bangla" tvg-logo="" group-title="INDIA - الهند",IN: Zee Bangla
+http://a.norzro.cfd:80/8667593288/2505245402/652649
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE BANGLA CINEMA" tvg-logo="" group-title="INDIA - الهند",IN: ZEE BANGLA CINEMA
+http://a.norzro.cfd:80/8667593288/2505245402/652700
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE BOLLYWOOD" tvg-logo="" group-title="INDIA - الهند",IN: ZEE BOLLYWOOD
+http://a.norzro.cfd:80/8667593288/2505245402/652699
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE BUSINESS" tvg-logo="" group-title="INDIA - الهند",IN: ZEE BUSINESS
+http://a.norzro.cfd:80/8667593288/2505245402/652628
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE CAFEE HD" tvg-logo="" group-title="INDIA - الهند",IN: ZEE CAFEE HD
+http://a.norzro.cfd:80/8667593288/2505245402/652612
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE CINEMA" tvg-logo="" group-title="INDIA - الهند",IN: ZEE CINEMA
+http://a.norzro.cfd:80/8667593288/2505245402/652698
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE CINEMA HD" tvg-logo="" group-title="INDIA - الهند",IN: ZEE CINEMA HD
+http://a.norzro.cfd:80/8667593288/2505245402/652673
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE CINEMA UK" tvg-logo="" group-title="INDIA - الهند",IN: ZEE CINEMA UK
+http://a.norzro.cfd:80/8667593288/2505245402/652672
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE CINEMA USA" tvg-logo="" group-title="INDIA - الهند",IN: ZEE CINEMA USA
+http://a.norzro.cfd:80/8667593288/2505245402/652697
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE CLASSIC" tvg-logo="" group-title="INDIA - الهند",IN: ZEE CLASSIC
+http://a.norzro.cfd:80/8667593288/2505245402/652696
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE HINDUSTAN" tvg-logo="" group-title="INDIA - الهند",IN: ZEE HINDUSTAN
+http://a.norzro.cfd:80/8667593288/2505245402/652695
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE MARATHI" tvg-logo="" group-title="INDIA - الهند",IN: ZEE MARATHI
+http://a.norzro.cfd:80/8667593288/2505245402/652694
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE NEWS" tvg-logo="" group-title="INDIA - الهند",IN: ZEE NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652693
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE PUNJABI" tvg-logo="" group-title="INDIA - الهند",IN: ZEE PUNJABI
+http://a.norzro.cfd:80/8667593288/2505245402/652692
+#EXTINF:-1 tvg-id="" tvg-name="IN: Zee Rajasthan News" tvg-logo="" group-title="INDIA - الهند",IN: Zee Rajasthan News
+http://a.norzro.cfd:80/8667593288/2505245402/652627
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE Salaam" tvg-logo="" group-title="INDIA - الهند",IN: ZEE Salaam
+http://a.norzro.cfd:80/8667593288/2505245402/652691
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE TALKIES" tvg-logo="" group-title="INDIA - الهند",IN: ZEE TALKIES
+http://a.norzro.cfd:80/8667593288/2505245402/652690
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE TAMIL" tvg-logo="" group-title="INDIA - الهند",IN: ZEE TAMIL
+http://a.norzro.cfd:80/8667593288/2505245402/652689
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE TELUGU" tvg-logo="" group-title="INDIA - الهند",IN: ZEE TELUGU
+http://a.norzro.cfd:80/8667593288/2505245402/652688
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE TV HD" tvg-logo="" group-title="INDIA - الهند",IN: ZEE TV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652687
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE TV HD (4K)" tvg-logo="" group-title="INDIA - الهند",IN: ZEE TV HD (4K)
+http://a.norzro.cfd:80/8667593288/2505245402/652684
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZEE TV UK" tvg-logo="" group-title="INDIA - الهند",IN: ZEE TV UK
+http://a.norzro.cfd:80/8667593288/2505245402/652686
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZING" tvg-logo="" group-title="INDIA - الهند",IN: ZING
+http://a.norzro.cfd:80/8667593288/2505245402/652567
+#EXTINF:-1 tvg-id="" tvg-name="IN: ZOOM" tvg-logo="" group-title="INDIA - الهند",IN: ZOOM
+http://a.norzro.cfd:80/8667593288/2505245402/652685
+
+#EXTINF:-1 tvg-id="" tvg-name="PK: 24 NEWS HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: 24 NEWS HD
+http://a.norzro.cfd:80/8667593288/2505245402/652492
+#EXTINF:-1 tvg-id="" tvg-name="PK: 8XM HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: 8XM HD
+http://a.norzro.cfd:80/8667593288/2505245402/652356
+#EXTINF:-1 tvg-id="" tvg-name="PK: 92 NEWS HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: 92 NEWS HD
+http://a.norzro.cfd:80/8667593288/2505245402/652355
+#EXTINF:-1 tvg-id="" tvg-name="PK: 9X Jalwa HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: 9X Jalwa HD
+http://a.norzro.cfd:80/8667593288/2505245402/652365
+#EXTINF:-1 tvg-id="" tvg-name="PK: AAJ ENTERTAINMENT HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: AAJ ENTERTAINMENT HD
+http://a.norzro.cfd:80/8667593288/2505245402/652490
+#EXTINF:-1 tvg-id="" tvg-name="PK: AAJ NEWS HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: AAJ NEWS HD
+http://a.norzro.cfd:80/8667593288/2505245402/652489
+#EXTINF:-1 tvg-id="" tvg-name="PK: AAP News HD PK" tvg-logo="" group-title="PAKISTAN - باكستان",PK: AAP News HD PK
+http://a.norzro.cfd:80/8667593288/2505245402/652399
+#EXTINF:-1 tvg-id="" tvg-name="PK: ABB TAK HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ABB TAK HD
+http://a.norzro.cfd:80/8667593288/2505245402/652354
+#EXTINF:-1 tvg-id="" tvg-name="PK: ABN NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ABN NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652425
+#EXTINF:-1 tvg-id="" tvg-name="PK: AHLEBAIT TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: AHLEBAIT TV
+http://a.norzro.cfd:80/8667593288/2505245402/652397
+#EXTINF:-1 tvg-id="" tvg-name="PK: Al Ehsaan TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Al Ehsaan TV
+http://a.norzro.cfd:80/8667593288/2505245402/652343
+#EXTINF:-1 tvg-id="" tvg-name="PK: AL-QURAN AL-KAREEM" tvg-logo="" group-title="PAKISTAN - باكستان",PK: AL-QURAN AL-KAREEM
+http://a.norzro.cfd:80/8667593288/2505245402/652353
+#EXTINF:-1 tvg-id="" tvg-name="PK: AL-SUNNAH Madinah Live HD (local)" tvg-logo="" group-title="PAKISTAN - باكستان",PK: AL-SUNNAH Madinah Live HD (local)
+http://a.norzro.cfd:80/8667593288/2505245402/652408
+#EXTINF:-1 tvg-id="" tvg-name="PK: ANIMAL PLANET" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ANIMAL PLANET
+http://a.norzro.cfd:80/8667593288/2505245402/652404
+#EXTINF:-1 tvg-id="" tvg-name="PK: APLUS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: APLUS
+http://a.norzro.cfd:80/8667593288/2505245402/652363
+#EXTINF:-1 tvg-id="" tvg-name="PK: APLUS EUROPE PK" tvg-logo="" group-title="PAKISTAN - باكستان",PK: APLUS EUROPE PK
+http://a.norzro.cfd:80/8667593288/2505245402/652398
+#EXTINF:-1 tvg-id="" tvg-name="PK: A PLUS HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: A PLUS HD
+http://a.norzro.cfd:80/8667593288/2505245402/652410
+#EXTINF:-1 tvg-id="" tvg-name="PK: APNA CHANNEL" tvg-logo="" group-title="PAKISTAN - باكستان",PK: APNA CHANNEL
+http://a.norzro.cfd:80/8667593288/2505245402/652488
+#EXTINF:-1 tvg-id="" tvg-name="PK: APNA STAGE SHOW" tvg-logo="" group-title="PAKISTAN - باكستان",PK: APNA STAGE SHOW
+http://a.norzro.cfd:80/8667593288/2505245402/652360
+#EXTINF:-1 tvg-id="" tvg-name="PK: APNA TV HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: APNA TV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652352
+#EXTINF:-1 tvg-id="" tvg-name="PK: ARUJ Entertainment TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ARUJ Entertainment TV
+http://a.norzro.cfd:80/8667593288/2505245402/652403
+#EXTINF:-1 tvg-id="" tvg-name="PK: ARY DIGITAL" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ARY DIGITAL
+http://a.norzro.cfd:80/8667593288/2505245402/652487
+#EXTINF:-1 tvg-id="" tvg-name="PK: ARY FAMILY" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ARY FAMILY
+http://a.norzro.cfd:80/8667593288/2505245402/652486
+#EXTINF:-1 tvg-id="" tvg-name="PK: ARY MUSIC" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ARY MUSIC
+http://a.norzro.cfd:80/8667593288/2505245402/652485
+#EXTINF:-1 tvg-id="" tvg-name="PK: ARY MUSIK" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ARY MUSIK
+http://a.norzro.cfd:80/8667593288/2505245402/652412
+#EXTINF:-1 tvg-id="" tvg-name="PK: ARY NEWS" tvg-logo="s:1:/images/HM3xx55KZnCUdlPuNC1k2P5cikx_X-5NLuSijpV3_ZjsyDHtZiJDK9wLM212tx1ly_K8WBjdS80mqtbNgqKXMw.png" group-title="PAKISTAN - باكستان",PK: ARY NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652484
+#EXTINF:-1 tvg-id="" tvg-name="PK: ARY NEWS WORLD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ARY NEWS WORLD
+http://a.norzro.cfd:80/8667593288/2505245402/652483
+#EXTINF:-1 tvg-id="" tvg-name="PK: ARY QTV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ARY QTV
+http://a.norzro.cfd:80/8667593288/2505245402/652482
+#EXTINF:-1 tvg-id="" tvg-name="PK: ARY ZAUQ" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ARY ZAUQ
+http://a.norzro.cfd:80/8667593288/2505245402/652481
+#EXTINF:-1 tvg-id="" tvg-name="PK: ARY ZINDAGI" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ARY ZINDAGI
+http://a.norzro.cfd:80/8667593288/2505245402/652480
+#EXTINF:-1 tvg-id="" tvg-name="PK: ASIA TV HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ASIA TV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652359
+#EXTINF:-1 tvg-id="" tvg-name="PK: A SPORTS HD" tvg-logo="s:1:/images/HjwEu7iTOqkLhxl1ITLIBZ0qC8NimfR2q7f5a4e02026MAK3brhRShBkdz7hDNcb.jpg" group-title="PAKISTAN - باكستان",PK: A SPORTS HD
+http://a.norzro.cfd:80/8667593288/2505245402/652491
+#EXTINF:-1 tvg-id="" tvg-name="PK: ATV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ATV
+http://a.norzro.cfd:80/8667593288/2505245402/652479
+#EXTINF:-1 tvg-id="" tvg-name="PK: AWAZ TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: AWAZ TV
+http://a.norzro.cfd:80/8667593288/2505245402/652478
+#EXTINF:-1 tvg-id="" tvg-name="PK: Barkat" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Barkat
+http://a.norzro.cfd:80/8667593288/2505245402/652345
+#EXTINF:-1 tvg-id="" tvg-name="PK: BOL ENTERTAINMENT HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: BOL ENTERTAINMENT HD
+http://a.norzro.cfd:80/8667593288/2505245402/652477
+#EXTINF:-1 tvg-id="" tvg-name="PK: CAPITAL NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: CAPITAL NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652476
+#EXTINF:-1 tvg-id="" tvg-name="PK: CARTOON NETWORK PK" tvg-logo="" group-title="PAKISTAN - باكستان",PK: CARTOON NETWORK PK
+http://a.norzro.cfd:80/8667593288/2505245402/652395
+#EXTINF:-1 tvg-id="" tvg-name="PK: CHANNEL 5" tvg-logo="" group-title="PAKISTAN - باكستان",PK: CHANNEL 5
+http://a.norzro.cfd:80/8667593288/2505245402/652420
+#EXTINF:-1 tvg-id="" tvg-name="PK: CITY 41 NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: CITY 41 NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652475
+#EXTINF:-1 tvg-id="" tvg-name="PK: City 42" tvg-logo="" group-title="PAKISTAN - باكستان",PK: City 42
+http://a.norzro.cfd:80/8667593288/2505245402/652396
+#EXTINF:-1 tvg-id="" tvg-name="PK: CITY 42 NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: CITY 42 NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652474
+#EXTINF:-1 tvg-id="" tvg-name="PK: DAWN NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: DAWN NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652473
+#EXTINF:-1 tvg-id="" tvg-name="PK: DESI TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: DESI TV
+http://a.norzro.cfd:80/8667593288/2505245402/652393
+#EXTINF:-1 tvg-id="" tvg-name="PK: DIN NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: DIN NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652472
+#EXTINF:-1 tvg-id="" tvg-name="PK: DISCOVER PAKISTAN" tvg-logo="" group-title="PAKISTAN - باكستان",PK: DISCOVER PAKISTAN
+http://a.norzro.cfd:80/8667593288/2505245402/652362
+#EXTINF:-1 tvg-id="" tvg-name="PK: DUNIYA NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: DUNIYA NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652394
+#EXTINF:-1 tvg-id="" tvg-name="PK: DUNYA NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: DUNYA NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652471
+#EXTINF:-1 tvg-id="" tvg-name="PK: EAWAZ TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: EAWAZ TV
+http://a.norzro.cfd:80/8667593288/2505245402/652357
+#EXTINF:-1 tvg-id="" tvg-name="PK: EXPRESS ENTERTAINMENT" tvg-logo="" group-title="PAKISTAN - باكستان",PK: EXPRESS ENTERTAINMENT
+http://a.norzro.cfd:80/8667593288/2505245402/652470
+#EXTINF:-1 tvg-id="" tvg-name="PK: EXPRESS NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: EXPRESS NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652469
+#EXTINF:-1 tvg-id="" tvg-name="PK: FILMAX" tvg-logo="" group-title="PAKISTAN - باكستان",PK: FILMAX
+http://a.norzro.cfd:80/8667593288/2505245402/652468
+#EXTINF:-1 tvg-id="" tvg-name="PK: FILMAZIA" tvg-logo="" group-title="PAKISTAN - باكستان",PK: FILMAZIA
+http://a.norzro.cfd:80/8667593288/2505245402/652361
+#EXTINF:-1 tvg-id="" tvg-name="PK: Gawahi TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Gawahi TV
+http://a.norzro.cfd:80/8667593288/2505245402/652342
+#EXTINF:-1 tvg-id="" tvg-name="PK: GEO ENTERTAINMENT" tvg-logo="" group-title="PAKISTAN - باكستان",PK: GEO ENTERTAINMENT
+http://a.norzro.cfd:80/8667593288/2505245402/652415
+#EXTINF:-1 tvg-id="" tvg-name="PK: GEO ENTERTAINMENT 4K" tvg-logo="" group-title="PAKISTAN - باكستان",PK: GEO ENTERTAINMENT 4K
+http://a.norzro.cfd:80/8667593288/2505245402/652414
+#EXTINF:-1 tvg-id="" tvg-name="PK: GEO KAHANI" tvg-logo="" group-title="PAKISTAN - باكستان",PK: GEO KAHANI
+http://a.norzro.cfd:80/8667593288/2505245402/652413
+#EXTINF:-1 tvg-id="" tvg-name="PK: GEO NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: GEO NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652467
+#EXTINF:-1 tvg-id="" tvg-name="PK: GEO SUPER" tvg-logo="" group-title="PAKISTAN - باكستان",PK: GEO SUPER
+http://a.norzro.cfd:80/8667593288/2505245402/652466
+#EXTINF:-1 tvg-id="" tvg-name="PK: GEO TEZZ" tvg-logo="" group-title="PAKISTAN - باكستان",PK: GEO TEZZ
+http://a.norzro.cfd:80/8667593288/2505245402/652465
+#EXTINF:-1 tvg-id="" tvg-name="PK: GEO TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: GEO TV
+http://a.norzro.cfd:80/8667593288/2505245402/652464
+#EXTINF:-1 tvg-id="" tvg-name="PK:  Geo Tv UK" tvg-logo="" group-title="PAKISTAN - باكستان",PK:  Geo Tv UK
+http://a.norzro.cfd:80/8667593288/2505245402/652349
+#EXTINF:-1 tvg-id="" tvg-name="PK: GNN NEWS HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: GNN NEWS HD
+http://a.norzro.cfd:80/8667593288/2505245402/652463
+#EXTINF:-1 tvg-id="" tvg-name="PK: Grace Network" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Grace Network
+http://a.norzro.cfd:80/8667593288/2505245402/652341
+#EXTINF:-1 tvg-id="" tvg-name="PK: GTV Network" tvg-logo="" group-title="PAKISTAN - باكستان",PK: GTV Network
+http://a.norzro.cfd:80/8667593288/2505245402/652423
+#EXTINF:-1 tvg-id="" tvg-name="PK: HADI TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: HADI TV
+http://a.norzro.cfd:80/8667593288/2505245402/652462
+#EXTINF:-1 tvg-id="" tvg-name="PK: Health TV PK" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Health TV PK
+http://a.norzro.cfd:80/8667593288/2505245402/652391
+#EXTINF:-1 tvg-id="" tvg-name="PK: Hidayat TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Hidayat TV
+http://a.norzro.cfd:80/8667593288/2505245402/652338
+#EXTINF:-1 tvg-id="" tvg-name="PK: Hum Europe" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Hum Europe
+http://a.norzro.cfd:80/8667593288/2505245402/652461
+#EXTINF:-1 tvg-id="" tvg-name="PK: HUM MASALA EUROPE" tvg-logo="" group-title="PAKISTAN - باكستان",PK: HUM MASALA EUROPE
+http://a.norzro.cfd:80/8667593288/2505245402/652358
+#EXTINF:-1 tvg-id="" tvg-name="PK: HUM MASALA TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: HUM MASALA TV
+http://a.norzro.cfd:80/8667593288/2505245402/652460
+#EXTINF:-1 tvg-id="" tvg-name="PK: HUM NEWS HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: HUM NEWS HD
+http://a.norzro.cfd:80/8667593288/2505245402/652459
+#EXTINF:-1 tvg-id="" tvg-name="PK: HUMRAAZ TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: HUMRAAZ TV
+http://a.norzro.cfd:80/8667593288/2505245402/652392
+#EXTINF:-1 tvg-id="" tvg-name="PK: HUM SITARAY HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: HUM SITARAY HD
+http://a.norzro.cfd:80/8667593288/2505245402/652458
+#EXTINF:-1 tvg-id="" tvg-name="PK: HUM TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: HUM TV
+http://a.norzro.cfd:80/8667593288/2505245402/652457
+#EXTINF:-1 tvg-id="" tvg-name="PK: IQRA TV UK" tvg-logo="" group-title="PAKISTAN - باكستان",PK: IQRA TV UK
+http://a.norzro.cfd:80/8667593288/2505245402/652456
+#EXTINF:-1 tvg-id="" tvg-name="PK: IQRA (urdu version)" tvg-logo="" group-title="PAKISTAN - باكستان",PK: IQRA (urdu version)
+http://a.norzro.cfd:80/8667593288/2505245402/652407
+#EXTINF:-1 tvg-id="" tvg-name="PK: Islam channel uk" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Islam channel uk
+http://a.norzro.cfd:80/8667593288/2505245402/652406
+#EXTINF:-1 tvg-id="" tvg-name="PK: Islam Channel Urdu" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Islam Channel Urdu
+http://a.norzro.cfd:80/8667593288/2505245402/652455
+#EXTINF:-1 tvg-id="" tvg-name="PK: JALWA MUSIC" tvg-logo="" group-title="PAKISTAN - باكستان",PK: JALWA MUSIC
+http://a.norzro.cfd:80/8667593288/2505245402/652454
+#EXTINF:-1 tvg-id="" tvg-name="PK: JOO MUSIC" tvg-logo="https://asiagrandiptv.us/logo/joomusic.png" group-title="PAKISTAN - باكستان",PK: JOO MUSIC
+http://a.norzro.cfd:80/8667593288/2505245402/652453
+#EXTINF:-1 tvg-id="" tvg-name="PK: Joshua TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Joshua TV
+http://a.norzro.cfd:80/8667593288/2505245402/652340
+#EXTINF:-1 tvg-id="" tvg-name="PK: Karbala TV HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Karbala TV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652417
+#EXTINF:-1 tvg-id="" tvg-name="PK: KASHISH TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: KASHISH TV
+http://a.norzro.cfd:80/8667593288/2505245402/652452
+#EXTINF:-1 tvg-id="" tvg-name="PK: Kay 2" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Kay 2
+http://a.norzro.cfd:80/8667593288/2505245402/652389
+#EXTINF:-1 tvg-id="" tvg-name="PK: KHYBER NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: KHYBER NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652451
+#EXTINF:-1 tvg-id="" tvg-name="PK: KHYBER TV" tvg-logo="https://asiagrandiptv.us/logo//logokhybertv1.png" group-title="PAKISTAN - باكستان",PK: KHYBER TV
+http://a.norzro.cfd:80/8667593288/2505245402/652450
+#EXTINF:-1 tvg-id="" tvg-name="PK: KID ZONE Plus" tvg-logo="" group-title="PAKISTAN - باكستان",PK: KID ZONE Plus
+http://a.norzro.cfd:80/8667593288/2505245402/652390
+#EXTINF:-1 tvg-id="" tvg-name="PK: KOHENOOR TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: KOHENOOR TV
+http://a.norzro.cfd:80/8667593288/2505245402/652449
+#EXTINF:-1 tvg-id="" tvg-name="PK: KTN News (DOWN)" tvg-logo="" group-title="PAKISTAN - باكستان",PK: KTN News (DOWN)
+http://a.norzro.cfd:80/8667593288/2505245402/652405
+#EXTINF:-1 tvg-id="" tvg-name="PK: KTN TV HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: KTN TV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652411
+#EXTINF:-1 tvg-id="" tvg-name="PK: LAHORE NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: LAHORE NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652448
+#EXTINF:-1 tvg-id="" tvg-name="PK: LAHORE RANG" tvg-logo="" group-title="PAKISTAN - باكستان",PK: LAHORE RANG
+http://a.norzro.cfd:80/8667593288/2505245402/652421
+#EXTINF:-1 tvg-id="" tvg-name="PK: MADANI CHANNEL" tvg-logo="" group-title="PAKISTAN - باكستان",PK: MADANI CHANNEL
+http://a.norzro.cfd:80/8667593288/2505245402/652447
+#EXTINF:-1 tvg-id="" tvg-name="PK: MADANI TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: MADANI TV
+http://a.norzro.cfd:80/8667593288/2505245402/652388
+#EXTINF:-1 tvg-id="" tvg-name="PK: MADINA LIVE" tvg-logo="" group-title="PAKISTAN - باكستان",PK: MADINA LIVE
+http://a.norzro.cfd:80/8667593288/2505245402/652446
+#EXTINF:-1 tvg-id="" tvg-name="PK: Makkah TV Live" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Makkah TV Live
+http://a.norzro.cfd:80/8667593288/2505245402/652445
+#EXTINF:-1 tvg-id="" tvg-name="PK: MASHRIQ TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: MASHRIQ TV
+http://a.norzro.cfd:80/8667593288/2505245402/652386
+#EXTINF:-1 tvg-id="" tvg-name="PK: MEEM TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: MEEM TV
+http://a.norzro.cfd:80/8667593288/2505245402/652385
+#EXTINF:-1 tvg-id="" tvg-name="PK: Mehran TV" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mehran-tv-pk.png" group-title="PAKISTAN - باكستان",PK: Mehran TV
+http://a.norzro.cfd:80/8667593288/2505245402/652383
+#EXTINF:-1 tvg-id="" tvg-name="PK: Metro ONE" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Metro ONE
+http://a.norzro.cfd:80/8667593288/2505245402/652382
+#EXTINF:-1 tvg-id="" tvg-name="PK: MINHAJ TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: MINHAJ TV
+http://a.norzro.cfd:80/8667593288/2505245402/652387
+#EXTINF:-1 tvg-id="" tvg-name="PK: MTA TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: MTA TV
+http://a.norzro.cfd:80/8667593288/2505245402/652384
+#EXTINF:-1 tvg-id="" tvg-name="PK: NEO NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: NEO NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652422
+#EXTINF:-1 tvg-id="" tvg-name="PK: News One HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: News One HD
+http://a.norzro.cfd:80/8667593288/2505245402/652444
+#EXTINF:-1 tvg-id="" tvg-name="PK: NEXT TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: NEXT TV
+http://a.norzro.cfd:80/8667593288/2505245402/652381
+#EXTINF:-1 tvg-id="" tvg-name="PK: NICK" tvg-logo="" group-title="PAKISTAN - باكستان",PK: NICK
+http://a.norzro.cfd:80/8667593288/2505245402/652380
+#EXTINF:-1 tvg-id="" tvg-name="PK: NOOR TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: NOOR TV
+http://a.norzro.cfd:80/8667593288/2505245402/652443
+#EXTINF:-1 tvg-id="" tvg-name="PK: Oxygen" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Oxygen
+http://a.norzro.cfd:80/8667593288/2505245402/652344
+#EXTINF:-1 tvg-id="" tvg-name="PK: PAIGHAM TV URDU" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PAIGHAM TV URDU
+http://a.norzro.cfd:80/8667593288/2505245402/652379
+#EXTINF:-1 tvg-id="" tvg-name="PK: PAKUS TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PAKUS TV
+http://a.norzro.cfd:80/8667593288/2505245402/652402
+#EXTINF:-1 tvg-id="" tvg-name="PK: PEACE TV ENGLISH" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PEACE TV ENGLISH
+http://a.norzro.cfd:80/8667593288/2505245402/652442
+#EXTINF:-1 tvg-id="" tvg-name="PK: PEACE TV URDU" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PEACE TV URDU
+http://a.norzro.cfd:80/8667593288/2505245402/652441
+#EXTINF:-1 tvg-id="" tvg-name="PK: PLAY ENTERTAINMENT" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PLAY ENTERTAINMENT
+http://a.norzro.cfd:80/8667593288/2505245402/652378
+#EXTINF:-1 tvg-id="" tvg-name="PK: PMI TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PMI TV
+http://a.norzro.cfd:80/8667593288/2505245402/652348
+#EXTINF:-1 tvg-id="" tvg-name="PK: POP TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: POP TV
+http://a.norzro.cfd:80/8667593288/2505245402/652376
+#EXTINF:-1 tvg-id="" tvg-name="PK: Praise TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Praise TV
+http://a.norzro.cfd:80/8667593288/2505245402/652339
+#EXTINF:-1 tvg-id="" tvg-name="PK: Prime Canada TV HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Prime Canada TV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652347
+#EXTINF:-1 tvg-id="" tvg-name="PK: PTV GLOBAL" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PTV GLOBAL
+http://a.norzro.cfd:80/8667593288/2505245402/652440
+#EXTINF:-1 tvg-id="" tvg-name="PK: PTV HOME" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PTV HOME
+http://a.norzro.cfd:80/8667593288/2505245402/652439
+#EXTINF:-1 tvg-id="" tvg-name="PK: PTV NATIONAL" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PTV NATIONAL
+http://a.norzro.cfd:80/8667593288/2505245402/652375
+#EXTINF:-1 tvg-id="" tvg-name="PK: PTV NEWS HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PTV NEWS HD
+http://a.norzro.cfd:80/8667593288/2505245402/652438
+#EXTINF:-1 tvg-id="" tvg-name="PK: PTV Sport" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PTV Sport
+http://a.norzro.cfd:80/8667593288/2505245402/652337
+#EXTINF:-1 tvg-id="" tvg-name="PK: PTV World" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PTV World
+http://a.norzro.cfd:80/8667593288/2505245402/652437
+#EXTINF:-1 tvg-id="" tvg-name="PK: PUBLIC NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: PUBLIC NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652436
+#EXTINF:-1 tvg-id="" tvg-name="PK: QAIM TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: QAIM TV
+http://a.norzro.cfd:80/8667593288/2505245402/652374
+#EXTINF:-1 tvg-id="" tvg-name="PK: Quran TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Quran TV
+http://a.norzro.cfd:80/8667593288/2505245402/652373
+#EXTINF:-1 tvg-id="" tvg-name="PK: RAAVI FILMS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: RAAVI FILMS
+http://a.norzro.cfd:80/8667593288/2505245402/652435
+#EXTINF:-1 tvg-id="" tvg-name="PK: RAHAM TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: RAHAM TV
+http://a.norzro.cfd:80/8667593288/2505245402/652372
+#EXTINF:-1 tvg-id="" tvg-name="PK: ROHI TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ROHI TV
+http://a.norzro.cfd:80/8667593288/2505245402/652351
+#EXTINF:-1 tvg-id="" tvg-name="PK: ROZE NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ROZE NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652350
+#EXTINF:-1 tvg-id="" tvg-name="PK: SAB RANG (USA)" tvg-logo="" group-title="PAKISTAN - باكستان",PK: SAB RANG (USA)
+http://a.norzro.cfd:80/8667593288/2505245402/652401
+#EXTINF:-1 tvg-id="" tvg-name="PK: SAB TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: SAB TV
+http://a.norzro.cfd:80/8667593288/2505245402/652364
+#EXTINF:-1 tvg-id="" tvg-name="PK: SAMAA NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: SAMAA NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652434
+#EXTINF:-1 tvg-id="" tvg-name="PK: Saudi Quran TV HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Saudi Quran TV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652416
+#EXTINF:-1 tvg-id="" tvg-name="PK: SEE TV HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: SEE TV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652400
+#EXTINF:-1 tvg-id="" tvg-name="PK: Sindh News" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Sindh News
+http://a.norzro.cfd:80/8667593288/2505245402/652346
+#EXTINF:-1 tvg-id="" tvg-name="PK: Sindh TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Sindh TV
+http://a.norzro.cfd:80/8667593288/2505245402/652409
+#EXTINF:-1 tvg-id="" tvg-name="PK: Stage Drama" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Stage Drama
+http://a.norzro.cfd:80/8667593288/2505245402/652370
+#EXTINF:-1 tvg-id="" tvg-name="PK: STAR ASIA NEWS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: STAR ASIA NEWS
+http://a.norzro.cfd:80/8667593288/2505245402/652371
+#EXTINF:-1 tvg-id="" tvg-name="PK: Star Lite" tvg-logo="" group-title="PAKISTAN - باكستان",PK: Star Lite
+http://a.norzro.cfd:80/8667593288/2505245402/652369
+#EXTINF:-1 tvg-id="" tvg-name="PK: STAR SPORTS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: STAR SPORTS
+http://a.norzro.cfd:80/8667593288/2505245402/652377
+#EXTINF:-1 tvg-id="" tvg-name="PK: SUBRANG TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: SUBRANG TV
+http://a.norzro.cfd:80/8667593288/2505245402/652433
+#EXTINF:-1 tvg-id="" tvg-name="PK: SUCH TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: SUCH TV
+http://a.norzro.cfd:80/8667593288/2505245402/652419
+#EXTINF:-1 tvg-id="" tvg-name="PK: SUNO TV HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: SUNO TV HD
+http://a.norzro.cfd:80/8667593288/2505245402/652424
+#EXTINF:-1 tvg-id="" tvg-name="PK: TAG TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: TAG TV
+http://a.norzro.cfd:80/8667593288/2505245402/652368
+#EXTINF:-1 tvg-id="" tvg-name="PK: TEN SPORTS" tvg-logo="" group-title="PAKISTAN - باكستان",PK: TEN SPORTS
+http://a.norzro.cfd:80/8667593288/2505245402/652432
+#EXTINF:-1 tvg-id="" tvg-name="PK: TORONTO 360 HD" tvg-logo="" group-title="PAKISTAN - باكستان",PK: TORONTO 360 HD
+http://a.norzro.cfd:80/8667593288/2505245402/652431
+#EXTINF:-1 tvg-id="" tvg-name="PK: TV 99" tvg-logo="" group-title="PAKISTAN - باكستان",PK: TV 99
+http://a.norzro.cfd:80/8667593288/2505245402/652367
+#EXTINF:-1 tvg-id="" tvg-name="PK: TV ONE" tvg-logo="" group-title="PAKISTAN - باكستان",PK: TV ONE
+http://a.norzro.cfd:80/8667593288/2505245402/652430
+#EXTINF:-1 tvg-id="" tvg-name="PK: URDU 1" tvg-logo="" group-title="PAKISTAN - باكستان",PK: URDU 1
+http://a.norzro.cfd:80/8667593288/2505245402/652429
+#EXTINF:-1 tvg-id="" tvg-name="PK: VENUS TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: VENUS TV
+http://a.norzro.cfd:80/8667593288/2505245402/652366
+#EXTINF:-1 tvg-id="" tvg-name="PK: VIP NTV HOUSTON" tvg-logo="" group-title="PAKISTAN - باكستان",PK: VIP NTV HOUSTON
+http://a.norzro.cfd:80/8667593288/2505245402/652428
+#EXTINF:-1 tvg-id="" tvg-name="PK: WASEEB TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: WASEEB TV
+http://a.norzro.cfd:80/8667593288/2505245402/652427
+#EXTINF:-1 tvg-id="" tvg-name="PK: ZINDAGI TV" tvg-logo="" group-title="PAKISTAN - باكستان",PK: ZINDAGI TV
+http://a.norzro.cfd:80/8667593288/2505245402/652426
+
+#EXTINF:-1 tvg-id="" tvg-name="BD| T SPORTS" tvg-logo="" group-title="BANGLADESH - بنجلاديش",BD| T SPORTS
+http://a.norzro.cfd:80/8667593288/2505245402/748022
+
+#EXTINF:-1 tvg-id="" tvg-name="ARG| TNT SPORTS HD" tvg-logo="" group-title="Argentina - الأرجنتين",ARG| TNT SPORTS HD
+http://a.norzro.cfd:80/8667593288/2505245402/748327
+
+#EXTINF:-1 tvg-id="" tvg-name="CL: TNT SPORTS" tvg-logo="" group-title="CHILE _ تشيلي",CL: TNT SPORTS
+http://a.norzro.cfd:80/8667593288/2505245402/749661
+#EXTINF:-1 tvg-id="" tvg-name="CL: TNT SPORTS 02" tvg-logo="" group-title="CHILE _ تشيلي",CL: TNT SPORTS 02
+http://a.norzro.cfd:80/8667593288/2505245402/749660
+#EXTINF:-1 tvg-id="" tvg-name="CL: TNT SPORTS 03" tvg-logo="" group-title="CHILE _ تشيلي",CL: TNT SPORTS 03
+http://a.norzro.cfd:80/8667593288/2505245402/749659
+#EXTINF:-1 tvg-id="" tvg-name="CL: TNT SPORTS 2 VIP" tvg-logo="" group-title="CHILE _ تشيلي",CL: TNT SPORTS 2 VIP
+http://a.norzro.cfd:80/8667593288/2505245402/749753
+#EXTINF:-1 tvg-id="" tvg-name="CL: TNT SPORTS 3 VIP [Live During Events Only]" tvg-logo="" group-title="CHILE _ تشيلي",CL: TNT SPORTS 3 VIP [Live During Events Only]
+http://a.norzro.cfd:80/8667593288/2505245402/749752
+#EXTINF:-1 tvg-id="" tvg-name="CL: TNT SPORTS Premium" tvg-logo="" group-title="CHILE _ تشيلي",CL: TNT SPORTS Premium
+http://a.norzro.cfd:80/8667593288/2505245402/749658
+#EXTINF:-1 tvg-id="" tvg-name="CL: TNT SPORTS VIP" tvg-logo="" group-title="CHILE _ تشيلي",CL: TNT SPORTS VIP
+http://a.norzro.cfd:80/8667593288/2505245402/749754
+
+#EXTINF:-1 tvg-id="" tvg-name="BR| FOX SPORTS 2 HD" tvg-logo="" group-title="BRAZIL - البرازيل",BR| FOX SPORTS 2 HD
+http://a.norzro.cfd:80/8667593288/2505245402/748224
+#EXTINF:-1 tvg-id="" tvg-name="BR| FOX SPORTS HD" tvg-logo="" group-title="BRAZIL - البرازيل",BR| FOX SPORTS HD
+http://a.norzro.cfd:80/8667593288/2505245402/748223
+
+#EXTINF:-1 tvg-id="" tvg-name="CO: WIN SPORTS" tvg-logo="https://asiagrandiptv.us/logo/winsports.png" group-title="LATIN - الاتينية",CO: WIN SPORTS
+http://a.norzro.cfd:80/8667593288/2505245402/531379
+
+#EXTINF:-1 tvg-id="" tvg-name="LA: STAR SPORTS" tvg-logo="https://asiagrandiptv.us/logo/starsports.png" group-title="LATIN - الاتينية",LA: STAR SPORTS
+http://a.norzro.cfd:80/8667593288/2505245402/531298
+#EXTINF:-1 tvg-id="" tvg-name="LA: STAR SPORTS 1" tvg-logo="https://asiagrandiptv.us/logo/starsports1.png" group-title="LATIN - الاتينية",LA: STAR SPORTS 1
+http://a.norzro.cfd:80/8667593288/2505245402/531376
+#EXTINF:-1 tvg-id="" tvg-name="LA: STAR SPORTS 2" tvg-logo="https://asiagrandiptv.us/logo/starsports2.png" group-title="LATIN - الاتينية",LA: STAR SPORTS 2
+http://a.norzro.cfd:80/8667593288/2505245402/531286
+#EXTINF:-1 tvg-id="" tvg-name="LA: STAR SPORTS 3" tvg-logo="https://asiagrandiptv.us/logo/starsports3.png" group-title="LATIN - الاتينية",LA: STAR SPORTS 3
+http://a.norzro.cfd:80/8667593288/2505245402/531287
+
+#EXTINF:-1 tvg-id="" tvg-name="CAR: FLOW CARIBE" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: FLOW CARIBE
+http://a.norzro.cfd:80/8667593288/2505245402/749153
+#EXTINF:-1 tvg-id="" tvg-name="CAR: FLOW SPORTS" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: FLOW SPORTS
+http://a.norzro.cfd:80/8667593288/2505245402/749118
+#EXTINF:-1 tvg-id="" tvg-name="CAR: FLOW SPORTS 1" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: FLOW SPORTS 1
+http://a.norzro.cfd:80/8667593288/2505245402/749207
+
+#EXTINF:-1 tvg-id="" tvg-name="CAR: FM HND" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: FM HND
+http://a.norzro.cfd:80/8667593288/2505245402/748941
+
+#EXTINF:-1 tvg-id="" tvg-name="CAR: TIGO SPORTS 1 CR" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: TIGO SPORTS 1 CR
+http://a.norzro.cfd:80/8667593288/2505245402/748849
+#EXTINF:-1 tvg-id="" tvg-name="CAR: TIGO SPORTS 2 CR" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: TIGO SPORTS 2 CR
+http://a.norzro.cfd:80/8667593288/2505245402/748848
+#EXTINF:-1 tvg-id="" tvg-name="CAR: TIGO SPORTS GTM" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: TIGO SPORTS GTM
+http://a.norzro.cfd:80/8667593288/2505245402/748847
+#EXTINF:-1 tvg-id="" tvg-name="CAR: TIGO SPORTS+ GTM" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: TIGO SPORTS+ GTM
+http://a.norzro.cfd:80/8667593288/2505245402/748843
+#EXTINF:-1 tvg-id="" tvg-name="CAR: TIGO SPORTS HND" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: TIGO SPORTS HND
+http://a.norzro.cfd:80/8667593288/2505245402/748846
+#EXTINF:-1 tvg-id="" tvg-name="CAR: TIGO SPORTS PAN" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: TIGO SPORTS PAN
+http://a.norzro.cfd:80/8667593288/2505245402/748845
+#EXTINF:-1 tvg-id="" tvg-name="CAR: TIGO SPORTS SLV" tvg-logo="" group-title="CARIBBEAN- الكاربين",CAR: TIGO SPORTS SLV
+http://a.norzro.cfd:80/8667593288/2505245402/748844
+
+#EXTINF:-1 tvg-id="" tvg-name="CO: WIN SPORTS PLUS" tvg-logo="" group-title="COLOMBIA - كولومبيا",CO: WIN SPORTS PLUS
+http://a.norzro.cfd:80/8667593288/2505245402/749762
+#EXTINF:-1 tvg-id="" tvg-name="CO: WIN SPORTS PLUS VIP" tvg-logo="" group-title="COLOMBIA - كولومبيا",CO: WIN SPORTS PLUS VIP
+http://a.norzro.cfd:80/8667593288/2505245402/749844
+#EXTINF:-1 tvg-id="" tvg-name="CO: WIN SPORTS VIP" tvg-logo="" group-title="COLOMBIA - كولومبيا",CO: WIN SPORTS VIP
+http://a.norzro.cfd:80/8667593288/2505245402/749845
+
+#EXTINF:-1 tvg-id="" tvg-name="MY: Astro Sports Plus" tvg-logo="" group-title="MALAYSIA- ماليزيا",MY: Astro Sports Plus
+http://a.norzro.cfd:80/8667593288/2505245402/749276
+
+#EXTINF:-1 tvg-id="" tvg-name="MY: beIN Sports 1" tvg-logo="" group-title="MALAYSIA- ماليزيا",MY: beIN Sports 1
+http://a.norzro.cfd:80/8667593288/2505245402/749235
+#EXTINF:-1 tvg-id="" tvg-name="MY: BEIN SPORTS 1 [Live During Events Only]" tvg-logo="" group-title="MALAYSIA- ماليزيا",MY: BEIN SPORTS 1 [Live During Events Only]
+http://a.norzro.cfd:80/8667593288/2505245402/749296
+#EXTINF:-1 tvg-id="" tvg-name="MY: BEIN SPORTS 2" tvg-logo="" group-title="MALAYSIA- ماليزيا",MY: BEIN SPORTS 2
+http://a.norzro.cfd:80/8667593288/2505245402/749375
+#EXTINF:-1 tvg-id="" tvg-name="MY: BEIN SPORTS 3 (Match Time)" tvg-logo="" group-title="MALAYSIA- ماليزيا",MY: BEIN SPORTS 3 (Match Time)
+http://a.norzro.cfd:80/8667593288/2505245402/749374
+#EXTINF:-1 tvg-id="" tvg-name="MY: beIN Sports 4(live event only)" tvg-logo="" group-title="MALAYSIA- ماليزيا",MY: beIN Sports 4(live event only)
+http://a.norzro.cfd:80/8667593288/2505245402/749436
+
+#EXTINF:-1 tvg-id="" tvg-name="MY: FOX SPORTS" tvg-logo="" group-title="MALAYSIA- ماليزيا",MY: FOX SPORTS
+http://a.norzro.cfd:80/8667593288/2505245402/749353
+
+#EXTINF:-1 tvg-id="" tvg-name="MY: Premier Sports" tvg-logo="" group-title="MALAYSIA- ماليزيا",MY: Premier Sports
+http://a.norzro.cfd:80/8667593288/2505245402/749330
+
+#EXTINF:-1 tvg-id="" tvg-name="TH: TRUE SPORTS 1" tvg-logo="" group-title="THAILAND - تايلند",TH: TRUE SPORTS 1
+http://a.norzro.cfd:80/8667593288/2505245402/749619
+#EXTINF:-1 tvg-id="" tvg-name="TH: TRUE SPORTS 2" tvg-logo="" group-title="THAILAND - تايلند",TH: TRUE SPORTS 2
+http://a.norzro.cfd:80/8667593288/2505245402/749620
+#EXTINF:-1 tvg-id="" tvg-name="TH: TRUE SPORTS 3" tvg-logo="" group-title="THAILAND - تايلند",TH: TRUE SPORTS 3
+http://a.norzro.cfd:80/8667593288/2505245402/749621
+#EXTINF:-1 tvg-id="" tvg-name="TH: TRUE SPORTS 5" tvg-logo="" group-title="THAILAND - تايلند",TH: TRUE SPORTS 5
+http://a.norzro.cfd:80/8667593288/2505245402/749622
+#EXTINF:-1 tvg-id="" tvg-name="TH: TRUE SPORTS 6" tvg-logo="" group-title="THAILAND - تايلند",TH: TRUE SPORTS 6
+http://a.norzro.cfd:80/8667593288/2505245402/749623
+#EXTINF:-1 tvg-id="" tvg-name="TH: TRUE SPORTS 7" tvg-logo="" group-title="THAILAND - تايلند",TH: TRUE SPORTS 7
+http://a.norzro.cfd:80/8667593288/2505245402/749618
+
+#EXTINF:-1 tvg-id="" tvg-name="USA: TNA WRESTLING CHANNEL" tvg-logo="https://png.pngtree.com/background/20230923/original/pngtree-american-flag-america-illustration-symbol-photo-picture-image_5191203.jpg" group-title="USA - أمريكا",USA: TNA WRESTLING CHANNEL
+http://a.norzro.cfd:80/8667593288/2505245402/770481
+#EXTINF:-1 tvg-id="" tvg-name="USA: TNA WRESTLING" tvg-logo="https://png.pngtree.com/background/20230923/original/pngtree-american-flag-america-illustration-symbol-photo-picture-image_5191203.jpg" group-title="USA - أمريكا",USA: TNA WRESTLING
+http://a.norzro.cfd:80/8667593288/2505245402/770482
+#EXTINF:-1 tvg-id="" tvg-name="USA: IMPACT Wrestling" tvg-logo="https://png.pngtree.com/background/20230923/original/pngtree-american-flag-america-illustration-symbol-photo-picture-image_5191203.jpg" group-title="USA - أمريكا",USA: IMPACT Wrestling
+http://a.norzro.cfd:80/8667593288/2505245402/768946
+
+#EXTINF:-1 tvg-id="" tvg-name="WWE HEVC" tvg-logo="https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923" group-title="WWE & UFC - المصارعة",WWE HEVC
+http://a.norzro.cfd:80/8667593288/2505245402/847613
+#EXTINF:-1 tvg-id="" tvg-name="WWE FHD" tvg-logo="https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923" group-title="WWE & UFC - المصارعة",WWE FHD
+http://a.norzro.cfd:80/8667593288/2505245402/847612
+#EXTINF:-1 tvg-id="" tvg-name="WWE HD" tvg-logo="https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923" group-title="WWE & UFC - المصارعة",WWE HD
+http://a.norzro.cfd:80/8667593288/2505245402/847611
+#EXTINF:-1 tvg-id="" tvg-name="WWE SD" tvg-logo="https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923" group-title="WWE & UFC - المصارعة",WWE SD
+http://a.norzro.cfd:80/8667593288/2505245402/847610
+#EXTINF:-1 tvg-id="" tvg-name="UFC HEVC" tvg-logo="https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC.png" group-title="WWE & UFC - المصارعة",UFC HEVC
+http://a.norzro.cfd:80/8667593288/2505245402/847609
+#EXTINF:-1 tvg-id="" tvg-name="UFC FHD" tvg-logo="https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC.png" group-title="WWE & UFC - المصارعة",UFC FHD
+http://a.norzro.cfd:80/8667593288/2505245402/847608
+#EXTINF:-1 tvg-id="" tvg-name="UFC HD" tvg-logo="https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC.png" group-title="WWE & UFC - المصارعة",UFC HD
+http://a.norzro.cfd:80/8667593288/2505245402/847607
+#EXTINF:-1 tvg-id="" tvg-name="UFC SD" tvg-logo="https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC.png" group-title="WWE & UFC - المصارعة",UFC SD
+http://a.norzro.cfd:80/8667593288/2505245402/847606
+#EXTINF:-1 tvg-id="" tvg-name="F1 HEVC" tvg-logo="https://www.edigitalagency.com.au/wp-content/uploads/F1-logo-png-medium-size.png" group-title="WWE & UFC - المصارعة",F1 HEVC
+http://a.norzro.cfd:80/8667593288/2505245402/847605
+#EXTINF:-1 tvg-id="" tvg-name="F1 FHD" tvg-logo="https://www.edigitalagency.com.au/wp-content/uploads/F1-logo-png-medium-size.png" group-title="WWE & UFC - المصارعة",F1 FHD
+http://a.norzro.cfd:80/8667593288/2505245402/847604
+#EXTINF:-1 tvg-id="" tvg-name="F1 HD" tvg-logo="https://www.edigitalagency.com.au/wp-content/uploads/F1-logo-png-medium-size.png" group-title="WWE & UFC - المصارعة",F1 HD
+http://a.norzro.cfd:80/8667593288/2505245402/847603
+#EXTINF:-1 tvg-id="" tvg-name="F1 SD" tvg-logo="https://www.edigitalagency.com.au/wp-content/uploads/F1-logo-png-medium-size.png" group-title="WWE & UFC - المصارعة",F1 SD
+http://a.norzro.cfd:80/8667593288/2505245402/847602
+
+#EXTINF:-1 tvg-id="" tvg-name="SOLO WWE HEVC" tvg-logo="https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923" group-title="⚽ Solo - سولو الرياضية",SOLO WWE HEVC
+http://a.norzro.cfd:80/8667593288/2505245402/834414
+#EXTINF:-1 tvg-id="" tvg-name="SOLO WWE FHD" tvg-logo="https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923" group-title="⚽ Solo - سولو الرياضية",SOLO WWE FHD
+http://a.norzro.cfd:80/8667593288/2505245402/834415
+#EXTINF:-1 tvg-id="" tvg-name="SOLO WWE HD" tvg-logo="https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923" group-title="⚽ Solo - سولو الرياضية",SOLO WWE HD
+http://a.norzro.cfd:80/8667593288/2505245402/834413
+#EXTINF:-1 tvg-id="" tvg-name="SOLO WWE SD" tvg-logo="https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923" group-title="⚽ Solo - سولو الرياضية",SOLO WWE SD
+http://a.norzro.cfd:80/8667593288/2505245402/834412
+
+#EXTINF:-1 tvg-id="" tvg-name="Alwan WWE 4K" tvg-logo="https://static.wikia.nocookie.net/prowrestling/images/8/85/Wwe2014.png/revision/latest/scale-to-width/360?cb=20141225161923" group-title="⚽ ALWAN - ألوان",Alwan WWE 4K
+http://a.norzro.cfd:80/8667593288/2505245402/738882
+
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S01 WWE.Unreal.S01E01" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S01 WWE.Unreal.S01E01
+http://a.norzro.cfd:80/series/8667593288/2505245402/714748.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S01 WWE.Unreal.S01E02" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S01 WWE.Unreal.S01E02
+http://a.norzro.cfd:80/series/8667593288/2505245402/714749.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S01 WWE.Unreal.S01E03" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S01 WWE.Unreal.S01E03
+http://a.norzro.cfd:80/series/8667593288/2505245402/714750.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S01 WWE.Unreal.S01E04" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S01 WWE.Unreal.S01E04
+http://a.norzro.cfd:80/series/8667593288/2505245402/714751.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S01 WWE.Unreal.S01E05" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S01 WWE.Unreal.S01E05
+http://a.norzro.cfd:80/series/8667593288/2505245402/714752.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S02 WWE.Unreal.S02E01" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S02 WWE.Unreal.S02E01
+http://a.norzro.cfd:80/series/8667593288/2505245402/753469.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S02 WWE.Unreal.S02E02" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S02 WWE.Unreal.S02E02
+http://a.norzro.cfd:80/series/8667593288/2505245402/753470.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S02 WWE.Unreal.S02E03" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S02 WWE.Unreal.S02E03
+http://a.norzro.cfd:80/series/8667593288/2505245402/753471.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S02 WWE.Unreal.S02E04" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S02 WWE.Unreal.S02E04
+http://a.norzro.cfd:80/series/8667593288/2505245402/753472.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S02 WWE.Unreal.S02E05" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S02 WWE.Unreal.S02E05
+http://a.norzro.cfd:80/series/8667593288/2505245402/753473.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S03 WWE.Unreal.S03E01" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S03 WWE.Unreal.S03E01
+http://a.norzro.cfd:80/series/8667593288/2505245402/833349.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S03 WWE.Unreal.S03E02" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S03 WWE.Unreal.S03E02
+http://a.norzro.cfd:80/series/8667593288/2505245402/833350.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S03 WWE.Unreal.S03E03" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S03 WWE.Unreal.S03E03
+http://a.norzro.cfd:80/series/8667593288/2505245402/833351.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S03 WWE.Unreal.S03E04" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S03 WWE.Unreal.S03E04
+http://a.norzro.cfd:80/series/8667593288/2505245402/833352.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WWE: Unreal S03 WWE.Unreal.S03E05" tvg-logo="http://smart-demo.cyou:80/images/4wfySL6AUTwXRCiL6tumMq9oFam_big.jpg" group-title="Documentary - وثائقي",WWE: Unreal S03 WWE.Unreal.S03E05
+http://a.norzro.cfd:80/series/8667593288/2505245402/833353.mkv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK: Willow Cricket" tvg-logo="https://c.files.bbci.co.uk/D1F6/production/_96205735_e0810cbe-1067-455c-81e7-99aa6baa2c92.jpg" group-title="UK - بريطانيا",UK: Willow Cricket
+http://a.norzro.cfd:80/8667593288/2505245402/771688
+
+#EXTINF:-1 tvg-id="" tvg-name="USA: VIP WILLOW CRICKET" tvg-logo="https://png.pngtree.com/background/20230923/original/pngtree-american-flag-america-illustration-symbol-photo-picture-image_5191203.jpg" group-title="USA - أمريكا",USA: VIP WILLOW CRICKET
+http://a.norzro.cfd:80/8667593288/2505245402/769963
+
+#EXTINF:-1 tvg-id="" tvg-name="USA: WILLOW CRICKET" tvg-logo="https://png.pngtree.com/background/20230923/original/pngtree-american-flag-america-illustration-symbol-photo-picture-image_5191203.jpg" group-title="USA - أمريكا",USA: WILLOW CRICKET
+http://a.norzro.cfd:80/8667593288/2505245402/769967
+#EXTINF:-1 tvg-id="" tvg-name="USA: Willow Cricket Extra VIP" tvg-logo="https://png.pngtree.com/background/20230923/original/pngtree-american-flag-america-illustration-symbol-photo-picture-image_5191203.jpg" group-title="USA - أمريكا",USA: Willow Cricket Extra VIP
+http://a.norzro.cfd:80/8667593288/2505245402/769968
+#EXTINF:-1 tvg-id="" tvg-name="USA: Willow Cricket VIP" tvg-logo="https://png.pngtree.com/background/20230923/original/pngtree-american-flag-america-illustration-symbol-photo-picture-image_5191203.jpg" group-title="USA - أمريكا",USA: Willow Cricket VIP
+http://a.norzro.cfd:80/8667593288/2505245402/769969
+
+
+#EXTINF:-1 tvg-id="" tvg-name="USA: WWE NETWORK" tvg-logo="https://png.pngtree.com/background/20230923/original/pngtree-american-flag-america-illustration-symbol-photo-picture-image_5191203.jpg" group-title="USA - أمريكا",USA: WWE NETWORK
+http://a.norzro.cfd:80/8667593288/2505245402/769971
+
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Cricket HD" tvg-logo="https://c.files.bbci.co.uk/D1F6/production/_96205735_e0810cbe-1067-455c-81e7-99aa6baa2c92.jpg" group-title="UK - بريطانيا",UK: Sky Sports Cricket HD
+http://a.norzro.cfd:80/8667593288/2505245402/771625
+
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Cricket" tvg-logo="https://c.files.bbci.co.uk/D1F6/production/_96205735_e0810cbe-1067-455c-81e7-99aa6baa2c92.jpg" group-title="UK - بريطانيا",UK: Sky Sports Cricket
+http://a.norzro.cfd:80/8667593288/2505245402/771667
+#EXTINF:-1 tvg-id="" tvg-name="UK: Super Sport Cricket" tvg-logo="https://c.files.bbci.co.uk/D1F6/production/_96205735_e0810cbe-1067-455c-81e7-99aa6baa2c92.jpg" group-title="UK - بريطانيا",UK: Super Sport Cricket
+http://a.norzro.cfd:80/8667593288/2505245402/771679
+
+#EXTINF:-1 tvg-id="" tvg-name="UK: Astro Cricket" tvg-logo="https://c.files.bbci.co.uk/D1F6/production/_96205735_e0810cbe-1067-455c-81e7-99aa6baa2c92.jpg" group-title="UK - بريطانيا",UK: Astro Cricket
+http://a.norzro.cfd:80/8667593288/2505245402/771799
+
+#EXTINF:-1 tvg-id="" tvg-name="UK: SKY SPORTS CRICKET VIP" tvg-logo="https://c.files.bbci.co.uk/D1F6/production/_96205735_e0810cbe-1067-455c-81e7-99aa6baa2c92.jpg" group-title="UK - بريطانيا",UK: SKY SPORTS CRICKET VIP
+http://a.norzro.cfd:80/8667593288/2505245402/771368
+#EXTINF:-1 tvg-id="" tvg-name="IN: Astro Cricket HD" tvg-logo="" group-title="INDIA - الهند",IN: Astro Cricket HD
+http://a.norzro.cfd:80/8667593288/2505245402/652607
+
+#EXTINF:-1 tvg-id="" tvg-name="IN: JIO CRICKET HD" tvg-logo="" group-title="PAKISTAN - باكستان",IN: JIO CRICKET HD
+http://a.norzro.cfd:80/8667593288/2505245402/652418
+
+#EXTINF:-1 tvg-id="" tvg-name="IN: SKY SPORTS CRICKET 4K" tvg-logo="" group-title="INDIA - الهند",IN: SKY SPORTS CRICKET 4K
+http://a.norzro.cfd:80/8667593288/2505245402/652597
+#EXTINF:-1 tvg-id="" tvg-name="IN: Sky Sports Cricket FHD" tvg-logo="" group-title="INDIA - الهند",IN: Sky Sports Cricket FHD
+http://a.norzro.cfd:80/8667593288/2505245402/652596
+#EXTINF:-1 tvg-id="" tvg-name="IN: SKY SPORTS HD CRICKET" tvg-logo="" group-title="INDIA - الهند",IN: SKY SPORTS HD CRICKET
+http://a.norzro.cfd:80/8667593288/2505245402/652598
+
+#EXTINF:-1 tvg-id="" tvg-name="IN: SUPERSPORTS CRICKET [Live During Events Only]" tvg-logo="" group-title="INDIA - الهند",IN: SUPERSPORTS CRICKET [Live During Events Only]
+http://a.norzro.cfd:80/8667593288/2505245402/652606
+
+
