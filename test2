@@ -2,29 +2,7 @@
 
 #Playlist: mega_tv
 
-#EXTINF:-1 tvg-id="EkattorTV.bd" group-title="Mega TV - News",Ekattor TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/ekattor-tv/master.m3u8
-#EXTINF:-1 tvg-id="News24.bd" group-title="Mega TV - News",News 24
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/news-24/master.m3u8
-#EXTINF:-1 tvg-id="EkhonTV.bd" group-title="Mega TV - News",Ekhon TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/ekhon-tv/master.m3u8
-#EXTINF:-1 tvg-id="ABPAnanda.in" group-title="Mega TV - News",ABP Ananda (Kolkata)
-https://abp-i.akamaihd.net/hls/live/765530/abpananda/master.m3u8
-#EXTINF:-1 tvg-id="News18Bangla.in" group-title="Mega TV - News",News18 Bangla
-https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8
 
-#EXTINF:-1 tvg-id="RTV.bd" group-title="Mega TV - Entertainment",RTV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/rtv/master.m3u8
-#EXTINF:-1 tvg-id="MaasrangaTV.bd" group-title="Mega TV - Entertainment",Maasranga TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/maasranga-tv/master.m3u8
-#EXTINF:-1 tvg-id="DeeptoTV.bd" group-title="Mega TV - Entertainment",Deepto TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/deepto-tv/master.m3u8
-#EXTINF:-1 tvg-id="BoishakhiTV.bd" group-title="Mega TV - Entertainment",Boishakhi TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/boishakhi-tv/master.m3u8
-#EXTINF:-1 tvg-id="DeshTV.bd" group-title="Mega TV - Entertainment",Desh TV
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/desh-tv/master.m3u8
-#EXTINF:-1 tvg-id="BTV.bd" group-title="Mega TV - Entertainment",BTV (Bangladesh Television)
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/btv-world/master.m3u8
 
 #EXTINF:-1 tvg-id="DurontoTV.bd" group-title="Mega TV - Kids",Duronto TV
 https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/duronto-tv/master.m3u8
@@ -49674,4 +49652,3 @@ https://vokta.raytahost.com/live/voktatv/index.m3u8
 http://103.16.24.4:8083/10.m3u8
 #EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png" group-title="BD TV - Entertainment",Zee Bangla HD (720p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
-
