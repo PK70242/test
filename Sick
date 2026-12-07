@@ -26,6 +26,10 @@ https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w
 #EXTINF:-1 tvg-id="" tvg-name="Euro Sport HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/29/images_bbc57bd68e73739fc9f47ccbfe6ab5b0_goplay_thumbnail1.jpg" group-title="CRICKET",Euro Sport HD
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
+#EXTINF:-1 group-title="Sports" tvg-logo="https://static.toiimg.com/thumb/msid-108693714,width-1280,height-720,resizemode-4/108693714.jpg",Willow By Cricbuzz
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m9symdzo9rjw6s53gzw6/index.m3u8
+#EXTINF:-1 group-title="Sports" tvg-logo="https://iili.io/oCvoGcB.jpg",Super Sports Cricket
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?326uz16p97au2wu4nq2t/index.m3u8
 
 #EXTINF:-1 tvg-id="SONY SPORTS TEN 3 HD.in" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png" group-title="CRICKET",SONY SPORTS 3 Hindi HD
 https://sliv.tgaadi.workers.dev/ten3hd.m3u8
