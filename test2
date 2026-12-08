@@ -1,194 +1,335 @@
 #EXTM3U
+#EXTM3U url-tvg="./starhub_epg.xml"
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Hussein%20Irbid%20Vs%20Al%20Seeb%20SC.jpg" group-title="Football", Al-Hussein Irbid Vs Al Seeb SC - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?
+#EXTINF:-1 tvg-id="GLOBAL_137" tvg-logo="https://poster.starhubgo.com/Linear_channels2/137_1920x1080_HTV.png?w=272" group-title="StarHub",Zee Thirai
+https://ucdn.starhubgo.com/bpk-tv/ZeeThirai/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Hussein%20Irbid%20Vs%20Al%20Seeb%20SC.jpg" group-title="Football", Al-Hussein Irbid Vs Al Seeb SC - LOW QUALITY (USE VPN)
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/NCCC.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_141" tvg-logo="https://poster.starhubgo.com/Linear_channels2/125_1920x1080_HTV.png?w=272" group-title="StarHub",Zee TV
+https://ucdn.starhubgo.com/bpk-tv/ZeeTV/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Gharafa%20Vs%20Al-Nassr.jpg" group-title="Football", Al-Gharafa Vs Al-Nassr - HD QUICKLY
-https://hdl4.hzzdkj.cn/live/30205969.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_437" tvg-logo="https://poster.starhubgo.com/Linear_channels2/437_1920x1080_HTV.png?w=272" group-title="StarHub",HGTV
+https://ucdn.starhubgo.com/bpk-tv/HGTV/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Gharafa%20Vs%20Al-Nassr.jpg" group-title="Football", Al-Gharafa Vs Al-Nassr - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?
+#EXTINF:-1 tvg-id="GLOBAL_443" tvg-logo="https://poster.starhubgo.com/Linear_channels2/443_1920x1080_HTV.png?w=272" group-title="StarHub",FashionTV HD
+https://ucdn.starhubgo.com/bpk-tv/FashionTV/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Gharafa%20Vs%20Al-Nassr.jpg" group-title="Football", Al-Gharafa Vs Al-Nassr - LOW QUALITY (USE VPN)
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/NCCCAA.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_283" tvg-logo="https://poster.starhubgo.com/Linear_channels2/817_1920x1080_HTV.png?w=272" group-title="StarHub",Arirang TV
+https://ucdn.starhubgo.com/bpk-tv/ArirangTV/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Shorta%20Vs%20East%20Bengal%20FC.jpg" group-title="Football", Al-Shorta Vs East Bengal FC - LOW QUALITY (USE VPN)
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/NCCCA.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_241" tvg-logo="https://poster.starhubgo.com/Linear_channels2/702_1920x1080_HTV.png?w=272" group-title="StarHub",Fox News Channel
+https://ucdn.starhubgo.com/bpk-tv/FNCHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bah%C3%A7e%C5%9Fehir%20Koleji%20Vs%20Balkan%20Botevgrad.jpg" group-title="Basketball", Bahçeşehir Koleji Vs Balkan Botevgrad - STREAM TV+ HD
-https://file.genoads.com/ch1.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_926" tvg-logo="https://poster.starhubgo.com/Linear_channels2/805_1920x1080_HTV.png?w=272" group-title="StarHub",Phoenix Chinese Channel HD
+https://ucdn.starhubgo.com/bpk-tv/PCCHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Bayern%20M%C3%BCnchen%20U19%20Vs%20Slavia%20Praha%20U19.jpg" group-title="Football", FC Bayern München U19 Vs Slavia Praha U19 - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?
+#EXTINF:-1 tvg-id="GLOBAL_143" tvg-logo="https://poster.starhubgo.com/Linear_channels2/722_1920x1080_HTV.png?w=272" group-title="StarHub",CGTN
+https://ucdn.starhubgo.com/bpk-tv/CGTN/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Bayern%20M%C3%BCnchen%20U19%20Vs%20Slavia%20Praha%20U19.jpg" group-title="Football", FC Bayern München U19 Vs Slavia Praha U19 - LOW QUALITY (USE VPN)
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/DAAAQQQ.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_242" tvg-logo="https://poster.starhubgo.com/Linear_channels2/241_1920x1080_HTV.png?w=272" group-title="StarHub",FIGHT SPORTS HD
+https://ucdn.starhubgo.com/bpk-tv/FightSportsHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Club%20Atl%C3%A9tico%20de%20Madrid%20Vs%20Costa%20Adeje%20Tenerife.jpg" group-title="Football", Club Atlético de Madrid Vs Costa Adeje Tenerife - LOW QUALITY (USE VPN)
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/DAAA.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_820" tvg-logo="https://poster.starhubgo.com/Linear_channels2/820_1920x1080_HTV.png?w=272" group-title="StarHub",ETTV ASIA HD
+https://ucdn.starhubgo.com/bpk-tv/ETTVHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricket", ILT20 Vs ILT20 - WILLOW FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd
+#EXTINF:-1 tvg-id="GLOBAL_276" tvg-logo="https://poster.starhubgo.com/Linear_channels2/401_1920x1080_HTV.png?w=272" group-title="StarHub",HISTORY HD
+https://ucdn.starhubgo.com/bpk-tv/HistoryHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricket", ILT20 Vs ILT20 - WILLOW ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd
+#EXTINF:-1 tvg-id="GLOBAL_322" tvg-logo="https://poster.starhubgo.com/Linear_channels2/432_1920x1080_HTV.png?w=272" group-title="StarHub",BBC Lifestyle
+https://ucdn.starhubgo.com/bpk-tv/BBCLifestyleHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricket", ILT20 Vs ILT20 - TNT1UK SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="GLOBAL_648" tvg-logo="https://poster.starhubgo.com/Linear_channels2/514_1920x1080_HTV.png?w=272" group-title="StarHub",Lifetime HD
+https://ucdn.starhubgo.com/bpk-tv/LifetimeHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricket", ILT20 Vs ILT20 - FANCODE FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-id="GLOBAL_984" tvg-logo="https://poster.starhubgo.com/Linear_channels2/132_1920x1080_HTV.png?w=272" group-title="StarHub",COLORS Tamil HD
+https://ucdn.starhubgo.com/bpk-tv/COLORSTamilHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricket", ILT20 Vs ILT20 - UNITE8 HIN HD
-http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_14" tvg-logo="https://poster.starhubgo.com/Linear_channels2/828_1920x1080_HTV.png?w=272" group-title="StarHub",TVBS Asia
+https://ucdn.starhubgo.com/bpk-tv/TVBSAsia/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricket", ILT20 Vs ILT20 - FANCODE1 FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 tvg-id="GLOBAL_327" tvg-logo="https://poster.starhubgo.com/Linear_channels2/303_1920x1080_HTV.png?w=272" group-title="StarHub",Cbeebies HD
+https://ucdn.starhubgo.com/bpk-tv/CbeebiesHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricket", ILT20 Vs ILT20 - FANCODE2 FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-id="GLOBAL_214" tvg-logo="https://poster.starhubgo.com/Linear_channels2/214_1920x1080_HTV.png?w=272" group-title="StarHub",beIN Sports 3
+https://ucdn.starhubgo.com/bpk-tv/beINSports3NEW/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/L.R.%20Vicenza%20Vs%20Mantova.jpg" group-title="Football", L.R. Vicenza Vs Mantova - FOX SOCCER+ HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
-https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
+#EXTINF:-1 tvg-id="GLOBAL_610" tvg-logo="https://poster.starhubgo.com/Linear_channels2/134_1920x1080_HTV.png?w=272" group-title="StarHub",Sun Music
+https://ucdn.starhubgo.com/bpk-tv/SunMusic/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/L.R.%20Vicenza%20Vs%20Mantova.jpg" group-title="Football", L.R. Vicenza Vs Mantova - LOW QUALITY (USE VPN)
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.55/hls/vddddqq.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_622" tvg-logo="https://poster.starhubgo.com/Linear_channels2/711_1920x1080_HTV.png?w=272" group-title="StarHub",CNN HD
+https://ucdn.starhubgo.com/bpk-tv/CNNHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20U19%20Vs%20Paris%20Saint-Germain%20U19.jpg" group-title="Football", Aston Villa U19 Vs Paris Saint-Germain U19 - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?
+#EXTINF:-1 tvg-id="GLOBAL_159" tvg-logo="https://poster.starhubgo.com/Linear_channels2/159_1920x1080_HTV.png?w=272" group-title="StarHub",KTV HD
+https://ucdn.starhubgo.com/bpk-tv/KTVHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20U19%20Vs%20RB%20Leipzig%20U19.jpg" group-title="Football", Manchester United U19 Vs RB Leipzig U19 - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel14.m3u8?
+#EXTINF:-1 tvg-id="GLOBAL_211" tvg-logo="https://poster.starhubgo.com/Linear_channels2/211_1920x1080_HTV.png?w=272" group-title="StarHub",beIN Sports 2 HD
+https://ucdn.starhubgo.com/bpk-tv/beINSportsHD2/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20U19%20Vs%20RB%20Leipzig%20U19.jpg" group-title="Football", Manchester United U19 Vs RB Leipzig U19 - LOW QUALITY (USE VPN)
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.55/hls/vddddqqq.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_288" tvg-logo="https://poster.starhubgo.com/Linear_channels2/859_1920x1080_HTV.png?w=272" group-title="StarHub",TVB Xing He
+https://ucdn.starhubgo.com/bpk-tv/TVBXingHeChannel/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Horse%20Racing%20Vs%20Horse%20Racing.jpg" group-title="Other", Horse Racing Vs Horse Racing - LOW QUALITY (USE VPN).
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.55/hls/vavavavaq.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_308" tvg-logo="https://poster.starhubgo.com/Linear_channels2/136_1920x1080_HTV.png?w=272" group-title="StarHub",Vannathirai
+https://ucdn.starhubgo.com/bpk-tv/Vannathirai/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Horse%20Racing%20Vs%20Horse%20Racing.jpg" group-title="Other", Horse Racing Vs Horse Racing - 2. LOW QUALITY (USE VPN)
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.55/hls/vavavava.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_617" tvg-logo="https://poster.starhubgo.com/Linear_channels2/145_1920x1080_HTV.png?w=272" group-title="StarHub",Cinema One Global
+https://ucdn.starhubgo.com/bpk-tv/CinemaOne/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Horse%20Racing%20Vs%20Horse%20Racing.jpg" group-title="Other", Horse Racing Vs Horse Racing - FOX2 SPORTS FHD.
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+#EXTINF:-1 tvg-id="GLOBAL_23" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/202_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Sports 2 HD
+https://ucdn.starhubgo.com/bpk-tv/HubSports2HD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Horse%20Racing%20Vs%20Horse%20Racing.jpg" group-title="Other", Horse Racing Vs Horse Racing - FOX1 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd
+#EXTINF:-1 tvg-id="GLOBAL_282" tvg-logo="https://poster.starhubgo.com/Linear_channels2/144_1920x1080_HTV.png?w=272" group-title="StarHub",The Filipino Channel
+https://ucdn.starhubgo.com/bpk-tv/TheFilipinoChannel/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Highlights%20Matches%20Vs%20Highlights%20Matches.jpg" group-title="Boxing", Highlights Matches Vs Highlights Matches - Málaga vs Sevilla
-#EXTVLCOPT:http-referrer=https://hoofoot.net/
-https://cdn.dailyvid.click/videos/nvlt7h4anj8l/master.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_1222" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/222_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Premier 2 (HD)
+https://ucdn.starhubgo.com/bpk-tv/HubPremier12/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Highlights%20Matches%20Vs%20Highlights%20Matches.jpg" group-title="Boxing", Highlights Matches Vs Highlights Matches - Athletic Club vs Real Madrid
-#EXTVLCOPT:http-referrer=https://hoofoot.net/
-https://cdn.dailyvid.click/videos/cpsn186mn2q7/360p/index.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_205" tvg-logo="https://poster.starhubgo.com/Linear_channels2/205_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Sports 5 HD
+https://ucdn.starhubgo.com/bpk-tv/HubSports5HD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Highlights%20Matches%20Vs%20Highlights%20Matches.jpg" group-title="Boxing", Highlights Matches Vs Highlights Matches - Atlético Madrid vs Real Betis
-#EXTVLCOPT:http-referrer=https://hoofoot.net/
-https://cdn.dailyvid.click/videos/3lt0t0m84qda/master.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_355" tvg-logo="https://poster.starhubgo.com/Linear_channels2/511_1920x1080_HTV.png?w=272" group-title="StarHub",AXN HD
+https://ucdn.starhubgo.com/bpk-tv/AXNHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Highlights%20Matches%20Vs%20Highlights%20Matches.jpg" group-title="Boxing", Highlights Matches Vs Highlights Matches - Parma vs Milan
-#EXTVLCOPT:http-referrer=https://hoofoot.net/
-https://cdn.dailyvid.click/videos/4k6qfqz6mcy8/master.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_25" tvg-logo="https://poster.starhubgo.com/Linear_channels2/133_1920x1080_HTV.png?w=272" group-title="StarHub",Sun TV
+https://ucdn.starhubgo.com/bpk-tv/SunTV/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Highlights%20Matches%20Vs%20Highlights%20Matches.jpg" group-title="Boxing", Highlights Matches Vs Highlights Matches - Osasuna vs Elche
-#EXTVLCOPT:http-referrer=https://hoofoot.net/
-https://cdn.dailyvid.click/videos/ftp8r8yadu63/master.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_656" tvg-logo="https://poster.starhubgo.com/Linear_channels2/138_1920x1080_HTV.png?w=272" group-title="StarHub",Zee Tamil
+https://ucdn.starhubgo.com/bpk-tv/ZeeTamil/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SPORTS%20LIVE%20Vs%20SPORTS%20LIVE.jpg" group-title="Other", SPORTS LIVE Vs SPORTS LIVE - NFL SERVER FHD.
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b6e646d15d2ddfcf74c41ef6574b90fc:5c8bb38d3758dca73ad0ba63d6ba2841
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jvrno3jef2/out/v1/0f66f4d875f04d7d91f6210461dd7b52/cenc.mpd
+#EXTINF:-1 tvg-id="GLOBAL_616" tvg-logo="https://poster.starhubgo.com/Linear_channels2/143_1920x1080_HTV.png?w=272" group-title="StarHub",ANC
+https://ucdn.starhubgo.com/bpk-tv/ANC/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SPORTS%20LIVE%20Vs%20SPORTS%20LIVE.jpg" group-title="Other", SPORTS LIVE Vs SPORTS LIVE - NFL NETWORK HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/54923/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_114" tvg-logo="https://poster.starhubgo.com/Linear_channels2/116_1920x1080_HTV.png?w=272" group-title="StarHub",Karisma
+https://ucdn.starhubgo.com/bpk-tv/Karisma/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ascoli%20Vs%20Juve%20Stabia.jpg" group-title="Football", Ascoli Vs Juve Stabia - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/NCCCAAA.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_709" tvg-logo="https://poster.starhubgo.com/Linear_channels2/709_1920x1080_HTV.png?w=272" group-title="StarHub",Bloomberg Quicktake
+https://ucdn.starhubgo.com/bpk-tv/Quicktake/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ascoli%20Vs%20Juve%20Stabia.jpg" group-title="Football", Ascoli Vs Juve Stabia - LOW QUALITY (USE VPN)
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/NCCCAAA.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_54" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/204_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Sports 4 HD
+https://ucdn.starhubgo.com/bpk-tv/HubSports4HDnew/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/%C5%A0iauliai%20Vs%20Fraport%20Skyliners%20Frankfurt.jpg" group-title="Basketball", Šiauliai Vs Fraport Skyliners Frankfurt - STREAM TV+ HD
-https://file.genoads.com/ch1.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_36" tvg-logo="https://poster.starhubgo.com/Linear_channels2/153_1920x1080_HTV.png?w=272" group-title="StarHub",DW (Deutsch)
+https://ucdn.starhubgo.com/bpk-tv/DW/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Switzerland%20Vs%20Romania.jpg" group-title="Handball", Switzerland Vs Romania - STREAM TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/NCCCAAAA.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_58" tvg-logo="https://poster.starhubgo.com/Linear_channels2/101_1920x1080_HTV.png?w=272" group-title="StarHub",Preview Channel
+https://ucdn.starhubgo.com/bpk-tv/Preview/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SK%20Slavia%20Praha%20Vs%20Surne%20Bilbao%20Basket.jpg" group-title="Basketball", SK Slavia Praha Vs Surne Bilbao Basket - NOVA1 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-id="GLOBAL_927" tvg-logo="https://poster.starhubgo.com/Linear_channels2/806_1920x1080_HTV.png?w=272" group-title="StarHub",Phoenix InfoNews Channel HD
+https://ucdn.starhubgo.com/bpk-tv/PINCHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/F%C3%BAtbol%20Club%20Barcelona%20Vs%20RCD%20Espanyol%20de%20Barcelona.jpg" group-title="Football", Fútbol Club Barcelona Vs RCD Espanyol de Barcelona - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/NCCCAAAAQA.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_190" tvg-logo="https://poster.starhubgo.com/Linear_channels2/141_1920x1080_HTV.png?w=272" group-title="StarHub",Kalaignar TV
+https://ucdn.starhubgo.com/bpk-tv/KalaignarTV/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Klaip%C4%97dos%20Nept%C5%ABnas%20Vs%20BV%20Chemnitz%2099.jpg" group-title="Basketball", Klaipėdos Neptūnas Vs BV Chemnitz 99 - STREAM TV+ HD
-https://file.genoads.com/ch1.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_512" tvg-logo="https://poster.starhubgo.com/Linear_channels2/512_1920x1080_HTV.png?w=272" group-title="StarHub",HITS MOVIES HD
+https://ucdn.starhubgo.com/bpk-tv/HitsMoviesHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Slovakia%20Vs%20Germany.jpg" group-title="Handball", Slovakia Vs Germany - STREAM TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/MUUUA.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_924" tvg-logo="https://poster.starhubgo.com/Linear_channels2/611_1920x1080_HTV.png?w=272" group-title="StarHub",Cinemax HD
+https://ucdn.starhubgo.com/bpk-tv/CinemaxHD/output/manifest.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Austria%20Vs%20Czechia.jpg" group-title="Handball", Austria Vs Czechia - STREAM TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/MUUU.m3u8
+#EXTINF:-1 tvg-id="GLOBAL_11" tvg-logo="https://poster.starhubgo.com/Linear_channels2/316_1920x1080_HTV.png?w=272" group-title="StarHub",Cartoon Network
+https://ucdn.starhubgo.com/bpk-tv/CartoonNetwork/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_39" tvg-logo="https://poster.starhubgo.com/Linear_channels2/811_1920x1080_HTV.png?w=272" group-title="StarHub",NHK World Premium HD
+https://ucdn.starhubgo.com/bpk-tv/NHKWPHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_333" tvg-logo="https://poster.starhubgo.com/Linear_channels2/601_1920x1080_HTV.png?w=272" group-title="StarHub",HBO HD
+https://ucdn.starhubgo.com/bpk-tv/HBOHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_943" tvg-logo="https://poster.starhubgo.com/Linear_channels2/314_1920x1080_HTV.png?w=272" group-title="StarHub",Nickelodeon Asia HD
+https://ucdn.starhubgo.com/bpk-tv/NickelodeonHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_203" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/203_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Sports 3 HD
+https://ucdn.starhubgo.com/bpk-tv/HubSports3HDNEW/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_724" tvg-logo="https://poster.starhubgo.com/Linear_channels2/724_1920x1080_HTV.png?w=272" group-title="StarHub",France24
+https://ucdn.starhubgo.com/bpk-tv/France24/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_47" tvg-logo="https://poster.starhubgo.com/Linear_channels2/708_1920x1080_HTV.png?w=272" group-title="StarHub",Bloomberg Television HD
+https://ucdn.starhubgo.com/bpk-tv/BloombergTelevisionHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_325" tvg-logo="https://poster.starhubgo.com/Linear_channels2/130_1920x1080_HTV.png?w=272" group-title="StarHub",Zee Cinema
+https://ucdn.starhubgo.com/bpk-tv/ZeeCinema/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_115" tvg-logo="https://poster.starhubgo.com/Linear_channels2/115_1920x1080_HTV.png?w=272" group-title="StarHub",Citra Entertainment
+https://ucdn.starhubgo.com/bpk-tv/CitraEntertainment/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_259" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/135_1920x1080_HTV.png?w=272" group-title="StarHub",Vijay TV
+https://ucdn.starhubgo.com/bpk-tv/VijayTV/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_140" tvg-logo="https://poster.starhubgo.com/Linear_channels2/139_1920x1080_HTV.png?w=272" group-title="StarHub",Asianet
+https://ucdn.starhubgo.com/bpk-tv/Asianet/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_228" tvg-logo="https://poster.starhubgo.com/Linear_channels2/532_1920x1080_HTV.png?w=272" group-title="StarHub",Animax HD
+https://ucdn.starhubgo.com/bpk-tv/AnimaxHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_270" tvg-logo="https://poster.starhubgo.com/Linear_channels2/123_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Sensasi
+https://ucdn.starhubgo.com/bpk-tv/HubSensasiHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_298" tvg-logo="https://poster.starhubgo.com/Linear_channels2/209_1920x1080_HTV.png?w=272" group-title="StarHub",SPOTV
+https://ucdn.starhubgo.com/bpk-tv/SPOTVNEW/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_624" tvg-logo="https://poster.starhubgo.com/Linear_channels2/815_1920x1080_HTV.png?w=272" group-title="StarHub",KBS World HD
+https://ucdn.starhubgo.com/bpk-tv/KBSWorldHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_1321" tvg-logo="https://poster.starhubgo.com/Linear_channnes/falseNE?w=272" group-title="StarHub",TestChannel 996
+https://ucdn.starhubgo.com/bpk-tv/TestChannel996/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_704" tvg-logo="https://poster.starhubgo.com/Linear_channels2/704_1920x1080_HTV.png?w=272" group-title="StarHub",Euronews HD
+https://ucdn.starhubgo.com/bpk-tv/Euronews/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_387" tvg-logo="https://poster.starhubgo.com/Linear_channels2/605_1920x1080_HTV.png?w=272" group-title="StarHub",HBO Hits HD
+https://ucdn.starhubgo.com/bpk-tv/HBOHitsHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_17" tvg-logo="https://poster.starhubgo.com/Linear_channels2/827_1920x1080_HTV.png?w=272" group-title="StarHub",CTI TV HD
+https://ucdn.starhubgo.com/bpk-tv/CTITVHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_318" tvg-logo="https://poster.starhubgo.com/Linear_channels2/869_1920x1080_HTV.png?w=272" group-title="StarHub",CCM
+https://ucdn.starhubgo.com/bpk-tv/CCM/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_38" tvg-logo="https://poster.starhubgo.com/Linear_channels2/855_1920x1080_HTV.png?w=272" group-title="StarHub",Hub VVDrama
+https://ucdn.starhubgo.com/bpk-tv/HubVVDramaHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_509" tvg-logo="https://poster.starhubgo.com/Linear_channels2/509_1920x1080_HTV.png?w=272" group-title="StarHub",ROCK Entertainment
+https://ucdn.starhubgo.com/bpk-tv/BlueAntEntertainmentHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_326" tvg-logo="https://poster.starhubgo.com/Linear_channels2/407_1920x1080_HTV.png?w=272" group-title="StarHub",BBC Earth HD
+https://ucdn.starhubgo.com/bpk-tv/BBCEarthHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_296" tvg-logo="https://poster.starhubgo.com/Linear_channels2/206_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Sports 6
+https://ucdn.starhubgo.com/bpk-tv/HubSports6/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_290" tvg-logo="https://poster.starhubgo.com/Linear_channels2/808_1920x1080_HTV.png?w=272" group-title="StarHub",TVBS-NEWS
+https://ucdn.starhubgo.com/bpk-tv/TVBSNews/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_307" tvg-logo="https://poster.starhubgo.com/Linear_channels2/606_1920x1080_HTV.png?w=272" group-title="StarHub",DreamWorks Channel HD
+https://ucdn.starhubgo.com/bpk-tv/DreamworksHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_633" tvg-logo="https://poster.starhubgo.com/Linear_channels2/603_1920x1080_HTV.png?w=272" group-title="StarHub",HBO Signature HD
+https://ucdn.starhubgo.com/bpk-tv/HBOSignatureHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_2" tvg-logo="https://poster.starhubgo.com/Linear_channels2/707_1920x1080_HTV.png?w=272" group-title="StarHub",CNBC HD
+https://ucdn.starhubgo.com/bpk-tv/CNBCHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_35" tvg-logo="https://poster.starhubgo.com/Linear_channels2/152_1920x1080_HTV.png?w=272" group-title="StarHub",TV5MONDE HD
+https://ucdn.starhubgo.com/bpk-tv/TV5MONDEAsieHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_348" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/201_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Sports 1  HD
+https://ucdn.starhubgo.com/bpk-tv/HubSports1HDnew1/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_618" tvg-logo="https://poster.starhubgo.com/Linear_channels2/131_1920x1080_HTV.png?w=272" group-title="StarHub",SONY MAX
+https://ucdn.starhubgo.com/bpk-tv/SonyMAX/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_602" tvg-logo="https://poster.starhubgo.com/Linear_channels2/703_1920x1080_HTV.png?w=272" group-title="StarHub",Sky News HD
+https://ucdn.starhubgo.com/bpk-tv/SkyNewsHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_213" tvg-logo="https://poster.starhubgo.com/Linear_channels2/213_1920x1080_HTV.png?w=272" group-title="StarHub",beIN Sports HD
+https://ucdn.starhubgo.com/bpk-tv/BeINSportsHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_1322" group-title="StarHub",TestChannel2
+https://ucdn.starhubgo.com/bpk-tv/TestChannel997/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_374" tvg-logo="https://poster.starhubgo.com/Linear_channels2/812_1920x1080_HTV.png?w=272" group-title="StarHub",NHK WORLD - JAPAN
+https://ucdn.starhubgo.com/bpk-tv/NHKWORLDJAPAN/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_376" tvg-logo="https://poster.starhubgo.com/Linear_channels2/128_1920x1080_HTV.png?w=272" group-title="StarHub",COLORS
+https://ucdn.starhubgo.com/bpk-tv/COLORS/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_621" tvg-logo="https://poster.starhubgo.com/Linear_channels2/701_1920x1080_HTV.png?w=272" group-title="StarHub",BBC World News HD
+https://ucdn.starhubgo.com/bpk-tv/BBCWorldNewsHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_247" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/247_1920x1080_HTV.png?w=272" group-title="StarHub",Premier Sports
+https://ucdn.starhubgo.com/bpk-tv/PremierSP/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_1221" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/221_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Premier 1
+https://ucdn.starhubgo.com/bpk-tv/HubPremier1/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_922" tvg-logo="https://poster.starhubgo.com/Linear_channels2/519_1920x1080_HTV.png?w=272" group-title="StarHub",Hits HD
+https://ucdn.starhubgo.com/bpk-tv/HITSHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_225" tvg-logo="https://poster.starhubgo.com/Linear_channels2/127_1920x1080_HTV.png?w=272" group-title="StarHub",Sony Entertainment Television
+https://ucdn.starhubgo.com/bpk-tv/SonyEntertainmentTelevision/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_286" tvg-logo="https://poster.starhubgo.com/Linear_channels2/447_1920x1080_HTV.png?w=272" group-title="StarHub",ABC Australia
+https://ucdn.starhubgo.com/bpk-tv/ABCAustralia/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_349" tvg-logo="https://poster.starhubgo.com/Linear_channels2/140_1920x1080_HTV.png?w=272" group-title="StarHub",Asianet Movies
+https://ucdn.starhubgo.com/bpk-tv/AsianetMov/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_118" tvg-logo="https://poster.starhubgo.com/Linear_channels2/118_1920x1080_HTV.png?w=272" group-title="StarHub",Astro Warna
+https://ucdn.starhubgo.com/bpk-tv/Astro_warna_new/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_299" tvg-logo="https://poster.starhubgo.com/Linear_channels2/210_1920x1080_HTV.png?w=272" group-title="StarHub",SPOTV2
+https://ucdn.starhubgo.com/bpk-tv/SPOTV2NEW/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_832" tvg-logo="https://poster.starhubgo.com/Linear_channels2/832_1920x1080_HTV.png?w=272" group-title="StarHub",Dragon TV
+https://ucdn.starhubgo.com/bpk-tv/DragonTV/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_427" tvg-logo="https://poster.starhubgo.com/Linear_channels2/427_1920x1080_HTV.png?w=272" group-title="StarHub",Travelxp HD
+https://ucdn.starhubgo.com/bpk-tv/TravelxpHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_158" tvg-logo="https://poster.starhubgo.com/Linear_channels2/158_1920x1080_HTV.png?w=272" group-title="StarHub",ADITHYA TV
+https://ucdn.starhubgo.com/bpk-tv/ADITHYATV/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_34" tvg-logo="https://poster.starhubgo.com/Linear_channels2/825_1920x1080_HTV.png?w=272" group-title="StarHub",Hub E City HD
+https://ucdn.starhubgo.com/bpk-tv/HubECityHD825/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_56" tvg-logo="https://poster.starhubgo.com/Linear_channels2/868_1920x1080_HTV.png?w=272" group-title="StarHub",Celestial Movies HD
+https://ucdn.starhubgo.com/bpk-tv/CelestialMoviesHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_651" tvg-logo="https://poster.starhubgo.com/Linear_channels2/403_1920x1080_HTV.png?w=272" group-title="StarHub",Crime + Investigation HD
+https://ucdn.starhubgo.com/bpk-tv/CrimeplusInvestigationHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_634" tvg-logo="https://poster.starhubgo.com/Linear_channels2/604_1920x1080_HTV.png?w=272" group-title="StarHub",HBO Family HD
+https://ucdn.starhubgo.com/bpk-tv/HBOFamilyHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_29" tvg-logo="https://poster.starhubgo.com/Linear_channels2/838_1920x1080_HTV.png?w=272" group-title="StarHub",TVB Jade HD
+https://ucdn.starhubgo.com/bpk-tv/TVBJadeHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_384" tvg-logo="https://poster.starhubgo.com/Linear_channels2/304_1920x1080_HTV.png?w=272" group-title="StarHub",Nick Jr
+https://ucdn.starhubgo.com/bpk-tv/NickJr/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_423" tvg-logo="https://poster.starhubgo.com/Linear_channels2/422_1920x1080_HTV.png?w=272" group-title="StarHub",Discovery HD
+https://ucdn.starhubgo.com/bpk-tv/DiscoveryCh/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_910" tvg-logo="https://poster.starhubgo.com/Linear_channels2/111_1920x1080_HTV.png?w=272" group-title="StarHub",Hub E City HD
+https://ucdn.starhubgo.com/bpk-tv/HubECityHD/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_1323" group-title="StarHub",TestChannel 993..
+https://ucdn.starhubgo.com/bpk-tv/TestChannel993/output/index.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_218" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/218_1920x1080_HTV.png?w=272" group-title="StarHub",Cricbuzz 2
+https://ucdn.starhubgo.com/bpk-tv/Cbuzz2/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_217" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/217_1920x1080_HTV.png?w=272" group-title="StarHub",Cricbuzz
+https://ucdn.starhubgo.com/bpk-tv/Cbuzz/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_852" tvg-logo="https://poster.starhubgo.com/Linear_channels2/852_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Ruyi
+https://ucdn.starhubgo.com/bpk-tv/HubRuyi/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_438" tvg-logo="https://poster.starhubgo.com/Linear_channels2/435_1920x1080_HTV.png?w=272" group-title="StarHub",AFN
+https://ucdn.starhubgo.com/bpk-tv/AFN/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_4001" tvg-logo="https://poster.starhubgo.com/Linear_channnes/falseNE?w=272" group-title="StarHub",Test 998
+https://stg-ucdn.starhubgo.com/bpk-tv/Mediacorp_CH5_DASH/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_513" tvg-logo="https://poster.starhubgo.com/Linear_channels2/513_1920x1080_HTV.png?w=272" group-title="StarHub",HITSNOW
+https://ucdn.starhubgo.com/bpk-tv/HITSNOW/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_207" tvg-logo="https://poster.starhubgo.com/Linear_channels2/207_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Sports 7
+https://ucdn.starhubgo.com/bpk-tv/HubSports7/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_601" tvg-logo="https://poster.starhubgo.com/Linear_channels2/824_1920x1080_HTV.png?w=272" group-title="StarHub",tvN HD
+https://ucdn.starhubgo.com/bpk-tv/tvNHDnew/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_27" tvg-logo="https://poster.starhubgo.com/Linear_channels2/801_1920x1080_HTV.png?w=272" group-title="StarHub",CCTV-4
+https://ucdn.starhubgo.com/bpk-tv/CCTV4/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_1223" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/223_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Premier 3
+https://ucdn.starhubgo.com/bpk-tv/HubPremier3/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_1226" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/226_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Premier 6
+https://ucdn.starhubgo.com/bpk-tv/HubPremier6/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_2224" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/224_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Premier 4
+https://ucdn.starhubgo.com/bpk-tv/HubPremier4/output/manifest.mpd
+
+#EXTINF:-1 tvg-id="GLOBAL_1225" tvg-logo="https://poster.starhubgo.com/Linear_Channels2/225_1920x1080_HTV.png?w=272" group-title="StarHub",Hub Premier 5
+https://ucdn.starhubgo.com/bpk-tv/HubPremier5/output/manifest.mpd
