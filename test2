@@ -1,4 +1,8 @@
 #EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/in.xml.gz"
+
+#EXTINF:-1 tvg-name="Star Movies" tvg-logo="https://imgur.com/79g2kMA.png?ref=skym3u.dev" provider="skym3u.dev",Star Movies
+https://go.skym3u.dev/live/787b2/1b150d305940570a1b0d13574142411b6e4258407a505e4c0e055050031d1e1c5a29161211244c06165b4f5b0a0f5c064b0f331818147316411c5a5c.m3u8
+
 #EXTINF:-1 channel-id="INBC2800013L6" tvg-id="INBC2800013L6" tvg-chno="1604" tvg-name="9X Jalwa" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBC2800013L6_20260623T013459SQUARE.png" group-title="Music",9X Jalwa
 https://jmp2.uk/stvp-INBC2800013L6
 #EXTINF:-1 channel-id="INBC28000144H" tvg-id="INBC28000144H" tvg-chno="1632" tvg-name="9X Jhakaas" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBC28000144H_20260623T013505SQUARE.png" group-title="Music",9X Jhakaas
