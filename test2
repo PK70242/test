@@ -4,3 +4,8 @@
 http://tv-16ksnd013579.com:80/live/C2F4094734F7495/MvFZY0lLmM/1228534.ts
 #EXTINF:-1 tvg-id="willowcricket.us" tvg-logo="https://go4.pw/USA/willow1.png" group-title="AM | USA | SPORTS",US - WILLOW CRICKET HD
 http://tv-16ksnd013579.com:80/live/C2F4094734F7495/MvFZY0lLmM/1228532.ts
+
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/USA/45463.png" group-title="US| SPORTS NETWORK",US| WILLOW CRICKET
+http://185.80.197.39:80/play/live.php?mac=00:1A:79:5D:AB:34&stream=45463&extension=ts&play_token=ARQWSFWtCT
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/USA/1141780.png" group-title="US| SPORTS NETWORK",US| WILLOW CRICKET EXTRA
+http://185.80.197.39:80/play/live.php?mac=00:1A:79:5D:AB:34&stream=1141780&extension=ts&play_token=iIEwZZx7uH
