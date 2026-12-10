@@ -343,6 +343,38 @@ http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809410&ex
 
 
 
+#EXTINF:-1 tvg-logo="https://logoipro2.com/LOGO/AUSTRALIA.png" group-title="ⓣⓥ ║  AUSTRALIA",AT | (KAYO) Fox Sports 501 Cricket 
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=313960&extension=ts
+
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/skysportscricket_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | SKY SPORTS CRICKET FHD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215915&extension=ts
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/skysportscricket_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | SKY SPORTS CRICKET HD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215914&extension=ts
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/skysportsmainevent_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | SKY SPORTS MAIN EVENT FHD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215921&extension=ts
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/skysportsmainevent_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | SKY SPORTS MAIN EVENT HD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215920&extension=ts
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=416300&extension=ts
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/eurosport1_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | EUROSPORT 1 FHD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215903&extension=ts
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/eurosport1_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | EUROSPORT 1 HD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215902&extension=ts
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/eurosport2_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | EUROSPORT 2 FHD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215901&extension=ts
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/eurosport2_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | EUROSPORT 2 HD
+
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/btsport1_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | BT SPORT 1 FHD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215897&extension=ts
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/btsport1_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | BT SPORT 1 HD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215896&extension=ts
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/btsport2_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | BT SPORT 2 FHD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215895&extension=ts
+#EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/btsport2_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | BT SPORT 2 HD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215894&extension=ts
+#EXTINF:-1 tvg-logo="https://logoipro2.com/logo/willowk_cricket_us.png" group-title="ⓣⓥ ║  U.S.A",US | WILLOW CRICKET
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=328790&extension=ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net/portal/picon/2020-12/edc8a9c38c820781eb4785f4e5ee89ca.png" group-title="ⓣⓥ ║  MALAYSIA",MY | ASTRO CRICKET
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=221468&extension=ts
 
 
 
