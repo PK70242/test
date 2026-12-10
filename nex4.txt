@@ -57,6 +57,7 @@
 
 #Playlist: selecleted from nexus
 
+#EXTINF:-1 Nexus
 
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ ASTRO CRICKET HD
 http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809382&extension=ts&play_token=l1ywbCxGDr
@@ -3070,7 +3071,7 @@ http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=1393558&e
 
 
 
-
+#EXTINF:-1 Bazoka
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | CARTOON NETWORK
