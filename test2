@@ -1,149 +1,33 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="SkySp.News.HD.uk" tvg-name="UK: SKY SPORTS NEWS HD" tvg-logo="https://static.epg.best/uk/SkySportsNews.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS NEWS HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1806
-#EXTINF:-1 tvg-id="SkySp.News.HD.uk" tvg-name="UK: SKY SPORTS NEWS FHD " tvg-logo="https://static.epg.best/uk/SkySportsNews.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS NEWS FHD 
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1807
-#EXTINF:-1 tvg-id="SkySpMainEv.uk" tvg-name="UK: SKY SPORTS MAIN EVEN FHD" tvg-logo="https://static.epg.best/uk/SkySportsMainEvent.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS MAIN EVEN FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1808
-#EXTINF:-1 tvg-id="SkySpMainEv.uk" tvg-name="UK: SKY SPORTS MAIN EVENT HD" tvg-logo="https://static.epg.best/uk/SkySportsMainEvent.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS MAIN EVENT HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1809
-#EXTINF:-1 tvg-id="SkySpPL.uk" tvg-name="UK: SKY SPORTS PREMIER LEAGUE FHD" tvg-logo="https://static.epg.best/uk/SkySportsPremiereLeague.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS PREMIER LEAGUE FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1815
-#EXTINF:-1 tvg-id="SkySpPL.uk" tvg-name="UK: SKY SPORTS PREMIER LEAGUE HD" tvg-logo="https://static.epg.best/uk/SkySportsPremiereLeague.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS PREMIER LEAGUE HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1814
-#EXTINF:-1 tvg-id="SkyCinemaUno.it" tvg-name="UK: SKY SPORTS FOOTBALL FHD" tvg-logo="https://static.epg.best/uk/SkySportsFootball.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS FOOTBALL FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1817
-#EXTINF:-1 tvg-id="SkyCinemaUno.it" tvg-name="UK: SKY SPORTS FOOTBALL HD" tvg-logo="https://static.epg.best/uk/SkySportsFootball.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS FOOTBALL HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1816
-#EXTINF:-1 tvg-id="SkySp.Tennis.HD.uk" tvg-name="UK: SKY SPORTS TENNIS FHD" tvg-logo="" group-title="06 SKY UK SPORTS",UK: SKY SPORTS TENNIS FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/203330
-#EXTINF:-1 tvg-id="SkySpNFL.uk" tvg-name="UK: SKY SPORTS NFL HD" tvg-logo="https://static.epg.best/uk/SkySportsAction.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS NFL HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1810
-#EXTINF:-1 tvg-id="SkySpNFL.uk" tvg-name="UK: SKY SPORTS NFL FHD" tvg-logo="https://static.epg.best/uk/SkySportsAction.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS NFL FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1811
-#EXTINF:-1 tvg-id="SkySportArena.it" tvg-name="UK: SKY SPORTS ARENA FHD " tvg-logo="https://static.epg.best/uk/SkySportsArena.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS ARENA FHD 
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1812
-#EXTINF:-1 tvg-id="SkySportArena.it" tvg-name="UK: SKY SPORTS ARENA HD" tvg-logo="https://static.epg.best/uk/SkySportsArena.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS ARENA HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1813
-#EXTINF:-1 tvg-id="SkySportAction.it" tvg-name="UK: SKY SPORTS GOLF HD" tvg-logo="https://static.epg.best/uk/SkySportsGolf.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS GOLF HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1818
-#EXTINF:-1 tvg-id="SkySportAction.it" tvg-name="UK: SKY SPORTS GOLF FHD" tvg-logo="https://static.epg.best/uk/SkySportsGolf.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS GOLF FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1819
-#EXTINF:-1 tvg-id="SkySpCricket.uk" tvg-name="UK: SKY SPORTS CRICKET FHD " tvg-logo="https://static.epg.best/uk/SkySportsCricket.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS CRICKET FHD 
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1820
-#EXTINF:-1 tvg-id="SkySpCricket.uk" tvg-name="UK: SKY SPORTS CRICKET HD" tvg-logo="https://static.epg.best/uk/SkySportsCricket.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS CRICKET HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1821
-#EXTINF:-1 tvg-id="SkySportF1.it" tvg-name="UK: SKY F1 UK FHD" tvg-logo="https://static.epg.best/uk/SkySportsF1.uk.png" group-title="06 SKY UK SPORTS",UK: SKY F1 UK FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1822
-#EXTINF:-1 tvg-id="SkySportF1.it" tvg-name="UK: SKY SPORTS F1 HD" tvg-logo="https://static.epg.best/uk/SkySportsF1.uk.png" group-title="06 SKY UK SPORTS",UK: SKY SPORTS F1 HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1824
-#EXTINF:-1 tvg-id="SkySpF1.uk" tvg-name="UK: SKY F1 FHD" tvg-logo="https://static.epg.best/uk/SkySportsF1.uk.png" group-title="06 SKY UK SPORTS",UK: SKY F1 FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/137437
-#EXTINF:-1 tvg-id="TNTSportsUltimate.uk" tvg-name="UK: TNT Sports Ultimate 4K UHD" tvg-logo="" group-title="06 SKY UK SPORTS",UK: TNT Sports Ultimate 4K UHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/163577
-#EXTINF:-1 tvg-id="13.TV.es" tvg-name="TNT Sports 1 FHD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7PQvAueTgPZGolWskRcLf6L.png" group-title="06 SKY UK SPORTS",TNT Sports 1 FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161577
-#EXTINF:-1 tvg-id="TNTSport1.uk" tvg-name="UK: TNT SPORTS 1 FHD HVEC" tvg-logo="" group-title="06 SKY UK SPORTS",UK: TNT SPORTS 1 FHD HVEC
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/242930
-#EXTINF:-1 tvg-id="TNTSport1.uk" tvg-name="TNT Sports 1 HD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7MJ4jY6i0Mb6bPQrSWhKYzs.png" group-title="06 SKY UK SPORTS",TNT Sports 1 HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161578
-#EXTINF:-1 tvg-id="13.TV.es" tvg-name="TNT Sports 1 SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7MJ4jY6i0Mb6bPQrSWhKYzs.png" group-title="06 SKY UK SPORTS",TNT Sports 1 SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161579
-#EXTINF:-1 tvg-id="TNTSport2.uk" tvg-name="TNT Sports 2 FHD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7OqNodNBtT1HDXE1bvdJR0F.png" group-title="06 SKY UK SPORTS",TNT Sports 2 FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161581
-#EXTINF:-1 tvg-id="TNTSport2.uk" tvg-name="UK: TNT SPORTS 2 FHD HVEC" tvg-logo="" group-title="06 SKY UK SPORTS",UK: TNT SPORTS 2 FHD HVEC
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/242931
-#EXTINF:-1 tvg-id="btsport2.uk" tvg-name="TNT Sports 2 HD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7NlH06Hvx5KQxV9ajDCVT-c.png" group-title="06 SKY UK SPORTS",TNT Sports 2 HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161582
-#EXTINF:-1 tvg-id="13.TV.es" tvg-name="TNT Sports 2 SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7NlH06Hvx5KQxV9ajDCVT-c.png" group-title="06 SKY UK SPORTS",TNT Sports 2 SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161583
-#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="TNT Sports 3 FHD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7PT7hFFpwOLE5BPbm1Bs63e.png" group-title="06 SKY UK SPORTS",TNT Sports 3 FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161585
-#EXTINF:-1 tvg-id="TNTSport3.uk" tvg-name="UK: TNT SPORTS 3 FHD HVEC" tvg-logo="" group-title="06 SKY UK SPORTS",UK: TNT SPORTS 3 FHD HVEC
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/242932
-#EXTINF:-1 tvg-id="13.TV.es" tvg-name="TNT Sports 3 HD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7Pp4MLP2BvVPcH22gSIZnQc.png" group-title="06 SKY UK SPORTS",TNT Sports 3 HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161586
-#EXTINF:-1 tvg-id="13.TV.es" tvg-name="TNT Sports 3 SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7Pp4MLP2BvVPcH22gSIZnQc.png" group-title="06 SKY UK SPORTS",TNT Sports 3 SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161587
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports 4 FHD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7Pay3yU4VR-1r95RZFDb2AF.png" group-title="06 SKY UK SPORTS",TNT Sports 4 FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161589
-#EXTINF:-1 tvg-id="TNTSport4.uk" tvg-name="UK: TNT SPORTS 4 HVEC" tvg-logo="" group-title="06 SKY UK SPORTS",UK: TNT SPORTS 4 HVEC
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/242933
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports 4 HD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7MS64fhU2-Si3Y0Rpv7curU.png" group-title="06 SKY UK SPORTS",TNT Sports 4 HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161590
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports 4 SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7MS64fhU2-Si3Y0Rpv7curU.png" group-title="06 SKY UK SPORTS",TNT Sports 4 SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161591
-#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="TNT Sports 5 HD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7Mn2cIqASE1eLDKxXtISV-g.png" group-title="06 SKY UK SPORTS",TNT Sports 5 HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161592
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports 5 SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7Mn2cIqASE1eLDKxXtISV-g.png" group-title="06 SKY UK SPORTS",TNT Sports 5 SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161593
-#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="TNT Sports 6 HD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7PPU8Dx715MNAqofdP4QIR3.png" group-title="06 SKY UK SPORTS",TNT Sports 6 HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161594
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports 6 SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7PPU8Dx715MNAqofdP4QIR3.png" group-title="06 SKY UK SPORTS",TNT Sports 6 SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161595
-#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="TNT Sports 7 HD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7Ozcz-eKs6DeaFnf5587ACz.png" group-title="06 SKY UK SPORTS",TNT Sports 7 HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161596
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports 7 SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7Ozcz-eKs6DeaFnf5587ACz.png" group-title="06 SKY UK SPORTS",TNT Sports 7 SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161597
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports 8 HD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7Ma6KRtJNuvQzN-VWZzTfk0.png" group-title="06 SKY UK SPORTS",TNT Sports 8 HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161598
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports 8 SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7Ma6KRtJNuvQzN-VWZzTfk0.png" group-title="06 SKY UK SPORTS",TNT Sports 8 SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161599
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports 9 SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7MtbMNg7z88FRcAvgsSppU4.png" group-title="06 SKY UK SPORTS",TNT Sports 9 SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161600
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports 10 SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7MmqZ778bpgzXC7UIbga_V2.png" group-title="06 SKY UK SPORTS",TNT Sports 10 SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161601
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Box Office FHD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7N3AW6B34Cxk_ZzMiXQwZL5BmHDScTNqlKZUnaPnS_m9w.png" group-title="06 SKY UK SPORTS",TNT Sports Box Office FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161602
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Box Office HD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7N3AW6B34Cxk_ZzMiXQwZL5BmHDScTNqlKZUnaPnS_m9w.png" group-title="06 SKY UK SPORTS",TNT Sports Box Office HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161603
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Box Office SD" tvg-logo="https://funkymonkeybox.com:443/images/MOmZ0WW_hn0UBG1ICw4NIEPfm0DGuQRGky3OZGFrg7N3AW6B34Cxk_ZzMiXQwZL5BmHDScTNqlKZUnaPnS_m9w.png" group-title="06 SKY UK SPORTS",TNT Sports Box Office SD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/161604
-#EXTINF:-1 tvg-id="LFCTV.uk" tvg-name="UK: LIVERPOOL TV" tvg-logo="https://static.epg.best/uk/LiverpoolFCTV.uk.png" group-title="06 SKY UK SPORTS",UK: LIVERPOOL TV
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1844
-#EXTINF:-1 tvg-id="LiverpoolFCTV.uk" tvg-name="UK: LIVERPOOL TV HD" tvg-logo="https://static.epg.best/uk/LiverpoolFCTV.uk.png" group-title="06 SKY UK SPORTS",UK: LIVERPOOL TV HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1845
-#EXTINF:-1 tvg-id="MUTV.uk" tvg-name="UK: MAN UTD TV FHD " tvg-logo="https://static.epg.best/uk/MUTV.uk.png" group-title="06 SKY UK SPORTS",UK: MAN UTD TV FHD 
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1846
-#EXTINF:-1 tvg-id="MUTV.uk" tvg-name="UK: MAN UTD HD" tvg-logo="https://static.epg.best/uk/MUTV.uk.png" group-title="06 SKY UK SPORTS",UK: MAN UTD HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1847
-#EXTINF:-1 tvg-id="13.TV.es" tvg-name="UK: RED BULL" tvg-logo="" group-title="06 SKY UK SPORTS",UK: RED BULL
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/138893
-#EXTINF:-1 tvg-id="" tvg-name="UK: FREE SPORTS FHD" tvg-logo="" group-title="06 SKY UK SPORTS",UK: FREE SPORTS FHD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/1854
-#EXTINF:-1 tvg-id="SkySpMix.uk" tvg-name="UK - Sports Mix (B)" tvg-logo="https://static.epg.best/uk/SkySportsMix.uk.png" group-title="06 SKY UK SPORTS",UK - Sports Mix (B)
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/69735
-#EXTINF:-1 tvg-id="" tvg-name="UK: PREMIER SPORTS 1" tvg-logo="" group-title="06 SKY UK SPORTS",UK: PREMIER SPORTS 1
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/69766
-#EXTINF:-1 tvg-id="" tvg-name="UK: PREMIER SPORTS 2" tvg-logo="" group-title="06 SKY UK SPORTS",UK: PREMIER SPORTS 2
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/69768
-#EXTINF:-1 tvg-id="ViaplayXtra.uk" tvg-name="UK - VIAPLAY XTRA" tvg-logo="" group-title="06 SKY UK SPORTS",UK - VIAPLAY XTRA
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/69770
-#EXTINF:-1 tvg-id="SkySpMix.uk" tvg-name="UK: SPORTS MIX HD" tvg-logo="" group-title="06 SKY UK SPORTS",UK: SPORTS MIX HD
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/69734
-#EXTINF:-1 tvg-id="" tvg-name="UK: DAZN 1" tvg-logo="" group-title="06 SKY UK SPORTS",UK: DAZN 1
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/127280
-#EXTINF:-1 tvg-id="" tvg-name="UK: DANZ EVENT 4" tvg-logo="" group-title="06 SKY UK SPORTS",UK: DANZ EVENT 4
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/127284
-#EXTINF:-1 tvg-id="SkySpBoxOff.uk" tvg-name="UK: SKY BOX OFFICE" tvg-logo="" group-title="06 SKY UK SPORTS",UK: SKY BOX OFFICE
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/165601
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORTS RED BUTTON 01" tvg-logo="" group-title="06 SKY UK SPORTS",SKY SPORTS RED BUTTON 01
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/201768
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORTS RED BUTTON 02" tvg-logo="" group-title="06 SKY UK SPORTS",SKY SPORTS RED BUTTON 02
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/201769
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORTS RED BUTTON 03" tvg-logo="" group-title="06 SKY UK SPORTS",SKY SPORTS RED BUTTON 03
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/201770
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORTS RED BUTTON 04" tvg-logo="" group-title="06 SKY UK SPORTS",SKY SPORTS RED BUTTON 04
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/201771
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORTS RED BUTTON 05" tvg-logo="" group-title="06 SKY UK SPORTS",SKY SPORTS RED BUTTON 05
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/201772
-#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Cricket HEVC HB (1080p)" tvg-logo="" group-title="06 SKY UK SPORTS",UK: Sky Sports Cricket HEVC HB (1080p)
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/258164
-#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Golf HEVC HB (1080p)" tvg-logo="" group-title="06 SKY UK SPORTS",UK: Sky Sports Golf HEVC HB (1080p)
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/258165
-#EXTINF:-1 tvg-id="" tvg-name="UK: eurosports 1" tvg-logo="" group-title="06 SKY UK SPORTS",UK: eurosports 1
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/258207
-#EXTINF:-1 tvg-id="" tvg-name="UK: eurosports 2" tvg-logo="" group-title="06 SKY UK SPORTS",UK: eurosports 2
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/258208
-#EXTINF:-1 tvg-id="" tvg-name="UK: SKY SPORTS PLUS" tvg-logo="" group-title="06 SKY UK SPORTS",UK: SKY SPORTS PLUS
-http://dont_use.tvset.top:80/99704060e10/bdNZm5ugeYDL/305851
+#EXTINF:-1 tvg-id="" tvg-name="Star Sports 1 IN" tvg-logo="" group-title="India",Star Sports 1 IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/2813.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Star Sports 2 IN" tvg-logo="" group-title="India",Star Sports 2 IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/2812.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Star Sports 3 IN" tvg-logo="" group-title="India",Star Sports 3 IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/2811.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Eleven Sport Network Asia IN" tvg-logo="" group-title="India",Eleven Sport Network Asia IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/1340.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Star Sports 1 HD IN" tvg-logo="" group-title="India",Star Sports 1 HD IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/1344.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Star Sports 2 HD IN" tvg-logo="" group-title="India",Star Sports 2 HD IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/1343.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Star Sports 3 HD IN" tvg-logo="" group-title="India",Star Sports 3 HD IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/1342.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ten Sports IN" tvg-logo="" group-title="India",Ten Sports IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/2805.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Willow Cricket IN" tvg-logo="" group-title="India",Willow Cricket IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/2798.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="STAR SPORTS 1 HD VIP IN" tvg-logo="" group-title="India",STAR SPORTS 1 HD VIP IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/43609.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="STAR SPORTS 1 HINDI HD VIP IN" tvg-logo="" group-title="India",STAR SPORTS 1 HINDI HD VIP IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/43608.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="STAR SPORTS 2 HD VIP IN" tvg-logo="" group-title="India",STAR SPORTS 2 HD VIP IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/43607.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="STAR SPORTS SELECT 1 FHD VIP IN" tvg-logo="" group-title="India",STAR SPORTS SELECT 1 FHD VIP IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/43606.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="STAR SPORTS SELECT 2 FHD VIP IN" tvg-logo="" group-title="India",STAR SPORTS SELECT 2 FHD VIP IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/43605.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="D SPORTS VIP IN" tvg-logo="" group-title="India",D SPORTS VIP IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/43599.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sony Sports 1 FHD VIP IN" tvg-logo="" group-title="India VIP",Sony Sports 1 FHD VIP IN
+http://dsaiiiilllliillsad.cdnip.online:8080/live/cecile_mom/kIRaYyFJ0o/89760.m3u8
