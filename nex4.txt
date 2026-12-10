@@ -3066,3 +3066,575 @@ http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=1393557&e
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/USA/|USA| 24 7 MOVIES/24 7.png" group-title="┃USA┃ 24/7 | MOVIES",┃USA┃ 24/7 | SCI-FI 2
 http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=1393558&extension=ts&play_token=YthRHwplfp
 
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | CARTOON NETWORK
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339500&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | DISNEY CHANNEL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339499&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | HUNGAMA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339498&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NICKELODEON
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339497&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | POGO
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339496&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY SPORTS TEN 1 (SONY TEN 1)
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339495&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY SPORTS TEN 2 (SONY TEN 2)
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339494&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY SPORTS TEN 3 (SONY TEN 3)
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339493&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SPORTS 1
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339492&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SPORTS 2
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339491&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SPORTS 3
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339490&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SPORTS SELECT 1
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339489&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SPORTS SELECT 2
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339488&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | WILLOW
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339487&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | 3 TAMIL TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339486&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | 9X JALWA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339485&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | 9X JHAKAAS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339484&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | 9X TASHAN
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339483&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | 9XM
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339482&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | B4U MUSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339481&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | BRIT ASIA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339480&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | E 24
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339479&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | JAYA MAX
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339478&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | MASTIII
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339477&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | MH 1 MUSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339476&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | MTV BEATS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339475&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | MTV INDIA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339474&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | PTC CHAKDE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339473&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | RAJ MUSIX TELUGU
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339472&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SUN MUSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339471&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | VISION PUNJAB MUSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339470&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ASIANET NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339469&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ASIANET NEWS TAMIL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339468&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ASIANET SUVARNA NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339467&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | BANSAL NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339466&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | CNBC AWAAZ
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339465&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | CNN NEWS 18
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339464&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | CVR NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339463&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | DD INDIA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339462&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | DD MALAYALAM
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339461&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | DD NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339460&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ET NOW
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339459&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | INDIA NEWS RAJASTHAN
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339458&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | INDIA TODAY
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339457&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | INDIA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339456&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | K NEWS INDIA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339455&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | LOK SABHA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339454&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | MATHRUBHUMI NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339453&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | MEDIA ONE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339452&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NDTV 24X7
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339451&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NDTV INDIA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339450&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NEWS 18 KANNADA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339449&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NEWS 18 LOKMAT
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339448&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NEWS 18 MALAYALAM
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339447&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NEWS 18 TAMIL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339446&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NEWS 18 UTTAR PRADESH & UTTARAKHAND
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339445&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NEWS 24
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339444&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NEWS 7 TAMIL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339443&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | PUTHIYA THALAIMURAI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339442&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | RAJ NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339441&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | REPORTER
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339440&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | REPUBLIC TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339439&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SADHNA PLUS NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339438&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SAMACHAR PLUS RAJASTHAN
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339437&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | TIMES NOW
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339436&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | TV 9 GUJARATI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339435&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | TV 9 KANNADA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339434&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | TV 9 MARATHI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339433&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | TV 9 TELUGU
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339432&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | V6 NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339431&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE 24 GHANTA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339430&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE 24 KALAK
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339429&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339428&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE RAJASTHAN NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339427&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | & FLIX
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339426&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | & PICTURES
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339425&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | & PRIVE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339424&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | & TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339423&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | AMRITA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339422&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ASIANET
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339421&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ASIANET MOVIES
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339420&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ASIANET PLUS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339419&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | B4U BHOJPURI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339418&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | B4U MOVIES
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339417&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | B4U MOVIES APAC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339416&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | B4U PLUS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339415&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | BHOJPURI CINEMA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339414&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339413&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS BANGLA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339412&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS CINEPLEX
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339411&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS CINEPLEX BOLLYWOOD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339410&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS CINEPLEX SUPERHITS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339409&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS GUJARATI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339408&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS INFINITY
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339407&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS KANNADA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339406&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS MARATHI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339405&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS RISHTEY
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339404&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | DABANGG
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339403&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ETV CINEMA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339402&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | GEMINI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339401&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | GEMINI COMEDY
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339400&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | GEMINI MOVIES
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339399&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | J MOVIE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339398&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | JAIHIND TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339397&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | JAYA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339396&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | KALAIGNAR MURASU TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339395&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | KAUMUDY TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339394&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | KTV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339393&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | MAZHAVIL MANORAMA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339392&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | RAJ DIGITAL PLUS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339391&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY (SET INDIA)
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339390&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY AATH
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339389&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY MAX
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339388&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY MAX 2
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339387&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY MAX INDIA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339386&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY PAL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339385&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY PIX
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339384&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY SAB
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339383&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY SIX
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339382&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY TV ASIA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339381&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY WAH
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339380&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR BHARAT
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339379&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR GOLD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339378&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR GOLD SELECT
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339377&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR JALSHA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339376&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR MAA MOVIES
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339375&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR MOVIES
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339374&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR MOVIES SELECT
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339373&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR PLUS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339372&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR PRAVAH
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339371&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SUVARNA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339370&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR UTSAV MOVIES
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339369&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR VIJAY
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339368&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SUN LIFE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339367&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SUN TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339366&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | WOW CINEMA ONE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339365&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE ACTION
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339364&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE ALWAN
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339363&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE BANGLA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339362&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE BANGLA CINEMA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339361&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE CINEMA ASIA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339360&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE CLASSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339359&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE KANNADA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339358&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE MARATHI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339357&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE PUNJABI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339356&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE TAMIL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339355&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE TELUGU
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339354&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE THIRAI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339353&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339352&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE WORLD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339351&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | FOOD FOOD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339350&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | DD BHARATI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339349&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | DD PUNJABI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339348&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | EET TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339347&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | GAUNDA PUNJAB TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339346&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ION TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339345&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | KERALA VISION
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339344&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | MAKKAL TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339343&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NAMBIKKAI TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339342&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NRB TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339341&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | PITAARA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339340&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | POLIMER TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339339&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | PTC PUNJABI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339338&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | PTC SIMRAN
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339337&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SADHNA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339336&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SAKSHI TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339335&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SANGAT TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339334&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SANGEET BANGLA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339333&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SANKARA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339332&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SARV DHARAM SANGAM
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339331&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SHRADDHA MH ONE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339330&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SHUBHSANDESH TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339329&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SUBHAVAARTHA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339328&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SVBC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339327&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | TAMIL VISION
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339326&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | TRAVELXP
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339325&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | TV 5 KANNADA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339324&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | UTSAV BHARAT
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339323&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | UTSAV GOLD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339322&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | UTSAV PLUS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339321&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | VASANTH TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339320&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE TALKIES
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339319&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ANIMAL PLANET (TATA PLAY)
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339318&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONY BBC EARTH
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339317&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | HISTORY
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339316&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | 1ST INDIA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339315&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | 5AAB TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339314&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | A ONE MUSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339313&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | AAJ TAK
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339312&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | AASTHA BHAJAN
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339311&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | AASTHA GUJARATI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339310&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | AASTHA KANNADA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339309&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | AASTHA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339308&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ABN TELUGU
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339307&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ABP ANANDA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339306&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ADITHYA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339305&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | AKAAL CHANNEL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339304&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | AYUSH TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339303&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | BALLE BALLE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339302&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | BBC TORONTO
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339301&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | BLESSING TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339300&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | BOLLYWOOD CLASSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339299&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | BOLLYWOOD PRIME
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339298&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | BTV BANGLA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339297&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | BTV WORLD BANGLA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339296&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | CHANNEL I
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339295&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | CHANNEL WIN
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339294&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | CHANNEL Y
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339293&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | CINE VOICE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339292&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | COLORS SUPER
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339291&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | DD GIRNAR
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339290&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | DD UTTAR PRADESH
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339289&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | DESI CHANNEL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339288&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | EKATTOR TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339287&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ENTERR 10
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339286&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ETV LIFE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339285&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ETV NETWORK
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339284&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ETV PLUS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339283&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ETV TELANGANA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339282&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ETV TELUGU
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339281&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | FATEH TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339280&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | GDNS LUDHIANA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339279&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | GOODNEWS TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339278&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | GS TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339277&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | HARVEST TV 24X7
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339276&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | HARVEST USA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339275&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | HIGH NEWS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339274&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | HMTV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339273&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | HULCHUL TV CANADA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339272&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | IBC 24
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339271&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | INDIA NEWS UTTAR PRADESH
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339270&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | INH 24X7
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339269&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | JANTA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339268&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | JAYA PLUS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339267&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | JHANJAR MUSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339266&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | KAIRALI WE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339265&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | KANSHI TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339264&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | KCL TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339263&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | MOON TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339262&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NAMDHARI TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339261&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NEWS 1ST
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339260&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NICK JR
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339259&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | NTV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339258&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ONLY MUSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339257&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | PARAM SATTA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339256&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | PRAVASI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339255&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | PTV PARDESI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339254&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | PULARI TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339253&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | REAL NEWS KERALA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339252&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | RUPOSHI BANGLA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339251&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SADA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339250&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SAFARI
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339249&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SANKHYA TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339248&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SARDARI TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339247&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SHEMAROO TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339246&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SIKH CHANNEL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339245&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SIKH SPIRITUAL CENTRE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339244&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SIVAN TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339243&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SONIC NICKELODEON
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339242&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR UTSAV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339241&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STEELBIRD MUSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339240&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SURYA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339239&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SURYA COMEDY
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339238&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SURYA MUSIC
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339237&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | SWAMIJI TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339236&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | VERBUM TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339235&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | VICTERS TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339234&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | VISION PUNJAB TV
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339233&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | VYAS HIGHER EDUCATION CHANNEL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339232&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE AFLAM
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339231&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE ANMOL CINEMA
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339230&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE BISCOPE
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339229&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE BOLLYWOOD
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339228&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE BUSINESS
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339227&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE CAFÉ
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339226&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE MUSIC CO
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339225&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZEE PUNJAB HARYANA HIMACHAL
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339224&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZING
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339223&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | ZOOM
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339222&extension=ts
+#EXTINF:-1 tvg-logo="https://flagpedia.net/data/flags/w702/in.webp" group-title="ⓣⓥ ║  INDIA",-• ✬● IN | INDIA | IN●✬•-
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=24694&extension=ts
+#EXTINF:-1 tvg-logo="https://logoipro2.com/LOGO/South_Africa.svg.png" group-title="ⓣⓥ ║  SOUTH AFRICA",ZA | DSTV SS CRICKET
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=404951&extension=ts
+#EXTINF:-1 tvg-logo="https://logoipro2.com/LOGO/South_Africa.svg.png" group-title="ⓣⓥ ║  SOUTH AFRICA",ZA | SUPERSPORT CRICKET [VIP]
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=405045&extension=ts
+
