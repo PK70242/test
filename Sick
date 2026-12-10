@@ -280,7 +280,66 @@ http://tvsen5.aynascope.net/willowhd/index.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports",Willow Sports (1080p)
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
 
-
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ ASTRO CRICKET HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809382&extension=ts&play_token=l1ywbCxGDr
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ STAR SPORTS 1 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809383&extension=ts&play_token=Ib9NSRBZeC
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ STAR SPORTS 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809384&extension=ts&play_token=AlLNbCN5P4
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ SPORTS 18 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809385&extension=ts&play_token=cW0Sp9Beem
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ WILLOW CRICKET HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809386&extension=ts&play_token=uDGh46k6Gb
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ WILLOW CRICKET EXTRA HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809387&extension=ts&play_token=0WVG0XL7da
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ ATN SPORTS HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809388&extension=ts&play_token=UBoYBVM606
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ FOX CRICKET HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809389&extension=ts&play_token=NKP5odO7dk
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ SKY SPORTS CRICKET HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809390&extension=ts&play_token=hdV0e2WDo9
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ SKY SPORT 1 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809392&extension=ts&play_token=SwrXMQA5G7
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ SKY SPORT 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809393&extension=ts&play_token=iMNYZveNm1
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ SKY SPORT 3 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809394&extension=ts&play_token=6bhOHGthQD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ SKY SPORT 4 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809395&extension=ts&play_token=BCWKdxZME5
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ SUPER SPORTS CRICKET HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809391&extension=ts&play_token=No60BJ4dVT
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ TEN SPORTS HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809396&extension=ts&play_token=goqDQuqPtH
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ A SPORTS HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809397&extension=ts&play_token=6NC8w5FCvt
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ PTV SPORTS HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809398&extension=ts&play_token=9nDz3E7Krz
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ GEO SUPER HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809399&extension=ts&play_token=sAccueOWKD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ STARZPLAY CRLIFE 1 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809400&extension=ts&play_token=LSRozZ0OMG
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ STARZPLAY CRLIFE 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809401&extension=ts&play_token=PGHgjPiZHx
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ STARZPLAY CRIIICLIFE MAX HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809402&extension=ts&play_token=ECJqVXFTlp
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ HUB SPORTS 3 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809403&extension=ts&play_token=i1fexYQZsI
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ FLOW SPORTS HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809404&extension=ts&play_token=hXErXzu0Z5
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ RUSH SPORTS HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809405&extension=ts&play_token=yj8JmdwkDd
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ RUSH SPORTS 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809406&extension=ts&play_token=w15L4raGhr
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ SPORTSMAX HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809407&extension=ts&play_token=BnRQKaNpri
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ SPORTSMAX 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809408&extension=ts&play_token=reyZRUY3vd
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ SPORTSMAX CRICKET HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809409&extension=ts&play_token=lJiA02V7Ml
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ JIO CRICKET ENGLISH HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809411&extension=ts&play_token=5KYHJYWlbP
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png" group-title="WORLD CRICKET",┃WC┃ CRICKET GOLD HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809410&extension=ts&play_token=yWco0sX7F1
 
 
 
