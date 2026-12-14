@@ -5,6 +5,9 @@
 #EXTINF:-1, tamilrocket_Live.m3u
 https://raw.githubusercontent.com/pocket-tamil/m3u_source/refs/heads/main/live-events.m3u
 
+#EXTINF:-1, monirul.m3u
+https://github.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/blob/main/Sports_data.m3u
+
 #EXTINF:-1 group-title="Sports" tvg-logo="https://static.toiimg.com/thumb/msid-108693714,width-1280,height-720,resizemode-4/108693714.jpg",Willow Cricket HDTV (WILLOWHD)
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?m9symdzo9rjw6s53gzw6/index.m3u8
 
