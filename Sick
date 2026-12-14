@@ -234,7 +234,53 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1
 #KODIPROP:inputstream.adaptive.license_key=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
+#EXTINF:-1 tvg-id="IN.HINDI.STAR.SPORTS.1.HD" tvg-logo="https://i.postimg.cc/9fy7tx54/Star-sports-1-Hindi.png" group-title="Xtream BDIX",IN: -HINDI- STAR SPORTS 1 HD
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.HINDI.STAR.SPORTS.1.HD&sm=.m3u8
 
+#EXTINF:-1 tvg-id="IN.STAR.SPORTS.1.HD" tvg-logo="https://i.postimg.cc/R0Zcd2KY/Star-Sports-1.jpg" group-title="Xtream BDIX",IN: STAR SPORTS 1  HD*
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.STAR.SPORTS.1.HD&sm=.m3u8
+
+#EXTINF:-1 tvg-id="IN.STAR.SPORTS.SELECT.1.HD" tvg-logo="https://i.postimg.cc/cJLQhPwV/Star-Sports-Select-1.jpg" group-title="Xtream BDIX",IN: STAR SPORTS SELECT 1 HD
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.STAR.SPORTS.SELECT.1.HD&sm=.m3u8
+
+#EXTINF:-1 tvg-id="IN.STAR.SPORTS.3" tvg-logo="https://i.postimg.cc/7LS2MB8J/Star-Sports-3.jpg" group-title="Xtream BDIX",IN: STAR SPORTS 3
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.STAR.SPORTS.3&sm=.m3u8
+
+#EXTINF:-1 tvg-id="BD.T.SPORTS" tvg-logo="https://i.postimg.cc/xdLzysDH/T-Sports.jpg" group-title="Xtream BDIX",BD: T SPORTS
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BD.T.SPORTS&sm=.m3u8
+
+#EXTINF:-1 tvg-id="BD.T.SPORTS.HD" tvg-logo="https://i.postimg.cc/xdLzysDH/T-Sports.jpg" group-title="Xtream BDIX",BD: T SPORTS HD*
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BD.T.SPORTS.HD&sm=.m3u8
+
+#EXTINF:-1 tvg-id="IN.SONY.SPORTS.TEN.1.HD" tvg-logo="https://i.postimg.cc/jSpf7p9s/Sony-Ten-1-HD.jpg" group-title="Xtream BDIX",IN: SONY SPORTS TEN 1 HD
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.SONY.SPORTS.TEN.1.HD&sm=.m3u8
+
+#EXTINF:-1 tvg-id="IN.SONY.SPORTS.TEN.2.HD" tvg-logo="https://i.postimg.cc/y8MRZM57/Sony-Ten-2-HD.jpg" group-title="Xtream BDIX",IN: SONY SPORTS TEN 2 HD
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.SONY.SPORTS.TEN.2.HD&sm=.m3u8
+
+#EXTINF:-1 tvg-id="IN.SONY.SPORTS.TEN.3.HD" tvg-logo="https://i.postimg.cc/g2ChZC5z/Sony-Ten-3-HD.jpg" group-title="Xtream BDIX",IN: SONY SPORTS TEN 3 HD
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.SONY.SPORTS.TEN.3.HD&sm=.m3u8
+
+#EXTINF:-1 tvg-id="IN.EUROSPORT.HD" tvg-logo="https://i.postimg.cc/wTbL6yQX/Eurosport.png" group-title="Xtream BDIX",IN: EUROSPORT HD
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.EUROSPORT.HD&sm=.m3u8
+
+#EXTINF:-1 tvg-id="IN.DD.SPORTS.HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTdfOJP55d6zXrtkFoztsv819RYM-Pq2ztPpNTfEZbhQbQLfCbjctD_xg&s=10" group-title="Xtream BDIX",IN: DD SPORTS HD
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.DD.SPORTS.HD&sm=.m3u8
+
+#EXTINF:-1 tvg-id="PK.TEN.SPORTS.HD" tvg-logo="https://i.postimg.cc/8CL6ByQL/Ten-Sports.png" group-title="Xtream BDIX",PK: TEN SPORTS HD
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PK.TEN.SPORTS.HD&sm=.m3u8
+
+#EXTINF:-1 tvg-id="PK.GEO.SUPER" tvg-logo="https://yt3.googleusercontent.com/PS74GxZJ690vehqUWjF3S6xC0p9hbaCbMxPgrQvUGzSEKk0Pkjawjn5gUdsWHXwld7BUxyiw=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",PK: GEO SUPER
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PK.GEO.SUPER&sm=.m3u8
+
+#EXTINF:-1 tvg-id="PK.PTV.SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY5zD0qEeBA-DrB-xVOjg4mrnoqQz2PWayac6duKIWNwR2dvR6ok6sn_o&s=10" group-title="Xtream BDIX",PK: PTV SPORTS
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PK.PTV.SPORTS&sm=.m3u8
+
+#EXTINF:-1 tvg-id="US.WILLOW.SPORTS.HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFEJC6CKSFnDu3fuj33SQi5UDzbTVyNIBiPciOKS4HTAaTELAPNuWj4YRc&s=10" group-title="Xtream BDIX",US: WILLOW SPORTS HD
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=US.WILLOW.SPORTS.HD&sm=.m3u8
+
+#EXTINF:-1 tvg-id="US.SKY.SPORTS.CRICKET" tvg-logo="https://i.postimg.cc/SxB9MB5F/SKY-SPORTS.png" group-title="Xtream BDIX",US: SKY SPORTS CRICKET
+http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=US.SKY.SPORTS.CRICKET&sm=.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3962-77a1-8f50-c541bb5a02c7" tvg-name="T Sports HD" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg" group-title="CRICKET",T Sports HD [PAID]
 https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
