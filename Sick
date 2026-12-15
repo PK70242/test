@@ -611,6 +611,159 @@ http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=33948
 http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339488&extension=ts
 
 
+#EXTINF:-1 group-title="Sports Auto Update" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Sports_HD1_Hindi.png",Star Sports 1 Hindi
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1165/master.m3u8
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/416137.ts
+https://p4kp.rjmbts.workers.dev/22147.m3u8
+
+
+#EXTINF:-1 tvg-id="1033" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sports18_1_HD.png" group-title="Sports",Star Sports 2 Hindi HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/377/master.m3u8
+https://p4kp.rjmbts.workers.dev/22148.m3u8
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/433655.m3u8
+
+#EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="1106" tvg-name="Star Sports 1 HD" tvg-logo="https://img.media.jio.com/tvpimages/76/32/301981_1749665664018_l_medium.jpg" group-title="JioTV+ | Sports",Star Sports 1 HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1187/master.m3u8
+https://p4kp.rjmbts.workers.dev/25121.m3u8
+http://103.135.253.32:8080/STAR-SPORTS-1-HD/index.m3u8
+http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sboxcast
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/433637.m3u8
+http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=dsgdfgsdfgasf
+https://flussonic.defineatoz.com/Starsports1/tracks-v1a1/mono.m3u8?
+http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=dsgdfgsdfgasf
+
+#EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="1109" tvg-name="Star Sports 2 HD" tvg-logo="https://img.media.jio.com/tvpimages/41/51/301983_1749666169105_l_medium.jpg" group-title="JioTV+ | Sports",Star Sports 2 HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1207/master.m3u8
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8
+https://p4kp.rjmbts.workers.dev/7455.m3u8
+#http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/433640.m3u8
+http://str24.l9574.com/715.stream/index.m3u8
+https://flussonic.defineatoz.com/Starsports2/index.m3u8
+http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=dsgdfgsdfgasf
+
+#EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="1389" tvg-name="Star Sports 3" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg" group-title="JioTV+ | Sports",Star Sports 3
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1075/master.m3u8
+https://p4kp.rjmbts.workers.dev/23931.m3u8
+http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sboxcast
+http://103.114.11.37:8081/Star-sports-3/index.m3u8?token=dsgdfgsdfgasf
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/416135.m3u8
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/416135.m3u8
+
+#EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="460" tvg-name="Star Sports Select 1 HD" tvg-logo="https://img.media.jio.com/tvpimages/96/65/302113_1749664252703_l_medium.jpg" group-title="JioTV+ | Sports",Star Sports Select 1 HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1175/master.m3u8
+#http://str24.l9574.com/736.stream/index.m3u8
+#http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sboxcast
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/416134.m3u8
+http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8
+#http://103.114.11.37:8081/Star-select-1/index.m3u8?token=dsgdfgsdfgasf
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/433642.m3u8
+https://flussonic.defineatoz.com/starsportsselect1/tracks-v1/mono.m3u8
+
+#EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="461" tvg-name="Star Sports Select 2 HD" tvg-logo="https://img.media.jio.com/tvpimages/98/79/302114_1749665414817_l_medium.jpg" group-title="JioTV+ | Sports",Star Sports Select 2 HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1183/master.m3u8
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/416136.m3u8
+#http://str24.l9574.com/737.stream/index.m3u8
+http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sboxcast
+http://str24.l9574.com/737.stream/index.m3u8
+http://103.155.18.186:8000/play/a0ap/index.m3u8
+
+#EXTINF:-1 tvg-id="StarSportsKhel.in" tvg-name="Star Sports Khel KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" tvg-country="IN" group-title="Sports" tvg-quality="576p",Star Sports Khel KB
+http://103.175.73.12:8080/live/151/151_0.m3u8
+
+
+#EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", Fox Sports 501 HD
+https://sflex.fun/SFlex-StarShare/1856.m3u8
+
+#EXTINF:-1 tvg-logo="http://ujm.from-in.com/imageicon/13e1ff38" group-title="SPORTS",SP: Star Sports 1 FHD
+http://tv.cloudcdn.me:80/live.ts?channelId=293&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="http://ujm.from-in.com/imageicon/215303aa" group-title="SPORTS",SP: Star Sports 1 FHD Hindi
+http://tv.cloudcdn.me:80/live.ts?channelId=295&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="http://tv.cloudcdn.me/images/starsports1tamil.png" group-title="SPORTS",SP: Star Sports 1 FHD Tamil
+http://tv.cloudcdn.me:80/live.ts?channelId=275&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="http://tv.cloudcdn.me/images/starsports1telugu.png" group-title="SPORTS",SP: Star Sports 1 FHD Telugu
+http://tv.cloudcdn.me:80/live.ts?channelId=288&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="http://ujm.from-in.com/imageicon/215303aa" group-title="SPORTS",SP: Star Sports 1 UHD Hindi
+http://tv.cloudcdn.me:80/live.ts?channelId=49569&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="http://ujm.from-in.com/imageicon/cc77312d" group-title="SPORTS",SP: Star Sports 2 FHD
+http://tv.cloudcdn.me:80/live.ts?channelId=298&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="" group-title="SPORTS",SP: Star Sports 2 FHD Hindi
+http://tv.cloudcdn.me:80/live.ts?channelId=132883&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="" group-title="SPORTS",SP: Star Sports 2 FHD Telugu
+http://tv.cloudcdn.me:80/live.ts?channelId=132886&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="" group-title="SPORTS",SP: Star Sports 2 HD Tamil
+http://tv.cloudcdn.me:80/live.ts?channelId=132885&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="http://ujm.from-in.com/imageicon/cc77312d" group-title="SPORTS",SP: Star Sports 2 UHD
+http://tv.cloudcdn.me:80/live.ts?channelId=49568&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="http://tv.cloudcdn.me/images/starsports3.png" group-title="SPORTS",SP: Star Sports 3 HD
+http://tv.cloudcdn.me:80/live.ts?channelId=39098&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="" group-title="SPORTS",SP: Star Sports Khel HD
+http://tv.cloudcdn.me:80/live.ts?channelId=132884&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="http://ujm.from-in.com/imageicon/StarSportsSelect1HD.jpg" group-title="SPORTS",SP: Star Sports Select 1 FHD
+http://tv.cloudcdn.me:80/live.ts?channelId=299&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 tvg-logo="http://ujm.from-in.com/imageicon/StarSportsSelect2HD.png" group-title="SPORTS",SP: Star Sports Select 2 FHD
+http://tv.cloudcdn.me:80/live.ts?channelId=300&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SPORTS 1
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339492&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SPORTS 2
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339491&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SPORTS 3
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339490&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SPORTS SELECT 1
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339489&extension=ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | STAR SPORTS SELECT 2
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339488&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/17zm8xG/Istockphoto-512185437-612x612.jpg" group-title="ⓣⓥ ║  INDIA",IN | WILLOW
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=339487&extension=ts
+
+#EXTINF:-1 tvg-logo="https://logoipro2.com/LOGO/AUSTRALIA.png" group-title="ⓣⓥ ║  AUSTRALIA",AT | (KAYO) Fox Sports 501 Cricket 
+http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=313960&extension=ts
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/DSports.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ D SPORTS HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373209&extension=ts&play_token=XHhGje9rL5
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/Star_Sports_First.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ STAR SPORTS FIRST
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373207&extension=ts&play_token=xHih6fGkAG
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/starsports1.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ STAR SPORTS 1 HD ENGLISH
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373206&extension=ts&play_token=jVBTdXhxqF
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/starsports1.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ STAR SPORTS 1 HD HINDI
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373205&extension=ts&play_token=tfVwPuQp2o
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/STAR%20Sports%202%20logo.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ STAR SPORTS 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373204&extension=ts&play_token=qyMD8lYrc8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/StarSports3.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ STAR SPORTS 3
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373203&extension=ts&play_token=9meEgaSSrW
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/Star-sports-select-1.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ STAR SPORTS SELECT 1 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373202&extension=ts&play_token=ID4Vst4WbS
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/Star-sport-select-2.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ STAR SPORTS SELECT 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373201&extension=ts&play_token=1TXMFLoS37
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/TEN_1_HD_1.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ SONY TEN SPORTS 1 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373200&extension=ts&play_token=9cq9At5hPS
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/Tensports-New-Logo-1-2.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ SONY TEN SPORTS 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373199&extension=ts&play_token=wmFh2OjWJG
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/Tensports-New-Logo-1-2.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ SONY TEN SPORTS 3 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373198&extension=ts&play_token=fEZikaWYBx
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/willowcricket.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ WILLOW CRICKET HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373197&extension=ts&play_token=orh4a7OQrN
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/ddsport.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ SONY TEN SPORTS 5 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373196&extension=ts&play_token=iPH02J1xVm
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/STAR SPORTS TAMIL.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ STAR SPORTS TAMIL
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373195&extension=ts&play_token=vWbnNBv0M6
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/sports18.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ EUROSPORTS HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373194&extension=ts&play_token=epb12aXZig
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/SPORTS 18 ENGLISH.png" group-title="┃ASIA┃ SPORTS",┃SPORTS┃ SPORTS 18 ENGLISH
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373193&extension=ts&play_token=BRW601JPEm
+
+
+
+
+
 
 
 
