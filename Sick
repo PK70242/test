@@ -430,7 +430,80 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 ============================================================================================================================
 
 
-
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPRJ1dxw/Sport-On-Ais-Logo-GIF.gif" group-title="WT| WORLD CRICKET",##### WORLD CRICKET #####
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852146&extension=ts&play_token=N4sidyijDB
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/14996.png?32265" group-title="WT| WORLD CRICKET",SPORTS: IPL 2026 CHANNEL 1
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1897096&extension=ts&play_token=Ig4dXfkLon
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/14996.png?32265" group-title="WT| WORLD CRICKET",SPORTS: IPL 2026 CHANNEL 2
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1897095&extension=ts&play_token=wCzgNZTPcU
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/14996.png?32265" group-title="WT| WORLD CRICKET",SPORTS: IPL 2026 CHANNEL 3
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1897094&extension=ts&play_token=a80mO8Ih2x
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3797.png?89241" group-title="WT| WORLD CRICKET",SPORTS: ASTRO CRICKET HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852145&extension=ts&play_token=aqgVMLXb8U
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12051.jpg?ver=25330" group-title="WT| WORLD CRICKET",SPORTS: SONY SIX HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852144&extension=ts&play_token=qt5Bwb1Z6M
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3799.jpg?91639" group-title="WT| WORLD CRICKET",SPORTS: STAR SPORTS 1 HINDI HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852143&extension=ts&play_token=5FFvLCTdzg
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3799.jpg?91639" group-title="WT| WORLD CRICKET",SPORTS: STAR SPORTS 1 ENGLISH HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852142&extension=ts&play_token=RtLFMUaUot
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3799.jpg?91639" group-title="WT| WORLD CRICKET",SPORTS: STAR SPORTS 2 HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852141&extension=ts&play_token=uWJUOJm9BX
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3799.jpg?91639" group-title="WT| WORLD CRICKET",SPORTS: STAR SPORTS 3
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852140&extension=ts&play_token=QJGJlmwy8Q
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3211.png?3804" group-title="WT| WORLD CRICKET",SPORTS: SPORTS 18 4K
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852139&extension=ts&play_token=QaJMjvxmmq
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12754.jpg?48385" group-title="WT| WORLD CRICKET",US: WILLOW CRICKET EXTRA
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852138&extension=ts&play_token=mWtNiMKfSC
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12754.jpg?48385" group-title="WT| WORLD CRICKET",US: WILLOW CRICKET
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852137&extension=ts&play_token=Qr4fNCUF7v
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7750.jpg?27298" group-title="WT| WORLD CRICKET",CA: ATN SPORTS
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852136&extension=ts&play_token=7ER09lTRR0
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3277.jpg?40780" group-title="WT| WORLD CRICKET",AU: FOX CRICKET HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852135&extension=ts&play_token=LJSed3dKtx
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6450.jpg?16188" group-title="WT| WORLD CRICKET",PK: A - SPORTS 4K
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852134&extension=ts&play_token=t5YEHemz40
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11981.jpg?95698" group-title="WT| WORLD CRICKET",UK: SKY SPORTS CRICKET HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852133&extension=ts&play_token=Mwat4B1i6H
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11981.jpg?95698" group-title="WT| WORLD CRICKET",UK: SUPERSPORTS CRICKET HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852132&extension=ts&play_token=wnYSC1QW5Y
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6454.png?61246" group-title="WT| WORLD CRICKET",NZ: SKY SPORT 1 HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852130&extension=ts&play_token=gYJfBWj4q1
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6454.png?61246" group-title="WT| WORLD CRICKET",NZ: SKY SPORT 3 HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852129&extension=ts&play_token=xXaZQUMkgG
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6454.png?61246" group-title="WT| WORLD CRICKET",NZ: SKY SPORT 4 HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852128&extension=ts&play_token=7LRBNTkOg7
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6440.png?28060" group-title="WT| WORLD CRICKET",PK: TENS SPORTS
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852127&extension=ts&play_token=F4n7HwrmP3
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6450.jpg?16188" group-title="WT| WORLD CRICKET",PK: A - SPORTS HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852126&extension=ts&play_token=UyEGrRL1rW
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3807.jpg?84674" group-title="WT| WORLD CRICKET",PK: PTV SPORTS 4K
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852125&extension=ts&play_token=XuOVHxgHJp
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3811.jpg?62307" group-title="WT| WORLD CRICKET",PK: GEO SUPER
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852124&extension=ts&play_token=uuyT0TwJRO
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13633.png?ver=38268" group-title="WT| WORLD CRICKET",AR: STARZPLAY / CRLIFE 2 HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852123&extension=ts&play_token=1UxbtFWuM6
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13633.png?ver=38268" group-title="WT| WORLD CRICKET",AR: STARZPLAY / CRLIFE 1 HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852122&extension=ts&play_token=dUMri4HrJj
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13633.png?ver=38268" group-title="WT| WORLD CRICKET",AR: STARZPLAY / CRLIFE 1 4K
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852121&extension=ts&play_token=hdZQ21Z4rp
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13633.png?ver=38268" group-title="WT| WORLD CRICKET",AR: STARZPLAY / CRLIFE 2 4K
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852120&extension=ts&play_token=T5RvgrzAUy
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10571.jpg?69130" group-title="WT| WORLD CRICKET",SG: HUB SPORTS 3 HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852119&extension=ts&play_token=xZf0Ukt0XH
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3349.jpg?96841" group-title="WT| WORLD CRICKET",AFG: RTA SPORTS HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852118&extension=ts&play_token=U5uUOglhgd
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8251.png?57591" group-title="WT| WORLD CRICKET",CRB: FLOW SPORTS
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852117&extension=ts&play_token=xgwsjZ1y2b
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8278.png?38521" group-title="WT| WORLD CRICKET",CRB: RUSH PLUS
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852116&extension=ts&play_token=RgYRhDfOax
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8278.png?38521" group-title="WT| WORLD CRICKET",CRB: RUSH SPORT
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852115&extension=ts&play_token=MqBm4QOIqQ
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3098.png?37367" group-title="WT| WORLD CRICKET",CRB: SPORTSMAX
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852114&extension=ts&play_token=MYBCaK77Uz
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3098.png?37367" group-title="WT| WORLD CRICKET",CRB: SPORTSMAX 2
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852113&extension=ts&play_token=ZvnpkpHkef
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3098.png?37367" group-title="WT| WORLD CRICKET",CRB: SPORTSMAX CRICKET
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=852112&extension=ts&play_token=D4hcBnphcY
 
 
 
