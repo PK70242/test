@@ -1,5 +1,35 @@
 #EXTM3U
 
+EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/ddindia.png" group-title="ASIA| HINDI",HINDI: DD INDIA
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440361&extension=ts&play_token=hth0USRmlJ
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/DD-BIHAR.jpg" group-title="ASIA| HINDI",HINDI: DD BIHAR
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440360&extension=ts&play_token=sessA0lg1R
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/ddnews.jpg" group-title="ASIA| HINDI",HINDI: DD NEWS HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440359&extension=ts&play_token=yhTJe4JJBC
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/cineplex.png" group-title="ASIA| HINDI",HINDI: CINEPLEX
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440358&extension=ts&play_token=KBuujSj2mD
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/cineplexhd.jpg" group-title="ASIA| HINDI",HINDI: CINEPLEX HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440357&extension=ts&play_token=RzC2jgLXoR
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/bbcearthhd.png" group-title="ASIA| HINDI",HINDI: BBC EARTH HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440355&extension=ts&play_token=vjaS09yU0L
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/animalplanet.png" group-title="ASIA| HINDI",HINDI: ANIMAL PLANET
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440354&extension=ts&play_token=t7QK2ivohq
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/animalplanethd.png" group-title="ASIA| HINDI",HINDI: ANIMAL PLANET HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440353&extension=ts&play_token=tHaW4nxaZD
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/andtvhd.png" group-title="ASIA| HINDI",HINDI: AND TV HD USA
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440352&extension=ts&play_token=lEyD8FS6pI
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/andtv.png" group-title="ASIA| HINDI",HINDI: AND TV
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440351&extension=ts&play_token=2dNSforyBZ
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/andtvhd.png" group-title="ASIA| HINDI",HINDI: AND TV HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440350&extension=ts&play_token=GUeFqzZlhU
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/andpicture.jpg" group-title="ASIA| HINDI",HINDI: AND PICTURES
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440349&extension=ts&play_token=ju8U3ErHWz
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/andpicture.jpg" group-title="ASIA| HINDI",HINDI: AND PICTURES HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440348&extension=ts&play_token=yCeFnsfLFK
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/AND-FLIX.png" group-title="ASIA| HINDI",HINDI: AND FLIX HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=440347&extension=ts&play_token=77EvAJBW9L
+
+
 #EXTINF:-1 tvg-id="373209" tvg-name="SPORTS┃ D SPORTS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fbb1a0e08fabea74.png",SPORTS┃ D SPORTS HD
 http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373209&extension=ts&play_token=PlJIwFNybq
 #EXTINF:-1 tvg-id="373207" tvg-name="SPORTS┃ STAR SPORTS FIRST" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4d18134185585ad3.png",SPORTS┃ STAR SPORTS FIRST
