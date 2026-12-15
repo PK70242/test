@@ -1,5 +1,34 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="809382" tvg-name="WC┃ ASTRO CRICKET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png",WC┃ ASTRO CRICKET HD
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809382&extension=ts&play_token=2ejikxhvXc
-#EXTINF:-1 tvg-id="809383" tvg-name="WC┃ STAR SPORTS 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png",WC┃ STAR SPORTS 1 HD
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809383&extension=ts&play_token=NM057QU0hW
+
+#EXTINF:-1 tvg-id="373209" tvg-name="SPORTS┃ D SPORTS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fbb1a0e08fabea74.png",SPORTS┃ D SPORTS HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373209&extension=ts&play_token=PlJIwFNybq
+#EXTINF:-1 tvg-id="373207" tvg-name="SPORTS┃ STAR SPORTS FIRST" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4d18134185585ad3.png",SPORTS┃ STAR SPORTS FIRST
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373207&extension=ts&play_token=A6FKo1ReAb
+#EXTINF:-1 tvg-id="373206" tvg-name="SPORTS┃ STAR SPORTS 1 HD ENGLISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b0cfb6d2b4bcde9e.png",SPORTS┃ STAR SPORTS 1 HD ENGLISH
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373206&extension=ts&play_token=ZK37n9knaw
+#EXTINF:-1 tvg-id="373205" tvg-name="SPORTS┃ STAR SPORTS 1 HD HINDI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b0cfb6d2b4bcde9e.png",SPORTS┃ STAR SPORTS 1 HD HINDI
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373205&extension=ts&play_token=T5Q3r7VPCq
+#EXTINF:-1 tvg-id="373204" tvg-name="SPORTS┃ STAR SPORTS 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_50df94fa26b1ede4.png",SPORTS┃ STAR SPORTS 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373204&extension=ts&play_token=Ry5RC2H0U3
+#EXTINF:-1 tvg-id="373203" tvg-name="SPORTS┃ STAR SPORTS 3" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cff26427f4692e10.png",SPORTS┃ STAR SPORTS 3
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373203&extension=ts&play_token=2fN2xrXqUp
+#EXTINF:-1 tvg-id="373202" tvg-name="SPORTS┃ STAR SPORTS SELECT 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3a5638d1a39df2a.png",SPORTS┃ STAR SPORTS SELECT 1 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373202&extension=ts&play_token=xObkXEjR7r
+#EXTINF:-1 tvg-id="373201" tvg-name="SPORTS┃ STAR SPORTS SELECT 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3e71d788f83bed48.png",SPORTS┃ STAR SPORTS SELECT 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373201&extension=ts&play_token=O09KmXn8cy
+#EXTINF:-1 tvg-id="373200" tvg-name="SPORTS┃ SONY TEN SPORTS 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b223136c692e4917.png",SPORTS┃ SONY TEN SPORTS 1 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373200&extension=ts&play_token=7rqjcigxkx
+#EXTINF:-1 tvg-id="373199" tvg-name="SPORTS┃ SONY TEN SPORTS 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1bbcf457a91575a2.png",SPORTS┃ SONY TEN SPORTS 2 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373199&extension=ts&play_token=DvxnCAqeUy
+#EXTINF:-1 tvg-id="373198" tvg-name="SPORTS┃ SONY TEN SPORTS 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1bbcf457a91575a2.png",SPORTS┃ SONY TEN SPORTS 3 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373198&extension=ts&play_token=55b7Dqy0qP
+#EXTINF:-1 tvg-id="373197" tvg-name="SPORTS┃ WILLOW CRICKET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3552096af259164e.png",SPORTS┃ WILLOW CRICKET HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373197&extension=ts&play_token=807euxz3zD
+#EXTINF:-1 tvg-id="373196" tvg-name="SPORTS┃ SONY TEN SPORTS 5 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_687747ca50d332cd.png",SPORTS┃ SONY TEN SPORTS 5 HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373196&extension=ts&play_token=fE2Dtn7EBm
+#EXTINF:-1 tvg-id="373195" tvg-name="SPORTS┃ STAR SPORTS TAMIL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56a6c06ac1743e2c.png",SPORTS┃ STAR SPORTS TAMIL
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373195&extension=ts&play_token=Ap7ChPTHcS
+#EXTINF:-1 tvg-id="373194" tvg-name="SPORTS┃ EUROSPORTS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a9f35b583197d2cf.png",SPORTS┃ EUROSPORTS HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373194&extension=ts&play_token=2IrK5U62MM
+#EXTINF:-1 tvg-id="373193" tvg-name="SPORTS┃ STAR SPORTS 2 HINDI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e485dc650d301065.png",SPORTS┃ STAR SPORTS 2 HINDI HD
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=373193&extension=ts&play_token=tdvtYih4EY
