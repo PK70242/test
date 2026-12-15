@@ -1,5 +1,5 @@
-#extm3u
+#EXTM3U
 #EXTINF:-1 tvg-id="809382" tvg-name="WC┃ ASTRO CRICKET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png",WC┃ ASTRO CRICKET HD
-ffmpeg http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809382&extension=ts&play_token=2ejikxhvXc
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809382&extension=ts&play_token=2ejikxhvXc
 #EXTINF:-1 tvg-id="809383" tvg-name="WC┃ STAR SPORTS 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png",WC┃ STAR SPORTS 1 HD
-ffmpeg http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809383&extension=ts&play_token=NM057QU0hW
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=809383&extension=ts&play_token=NM057QU0hW
