@@ -180,6 +180,9 @@ http://103.175.73.12:8080/live/151/151_0.m3u8
 
 
 ======= Fox-Sky-Eurosports-TNT======
+#EXTINF:-1 group-title="CRICKET" tvg-logo="https://i.imgur.com/RDRTfkg.png",Fox Sports Cricket
+http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=809389&extension=m3u8
+
 
 #EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/skysportscricket_uk.png" group-title="ⓣⓥ ║  SKY LINK UK",UK | SKY SPORTS CRICKET FHD
 http://premium.ottpro2.org:8789/play/live.php?mac=00:1A:79:1B:91:52&stream=215915&extension=ts
