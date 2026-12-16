@@ -1,51 +1,189 @@
 #EXTM3U
-
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 1 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894977&extension=ts&play_token=MBs27ueBue
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 1 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894968&extension=ts&play_token=NDLUB13c3O
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 2 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894969&extension=ts&play_token=vk3jCSr5RG
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 3 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894970&extension=ts&play_token=DFGiJDMaCL
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 4 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894971&extension=ts&play_token=Dw3tqo74my
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 5 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894972&extension=ts&play_token=2S2Gyy91Qm
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 6 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894973&extension=ts&play_token=yFGhLSGca3
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ DAZN 1 HD [DE]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894974&extension=ts&play_token=uYvr3joY4Z
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ DAZN 2 HD [DE]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894975&extension=ts&play_token=slaAHG4Wv9
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ AMAZON PRIME EVENT HD [DE]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894976&extension=ts&play_token=nR0Kk2X1gd
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 1 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894977&extension=ts&play_token=MBs27ueBue
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 2 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894978&extension=ts&play_token=uZR3EqvtrQ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 3 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894979&extension=ts&play_token=ORugRKsTnK
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 4 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894980&extension=ts&play_token=vgZHCyE9YY
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 5 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894981&extension=ts&play_token=TQlJQiUR6L
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 1 HD [ES]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894989&extension=ts&play_token=kHiJDrHybg
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 2 HD [ES]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894990&extension=ts&play_token=ZGarwmtc1A
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 3 HD [ES]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894991&extension=ts&play_token=XKu29cDItV
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 4 HD [ES]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894992&extension=ts&play_token=IJFL9K6E0D
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 5 HD [ES]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894993&extension=ts&play_token=DAgD0sFMDB
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 6 HD [ES]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894994&extension=ts&play_token=RiL8BtWG0I
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ BEIN SPORTS 1 HD [AR]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894995&extension=ts&play_token=fuwTIBAFZN
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ BEIN SPORTS 2 HD [AR]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894996&extension=ts&play_token=Bd8p09N9MV
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ BEIN SPORTS 3 HD [AR]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894997&extension=ts&play_token=88N7rGbu3e
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ CANAL+ HD [FR]
+#EXTINF:-1 tvg-id="809382" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ ASTRO CRICKET HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809382
+#EXTINF:-1 tvg-id="809383" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ STAR SPORTS 1 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809383
+#EXTINF:-1 tvg-id="809384" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ STAR SPORTS 2 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809384
+#EXTINF:-1 tvg-id="809385" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ SPORTS 18 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809385
+#EXTINF:-1 tvg-id="809386" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ WILLOW CRICKET HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809386
+#EXTINF:-1 tvg-id="809387" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ WILLOW CRICKET EXTRA HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809387
+#EXTINF:-1 tvg-id="809388" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ ATN SPORTS HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809388
+#EXTINF:-1 tvg-id="809389" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ FOX CRICKET HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809389
+#EXTINF:-1 tvg-id="809390" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ SKY SPORTS CRICKET HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809390
+#EXTINF:-1 tvg-id="809392" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ SKY SPORT 1 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809392
+#EXTINF:-1 tvg-id="809393" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ SKY SPORT 2 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809393
+#EXTINF:-1 tvg-id="809394" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ SKY SPORT 3 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809394
+#EXTINF:-1 tvg-id="809395" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ SKY SPORT 4 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809395
+#EXTINF:-1 tvg-id="809391" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ SUPER SPORTS CRICKET HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809391
+#EXTINF:-1 tvg-id="809396" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ TEN SPORTS HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809396
+#EXTINF:-1 tvg-id="809397" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ A SPORTS HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809397
+#EXTINF:-1 tvg-id="809398" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ PTV SPORTS HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809398
+#EXTINF:-1 tvg-id="809399" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ GEO SUPER HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809399
+#EXTINF:-1 tvg-id="809400" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ STARZPLAY CRLIFE 1 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809400
+#EXTINF:-1 tvg-id="809401" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ STARZPLAY CRLIFE 2 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809401
+#EXTINF:-1 tvg-id="809402" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ STARZPLAY CRIIICLIFE MAX HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809402
+#EXTINF:-1 tvg-id="809403" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ HUB SPORTS 3 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809403
+#EXTINF:-1 tvg-id="809404" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ FLOW SPORTS HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809404
+#EXTINF:-1 tvg-id="809405" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ RUSH SPORTS HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809405
+#EXTINF:-1 tvg-id="809406" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ RUSH SPORTS 2 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809406
+#EXTINF:-1 tvg-id="809407" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ SPORTSMAX HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809407
+#EXTINF:-1 tvg-id="809408" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ SPORTSMAX 2 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809408
+#EXTINF:-1 tvg-id="809409" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ SPORTSMAX CRICKET HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809409
+#EXTINF:-1 tvg-id="809411" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ JIO CRICKET ENGLISH HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809411
+#EXTINF:-1 tvg-id="809410" group-title="WORLD CRICKET" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/Live%20Cricket%20TV.png",┃WC┃ CRICKET GOLD HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=809410
+#EXTINF:-1 tvg-id="1433158" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/HINDI INDIA/BIGG BOSS 1.png",┃HINDI┃ BIGG BOSS 1 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=1433158
+#EXTINF:-1 tvg-id="1433159" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/HINDI INDIA/BIGG BOSS 2.png",┃HINDI┃ BIGG BOSS 2 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=1433159
+#EXTINF:-1 tvg-id="735398" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/ZEE TV HD.png",┃HINDI┃ ZEE TV HD ⏺ʳᵉᶜ
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=735398
+#EXTINF:-1 tvg-id="735399" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/ZEE CINEMA FHD.png",┃HINDI┃ ZEE CINEMA HD ⏺ʳᵉᶜ
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=735399
+#EXTINF:-1 tvg-id="735400" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/ZEE ACTION HD.png",┃HINDI┃ ZEE ACTION HD ⏺ʳᵉᶜ
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=735400
+#EXTINF:-1 tvg-id="735401" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/ZEE CLASSIC.png",┃HINDI┃ ZEE CLASSIC HD  ⏺ʳᵉᶜ
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=735401
+#EXTINF:-1 tvg-id="737321" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/ZING HD.png",┃HINDI┃ ZING HD  ⏺ʳᵉᶜ
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=737321
+#EXTINF:-1 tvg-id="737322" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/STAR UTSAV MOVIES.png",┃HINDI┃ STAR UTSAV MOVIES HD ⏺ʳᵉᶜ
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=737322
+#EXTINF:-1 tvg-id="943734" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/STAR BHARAT HD.png",┃HINDI┃ STAR BHARAT HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=943734
+#EXTINF:-1 tvg-id="737323" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/STAR GOLD HD.png",┃HINDI┃ STAR GOLD HD ⏺ʳᵉᶜ
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=737323
+#EXTINF:-1 tvg-id="372926" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Star_Gold_2.png",┃HINDI┃ STAR GOLD 2 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=372926
+#EXTINF:-1 tvg-id="737325" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/STAR GOLD SELECT FHD.png",┃HINDI┃ STAR GOLD SELECT HD ⏺ʳᵉᶜ
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=737325
+#EXTINF:-1 tvg-id="671571" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/STAR PLUS FHD.png",┃HINDI┃ STAR PLUS HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=671571
+#EXTINF:-1 tvg-id="943925" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/STAR USTAV HD.png",┃HINDI┃ STAR USTAV HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=943925
+#EXTINF:-1 tvg-id="943926" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/SET_India_logo.svg.png",┃HINDI┃ SONY HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=943926
+#EXTINF:-1 tvg-id="373074" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Sony_Max_HD_2015.png",┃HINDI┃ SONY MAX HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373074
+#EXTINF:-1 tvg-id="373073" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Sony_Max_HD_2015.png",┃HINDI┃ SONY MAX 2 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373073
+#EXTINF:-1 tvg-id="943971" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/SONY PIX HD.png",┃HINDI┃ SONY PIX HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=943971
+#EXTINF:-1 tvg-id="373071" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/sony bbc earth HD.png",┃HINDI┃ SONY BBC EARTH HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373071
+#EXTINF:-1 tvg-id="944604" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Sony-SAB-Logo-2017.png",┃HINDI┃ SONY SAB HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944604
+#EXTINF:-1 tvg-id="944607" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/SONY WAH.png",┃HINDI┃ SONY WAH HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944607
+#EXTINF:-1 tvg-id="373069" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/SONY PAL.png",┃HINDI┃ SONY PAL HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373069
+#EXTINF:-1 tvg-id="373067" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/SONY YAY.png",┃HINDI┃ SONY YAY HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373067
+#EXTINF:-1 tvg-id="944610" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/B4U MOVIES.png",┃HINDI┃ B4U MOVIES HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944610
+#EXTINF:-1 tvg-id="944612" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/COLORS HD.png",┃HINDI┃ COLORS HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944612
+#EXTINF:-1 tvg-id="944627" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/CINEPLEX HD.png",┃HINDI┃ COLORS CINEPLEX HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944627
+#EXTINF:-1 tvg-id="944622" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/& TV HD.png",┃HINDI┃ &TV HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944622
+#EXTINF:-1 tvg-id="944620" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/andpictures.png",┃HINDI┃ &PICTURES HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944620
+#EXTINF:-1 tvg-id="373064" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/9xjalwa.png",┃HINDI┃ 9X JALWA
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373064
+#EXTINF:-1 tvg-id="373063" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Aaj_Tak_Logo.png",┃HINDI┃ AAJ TAK HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373063
+#EXTINF:-1 tvg-id="373062" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/AAJ TAK TEZ.png",┃HINDI┃ AAJ TAK TEZ
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373062
+#EXTINF:-1 tvg-id="373061" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/zoom.png",┃HINDI┃ ZOOM TV HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373061
+#EXTINF:-1 tvg-id="373060" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Aastha_Logo.svg.png",┃HINDI┃ AASTHA HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373060
+#EXTINF:-1 tvg-id="373059" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/AASTHA BHAJAN.png",┃HINDI┃ AASTHA BHAJAN HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373059
+#EXTINF:-1 tvg-id="944619" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/ABP_News.png",┃HINDI┃ ABP NEWS
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944619
+#EXTINF:-1 tvg-id="944624" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/2018_Animal_Planet_logo.svg.png",┃HINDI┃ ANIMAL PLANET HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944624
+#EXTINF:-1 tvg-id="944625" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Arihant_TV.png",┃HINDI┃ ARIHANT
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944625
+#EXTINF:-1 tvg-id="373053" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/BabyTV.png",┃HINDI┃ BABY TV HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373053
+#EXTINF:-1 tvg-id="944626" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/BIG_Magic_Logo.png",┃HINDI┃ BIG MAGIC HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=944626
+#EXTINF:-1 tvg-id="373050" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/comedyactive.png",┃HINDI┃ COMEDY ACTIVE
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373050
+#EXTINF:-1 tvg-id="373049" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/DD_National.png",┃HINDI┃ DD NATIONAL HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373049
+#EXTINF:-1 tvg-id="373048" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Dd-rajasthan-in.png",┃HINDI┃ DD RAJASTHAN
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373048
+#EXTINF:-1 tvg-id="373046" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/DDBihar.png",┃HINDI┃ DD BIHAR
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373046
+#EXTINF:-1 tvg-id="373045" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/DDIndia.png",┃HINDI┃ DD INDIA
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373045
+#EXTINF:-1 tvg-id="373044" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Dd-news_logo.png",┃HINDI┃ DD NEWS HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373044
+#EXTINF:-1 tvg-id="373043" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/ddsport.png",┃HINDI┃ DD SPORTS
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373043
+#EXTINF:-1 tvg-id="373042" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/DD_Oriya.png",┃HINDI┃ DD ODIA
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373042
+#EXTINF:-1 tvg-id="373041" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/ddup.png",┃HINDI┃ DD UP
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373041
+#EXTINF:-1 tvg-id="373040" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/DD_Urdu.png",┃HINDI┃ DD URDU
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373040
+#EXTINF:-1 tvg-id="373039" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/ddmp.png",┃HINDI┃ DD MP
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373039
+#EXTINF:-1 tvg-id="373038" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/ddbharati.png",┃HINDI┃ DD BHARTI
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373038
+#EXTINF:-1 tvg-id="373036" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Discovery_HD_World.png",┃HINDI┃ DISCOVERY WORLD HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373036
+#EXTINF:-1 tvg-id="373035" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/E24-TV-Channel.png",┃HINDI┃ E24
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373035
+#EXTINF:-1 tvg-id="373034" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/enter10.png",┃HINDI┃ ENTER 10 MOVIES
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373034
+#EXTINF:-1 tvg-id="373033" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/epic.png",┃HINDI┃ EPIC HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373033
+#EXTINF:-1 tvg-id="373032" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/Fox_Life_logo.png",┃HINDI┃ STAR LIFE HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373032
+#EXTINF:-1 tvg-id="373031" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/History_TV18_29.png",┃HINDI┃ HISTORY TV 18 HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373031
+#EXTINF:-1 tvg-id="373030" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/housefullaction.png",┃HINDI┃ HOUSEFULL ACTION
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373030
+#EXTINF:-1 tvg-id="373029" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/hungamaBhakti_Sagar_TV.png",┃HINDI┃ HUNGAMA BHAKTI SAGAR HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373029
+#EXTINF:-1 tvg-id="373028" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/hungamadilse.png",┃HINDI┃ HUNGAMA DIL SE HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373028
+#EXTINF:-1 tvg-id="373027" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/hungamakadakhits.png",┃HINDI┃ HUNGAMA KADAK HITS HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373027
+#EXTINF:-1 tvg-id="373026" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/HUNGAMA NAZRANA HD.png",┃HINDI┃ HUNGAMA NAZRANA HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373026
+#EXTINF:-1 tvg-id="373025" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/INDIA/HUNGAMA POP PATAKA HD.png",┃HINDI┃ HUNGAMA POP PATAKA HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/play.php?id=373025
+#EXTINF:-1 tvg-id="373023" group-title="┃ HINDI┃ INDIA" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/miniplex.png",┃HINDI┃ MINIPLEX HD
+https://ranapkz.site/RANAPKX73/MAXCDNz/pl
