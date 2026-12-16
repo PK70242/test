@@ -1,29 +1,51 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ ZIGGO SPORT 1 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894968&extension=ts&play_token=HZgX3eCXcu
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ ZIGGO SPORT 2 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894969&extension=ts&play_token=KpAdWgI3ll
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ ZIGGO SPORT 3 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894970&extension=ts&play_token=1u9NAcHtuj
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ ZIGGO SPORT 4 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894971&extension=ts&play_token=hHNeUFILMU
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ ZIGGO SPORT 5 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894972&extension=ts&play_token=8m56w9T4mg
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ ZIGGO SPORT 6 HD [NL]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894973&extension=ts&play_token=soQfmAOoNO
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ DAZN 1 HD [DE]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894974&extension=ts&play_token=OOK7g3ga7G
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ DAZN 2 HD [DE]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894975&extension=ts&play_token=zTPrej6eDh
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ AMAZON PRIME EVENT HD [DE]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894976&extension=ts&play_token=HgWRI3dKgh
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ TNT SPORTS 1 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894977&extension=ts&play_token=pJ8VsnKeqf
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ TNT SPORTS 2 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894978&extension=ts&play_token=83dD1Wjpjf
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ TNT SPORTS 3 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894979&extension=ts&play_token=VDxwWFkDkq
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ TNT SPORTS 4 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894980&extension=ts&play_token=q79WxfHBvR
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" group-title="UCL┃ CHAMPIONS LEAGUE",UCL┃ TNT SPORTS 5 HD [UK]
-http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894981&extension=ts&play_token=xQWrlNvidY
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 1 HD [UK]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894977&extension=ts&play_token=MBs27ueBue
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 1 HD [NL]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894968&extension=ts&play_token=NDLUB13c3O
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 2 HD [NL]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894969&extension=ts&play_token=vk3jCSr5RG
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 3 HD [NL]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894970&extension=ts&play_token=DFGiJDMaCL
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 4 HD [NL]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894971&extension=ts&play_token=Dw3tqo74my
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 5 HD [NL]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894972&extension=ts&play_token=2S2Gyy91Qm
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 6 HD [NL]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894973&extension=ts&play_token=yFGhLSGca3
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ DAZN 1 HD [DE]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894974&extension=ts&play_token=uYvr3joY4Z
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ DAZN 2 HD [DE]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894975&extension=ts&play_token=slaAHG4Wv9
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ AMAZON PRIME EVENT HD [DE]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894976&extension=ts&play_token=nR0Kk2X1gd
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 1 HD [UK]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894977&extension=ts&play_token=MBs27ueBue
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 2 HD [UK]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894978&extension=ts&play_token=uZR3EqvtrQ
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 3 HD [UK]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894979&extension=ts&play_token=ORugRKsTnK
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 4 HD [UK]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894980&extension=ts&play_token=vgZHCyE9YY
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ TNT SPORTS 5 HD [UK]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894981&extension=ts&play_token=TQlJQiUR6L
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 1 HD [ES]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894989&extension=ts&play_token=kHiJDrHybg
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 2 HD [ES]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894990&extension=ts&play_token=ZGarwmtc1A
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 3 HD [ES]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894991&extension=ts&play_token=XKu29cDItV
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 4 HD [ES]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894992&extension=ts&play_token=IJFL9K6E0D
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 5 HD [ES]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894993&extension=ts&play_token=DAgD0sFMDB
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ M+ LIGA DE CAMPEONES 6 HD [ES]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894994&extension=ts&play_token=RiL8BtWG0I
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ BEIN SPORTS 1 HD [AR]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894995&extension=ts&play_token=fuwTIBAFZN
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ BEIN SPORTS 2 HD [AR]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894996&extension=ts&play_token=Bd8p09N9MV
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ BEIN SPORTS 3 HD [AR]
+http://nexusconnects.org:80/play/live.php?mac=A0:BB:3E:03:BA:6C&stream=894997&extension=ts&play_token=88N7rGbu3e
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ CANAL+ HD [FR]
