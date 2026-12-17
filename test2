@@ -1,4 +1,37 @@
 #EXTM3U
+
+
+EXTM3U
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="sonyliv-Football", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797563854~acl=/*~id=84857714782349025368571670821961~hmac=019f4ca1c95e12fa27c51bde6cae7843c064b5e14ccca873e62cc3645fd17f1c
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="sonyliv-Football", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797563854~acl=/*~id=84857714782349025368571670821961~hmac=019f4ca1c95e12fa27c51bde6cae7843c064b5e14ccca873e62cc3645fd17f1c
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="sonyliv-Football", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797563854~acl=/*~id=84857714782349025368571670821961~hmac=019f4ca1c95e12fa27c51bde6cae7843c064b5e14ccca873e62cc3645fd17f1c
+#EXTINF:-1 tvg-id="156" tvg-name="Star Gold HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="Movies", Star Gold HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0a5c230226cb5c62ae7b016e498aae4a:3e43b2df9d296c5fde95a96487f8ccc7,2e6f7761b423580ea0b339b6b09c05be:c9d0380d6fea08c8f307b5521aee3620
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1797518903~exp=1797605303~acl=/*~hmac=d7592b39f8c6bc451af3bb9a43fd3b73eae4f23fd8e9fd48629e1974d62affda"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_HD_MOB/WDVLive/index.mpd
+#EXTINF:-1 tvg-id="3096" tvg-name="Star Gold 2 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_2_HD.png" group-title="Movies", Star Gold 2 HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69d36c78eb11569493ce7ac00d9d6e87:5121c719b63f0442e423db860b8c517f
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1797518903~exp=1797605303~acl=/*~hmac=d7592b39f8c6bc451af3bb9a43fd3b73eae4f23fd8e9fd48629e1974d62affda"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_2_HD_MOB/WDVLive/index.mpd
+#EXTINF:-1 tvg-id="476" tvg-name="Sony Max HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMAX.png" group-title="Movies", Sony Max HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a05eb31af8e85c16b0f59403d752adef:7b58910b4e824a5e5e909ba5018f7eb6,16ac78c66f16565fa5e30a756fd3cb13:667e7f713040ec900e5bc565ec11dffd
+#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
+#EXTHTTP:{"cookie":"__hdnea__=st=1797518903~exp=1797605303~acl=/*~hmac=d7592b39f8c6bc451af3bb9a43fd3b73eae4f23fd8e9fd48629e1974d62affda"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyMAX_MOB/WDVLive/index.mpd
+
+
+
 #EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS FIRST" tvg-name="SPORTS\u2503 STAR SPORTS FIRST" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%20first.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS FIRST
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373207&extension=ts&play_token=C9Rhbaq2GZ
 #EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS 1 HD ENGLISH" tvg-name="SPORTS\u2503 STAR SPORTS 1 HD ENGLISH" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%201%20hd%20english.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS 1 HD ENGLISH
