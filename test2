@@ -1,75 +1,61 @@
 #EXTM3U
-
-
-EXTM3U
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="sonyliv-Football", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797563854~acl=/*~id=84857714782349025368571670821961~hmac=019f4ca1c95e12fa27c51bde6cae7843c064b5e14ccca873e62cc3645fd17f1c
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="sonyliv-Football", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797563854~acl=/*~id=84857714782349025368571670821961~hmac=019f4ca1c95e12fa27c51bde6cae7843c064b5e14ccca873e62cc3645fd17f1c
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="sonyliv-Football", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797563854~acl=/*~id=84857714782349025368571670821961~hmac=019f4ca1c95e12fa27c51bde6cae7843c064b5e14ccca873e62cc3645fd17f1c
-#EXTINF:-1 tvg-id="156" tvg-name="Star Gold HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="Movies", Star Gold HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a5c230226cb5c62ae7b016e498aae4a:3e43b2df9d296c5fde95a96487f8ccc7,2e6f7761b423580ea0b339b6b09c05be:c9d0380d6fea08c8f307b5521aee3620
-#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
-#EXTHTTP:{"cookie":"__hdnea__=st=1797518903~exp=1797605303~acl=/*~hmac=d7592b39f8c6bc451af3bb9a43fd3b73eae4f23fd8e9fd48629e1974d62affda"}
-https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_HD_MOB/WDVLive/index.mpd
-#EXTINF:-1 tvg-id="3096" tvg-name="Star Gold 2 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_2_HD.png" group-title="Movies", Star Gold 2 HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69d36c78eb11569493ce7ac00d9d6e87:5121c719b63f0442e423db860b8c517f
-#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
-#EXTHTTP:{"cookie":"__hdnea__=st=1797518903~exp=1797605303~acl=/*~hmac=d7592b39f8c6bc451af3bb9a43fd3b73eae4f23fd8e9fd48629e1974d62affda"}
-https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_2_HD_MOB/WDVLive/index.mpd
-#EXTINF:-1 tvg-id="476" tvg-name="Sony Max HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMAX.png" group-title="Movies", Sony Max HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a05eb31af8e85c16b0f59403d752adef:7b58910b4e824a5e5e909ba5018f7eb6,16ac78c66f16565fa5e30a756fd3cb13:667e7f713040ec900e5bc565ec11dffd
-#EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
-#EXTHTTP:{"cookie":"__hdnea__=st=1797518903~exp=1797605303~acl=/*~hmac=d7592b39f8c6bc451af3bb9a43fd3b73eae4f23fd8e9fd48629e1974d62affda"}
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyMAX_MOB/WDVLive/index.mpd
-
-
-
-#EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS FIRST" tvg-name="SPORTS\u2503 STAR SPORTS FIRST" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%20first.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS FIRST
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373207&extension=ts&play_token=C9Rhbaq2GZ
-#EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS 1 HD ENGLISH" tvg-name="SPORTS\u2503 STAR SPORTS 1 HD ENGLISH" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%201%20hd%20english.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS 1 HD ENGLISH
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373206&extension=ts&play_token=pmX9hjr67m
-#EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS 1 HD HINDI" tvg-name="SPORTS\u2503 STAR SPORTS 1 HD HINDI" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%201%20hd%20hindi.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS 1 HD HINDI
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373205&extension=ts&play_token=7jEqXHtZ0I
-#EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS 2 HD" tvg-name="SPORTS\u2503 STAR SPORTS 2 HD" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%202%20hd.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS 2 HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373204&extension=ts&play_token=4i3pMtP6Md
-#EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS 3" tvg-name="SPORTS\u2503 STAR SPORTS 3" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%203.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS 3
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373203&extension=ts&play_token=Q2C2iPMoAw
-#EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS SELECT 1 HD" tvg-name="SPORTS\u2503 STAR SPORTS SELECT 1 HD" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%20select%201%20hd.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS SELECT 1 HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373202&extension=ts&play_token=AbWyh3deT2
-#EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS SELECT 2 HD" tvg-name="SPORTS\u2503 STAR SPORTS SELECT 2 HD" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%20select%202%20hd.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS SELECT 2 HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373201&extension=ts&play_token=8SNo2lRkkD
-
-
-
-#EXTINF:-1 tvg-id="HINDI\u2503 STAR GOLD SELECT HD" tvg-name="HINDI\u2503 STAR GOLD SELECT HD" tvg-logo="https://github.iohindi%5Cu2503%20star%20gold%20select%20hd.png" group-title="Portal_3",HINDI\u2503 STAR GOLD SELECT HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=737325&extension=ts&play_token=TwYfDHAW2Q
-#EXTINF:-1 tvg-id="HINDI\u2503 STAR PLUS HD" tvg-name="HINDI\u2503 STAR PLUS HD" tvg-logo="https://github.iohindi%5Cu2503%20star%20plus%20hd.png" group-title="Portal_3",HINDI\u2503 STAR PLUS HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=671571&extension=ts&play_token=rZqXImnFDX
-#EXTINF:-1 tvg-id="HINDI\u2503 STAR UTSAV HD" tvg-name="HINDI\u2503 STAR UTSAV HD" tvg-logo="https://github.iohindi%5Cu2503%20star%20utsav%20hd.png" group-title="Portal_3",HINDI\u2503 STAR UTSAV HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=943925&extension=ts&play_token=SZVKQOPDlr
-#EXTINF:-1 tvg-id="HINDI\u2503 SONY HD" tvg-name="HINDI\u2503 SONY HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20hd.png" group-title="Portal_3",HINDI\u2503 SONY HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=943926&extension=ts&play_token=IXX9r9yDhW
-#EXTINF:-1 tvg-id="HINDI\u2503 SONY MAX HD" tvg-name="HINDI\u2503 SONY MAX HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20max%20hd.png" group-title="Portal_3",HINDI\u2503 SONY MAX HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373074&extension=ts&play_token=WOUyxm8z48
-#EXTINF:-1 tvg-id="HINDI\u2503 SONY MAX 2 HD" tvg-name="HINDI\u2503 SONY MAX 2 HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20max%202%20hd.png" group-title="Portal_3",HINDI\u2503 SONY MAX 2 HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373073&extension=ts&play_token=sohC4oKBE8
-#EXTINF:-1 tvg-id="HINDI\u2503 SONY PIX HD" tvg-name="HINDI\u2503 SONY PIX HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20pix%20hd.png" group-title="Portal_3",HINDI\u2503 SONY PIX HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=943971&extension=ts&play_token=wueTtbTOb9
-#EXTINF:-1 tvg-id="HINDI\u2503 SONY BBC EARTH HD" tvg-name="HINDI\u2503 SONY BBC EARTH HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20bbc%20earth%20hd.png" group-title="Portal_3",HINDI\u2503 SONY BBC EARTH HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373071&extension=ts&play_token=spG1CPSQHU
-#EXTINF:-1 tvg-id="HINDI\u2503 SONY SAB HD" tvg-name="HINDI\u2503 SONY SAB HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20sab%20hd.png" group-title="Portal_3",HINDI\u2503 SONY SAB HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=944604&extension=ts&play_token=ncAOIlfjAB
-#EXTINF:-1 tvg-id="HINDI\u2503 SONY WAH HD" tvg-name="HINDI\u2503 SONY WAH HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20wah%20hd.png" group-title="Portal_3",HINDI\u2503 SONY WAH HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=944607&extension=ts&play_token=eMWhi1PS5L
-#EXTINF:-1 tvg-id="HINDI\u2503 SONY PAL HD" tvg-name="HINDI\u2503 SONY PAL HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20pal%20hd.png" group-title="Portal_3",HINDI\u2503 SONY PAL HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373069&extension=ts&play_token=QDte2i7I0h
-#EXTINF:-1 tvg-id="HINDI\u2503 SONY YAY HD" tvg-name="HINDI\u2503 SONY YAY HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20yay%20hd.png" group-title="Portal_3",HINDI\u2503 SONY YAY HD
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373067&extension=ts&play_token=qmneu9Ygon
+# ============================================================
+# Disclaimer
+# All Content Is Aggregated From Public Internet Sources.
+# We Do Not Host, Store, Or Own Any Media.
+# This File Is For Educational And Informational Use Only.
+# Users Are Responsible For Legal Access.
+# ============================================================
+# License
+# This File Is Released Under The MIT License.
+# Permissions: Use, Copy, Modify, Merge, Publish, Distribute, Sublicense, And Sell.
+# Conditions: Keep Copyright And Permission Notice In All Copies.
+# Limitations: No Warranty And No Liability.
+# Some Content May Also Be Under CC0 1.0
+# ============================================================
+#EXTINF:-1 tvg-name="Sony Entertainment Television HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png" group-title="Sony Live",Sony Entertainment Television HD
+https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony SAB HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB_HD.png" group-title="Sony Live",Sony SAB HD
+https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony PAL" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pal.png" group-title="Sony Live",Sony PAL
+https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony WAH" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Wah.png" group-title="Sony Live",Sony WAH
+https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony MAX" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_SD.png" group-title="Sony Live",Sony MAX
+https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony MAX HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_HD.png" group-title="Sony Live",Sony MAX HD
+https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony MAX 2" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_MAX2.png" group-title="Sony Live",Sony MAX 2
+https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony PIX HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pix_HD.png" group-title="Sony Live",Sony PIX HD
+https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony BBC Earth HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_BBC_Earth_HD.png" group-title="Sony Live",Sony BBC Earth HD
+https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony YAY !!" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/12_259.png" group-title="Sony Live",Sony YAY !!
+https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Marathi !!" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Marathi_SD.png" group-title="Sony Live",Sony Marathi !!
+https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony AATH" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_aath.png" group-title="Sony Live",Sony AATH
+https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="Sony Live",Sony Sports 1
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 1 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/21_266.png" group-title="Sony Live",Sony Sports 1 HD
+https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_261.png" group-title="Sony Live",Sony Sports 2
+https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 2 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/23_267.png" group-title="Sony Live",Sony Sports 2 HD
+https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="Sony Live",Sony Sports 3 Hindi
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 3 Hindi HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/25_276.png" group-title="Sony Live",Sony Sports 3 Hindi HD
+https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="Sony Live",Sony Sports 4 Tamil
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 4 Telugu" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/39_277.png" group-title="Sony Live",Sony Sports 4 Telugu
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 4 Kannada" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/SONY-SPORTS-TEN-4-KANNADA.png" group-title="Sony Live",Sony Sports 4 Kannada
+https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/18_265.png" group-title="Sony Live",Sony Sports 5
+https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+#EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sony Live",Sony Sports 5 HD
+https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
