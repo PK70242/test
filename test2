@@ -13,3 +13,30 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373203&exte
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373202&extension=ts&play_token=AbWyh3deT2
 #EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS SELECT 2 HD" tvg-name="SPORTS\u2503 STAR SPORTS SELECT 2 HD" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%20select%202%20hd.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS SELECT 2 HD
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373201&extension=ts&play_token=8SNo2lRkkD
+
+
+
+#EXTINF:-1 tvg-id="HINDI\u2503 STAR GOLD SELECT HD" tvg-name="HINDI\u2503 STAR GOLD SELECT HD" tvg-logo="https://github.iohindi%5Cu2503%20star%20gold%20select%20hd.png" group-title="Portal_3",HINDI\u2503 STAR GOLD SELECT HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=737325&extension=ts&play_token=TwYfDHAW2Q
+#EXTINF:-1 tvg-id="HINDI\u2503 STAR PLUS HD" tvg-name="HINDI\u2503 STAR PLUS HD" tvg-logo="https://github.iohindi%5Cu2503%20star%20plus%20hd.png" group-title="Portal_3",HINDI\u2503 STAR PLUS HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=671571&extension=ts&play_token=rZqXImnFDX
+#EXTINF:-1 tvg-id="HINDI\u2503 STAR UTSAV HD" tvg-name="HINDI\u2503 STAR UTSAV HD" tvg-logo="https://github.iohindi%5Cu2503%20star%20utsav%20hd.png" group-title="Portal_3",HINDI\u2503 STAR UTSAV HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=943925&extension=ts&play_token=SZVKQOPDlr
+#EXTINF:-1 tvg-id="HINDI\u2503 SONY HD" tvg-name="HINDI\u2503 SONY HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20hd.png" group-title="Portal_3",HINDI\u2503 SONY HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=943926&extension=ts&play_token=IXX9r9yDhW
+#EXTINF:-1 tvg-id="HINDI\u2503 SONY MAX HD" tvg-name="HINDI\u2503 SONY MAX HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20max%20hd.png" group-title="Portal_3",HINDI\u2503 SONY MAX HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373074&extension=ts&play_token=WOUyxm8z48
+#EXTINF:-1 tvg-id="HINDI\u2503 SONY MAX 2 HD" tvg-name="HINDI\u2503 SONY MAX 2 HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20max%202%20hd.png" group-title="Portal_3",HINDI\u2503 SONY MAX 2 HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373073&extension=ts&play_token=sohC4oKBE8
+#EXTINF:-1 tvg-id="HINDI\u2503 SONY PIX HD" tvg-name="HINDI\u2503 SONY PIX HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20pix%20hd.png" group-title="Portal_3",HINDI\u2503 SONY PIX HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=943971&extension=ts&play_token=wueTtbTOb9
+#EXTINF:-1 tvg-id="HINDI\u2503 SONY BBC EARTH HD" tvg-name="HINDI\u2503 SONY BBC EARTH HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20bbc%20earth%20hd.png" group-title="Portal_3",HINDI\u2503 SONY BBC EARTH HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373071&extension=ts&play_token=spG1CPSQHU
+#EXTINF:-1 tvg-id="HINDI\u2503 SONY SAB HD" tvg-name="HINDI\u2503 SONY SAB HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20sab%20hd.png" group-title="Portal_3",HINDI\u2503 SONY SAB HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=944604&extension=ts&play_token=ncAOIlfjAB
+#EXTINF:-1 tvg-id="HINDI\u2503 SONY WAH HD" tvg-name="HINDI\u2503 SONY WAH HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20wah%20hd.png" group-title="Portal_3",HINDI\u2503 SONY WAH HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=944607&extension=ts&play_token=eMWhi1PS5L
+#EXTINF:-1 tvg-id="HINDI\u2503 SONY PAL HD" tvg-name="HINDI\u2503 SONY PAL HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20pal%20hd.png" group-title="Portal_3",HINDI\u2503 SONY PAL HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373069&extension=ts&play_token=QDte2i7I0h
+#EXTINF:-1 tvg-id="HINDI\u2503 SONY YAY HD" tvg-name="HINDI\u2503 SONY YAY HD" tvg-logo="https://github.iohindi%5Cu2503%20sony%20yay%20hd.png" group-title="Portal_3",HINDI\u2503 SONY YAY HD
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373067&extension=ts&play_token=qmneu9Ygon
