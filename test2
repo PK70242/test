@@ -1,3 +1,4 @@
+#EXTM3U
 #EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS FIRST" tvg-name="SPORTS\u2503 STAR SPORTS FIRST" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%20first.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS FIRST
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:4A:26:D8&stream=373207&extension=ts&play_token=C9Rhbaq2GZ
 #EXTINF:-1 tvg-id="SPORTS\u2503 STAR SPORTS 1 HD ENGLISH" tvg-name="SPORTS\u2503 STAR SPORTS 1 HD ENGLISH" tvg-logo="https://github.iosports%5Cu2503%20star%20sports%201%20hd%20english.png" group-title="Portal_3",SPORTS\u2503 STAR SPORTS 1 HD ENGLISH
