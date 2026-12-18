@@ -1,21 +1,490 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="IN: 1ST NEWS RAJASTHAN" tvg-logo="" group-title="INDIA - الهند",IN: 1ST NEWS RAJASTHAN
-http://a.norzro.cfd:80/8667593288/2505245402/652655
-#EXTINF:-1 tvg-id="" tvg-name="IN: 3 TAMIL TV" tvg-logo="" group-title="INDIA - الهند",IN: 3 TAMIL TV
-http://a.norzro.cfd:80/8667593288/2505245402/652821
-#EXTINF:-1 tvg-id="" tvg-name="IN: 5AAB TV" tvg-logo="" group-title="INDIA - الهند",IN: 5AAB TV
-http://a.norzro.cfd:80/8667593288/2505245402/652820
-#EXTINF:-1 tvg-id="" tvg-name="IN: 9X JALWA" tvg-logo="" group-title="INDIA - الهند",IN: 9X JALWA
-http://a.norzro.cfd:80/8667593288/2505245402/652819
-#EXTINF:-1 tvg-id="" tvg-name="IN: 9X JHAKAAS" tvg-logo="" group-title="INDIA - الهند",IN: 9X JHAKAAS
-http://a.norzro.cfd:80/8667593288/2505245402/652818
-#EXTINF:-1 tvg-id="" tvg-name="IN: 9XM" tvg-logo="" group-title="INDIA - الهند",IN: 9XM
-http://a.norzro.cfd:80/8667593288/2505245402/652816
-#EXTINF:-1 tvg-id="" tvg-name="IN: 9X TASHAN" tvg-logo="" group-title="INDIA - الهند",IN: 9X TASHAN
-http://a.norzro.cfd:80/8667593288/2505245402/652817
-#EXTINF:-1 tvg-id="" tvg-name="IN: 9X Tashan (VIP)" tvg-logo="" group-title="INDIA - الهند",IN: 9X Tashan (VIP)
-http://a.norzro.cfd:80/8667593288/2505245402/652569
-#EXTINF:-1 tvg-id="" tvg-name="IN: AAJ TAK" tvg-logo="" group-title="INDIA - الهند",IN: AAJ TAK
-http://a.norzro.cfd:80/8667593288/2505245402/652815
-#EXTINF:-1 tvg-id="" tvg-name="IN: AASTHA" tvg-logo="" group-title="INDIA - الهند",IN: AASTHA
-http://a.norzro.cfd:80/8667593288/2505245402/652814
+
+#EXTINF:-1 tvg-id="ZEE_TV_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee TV HD
+https://sflex.fun/Artl-Digital/ZEE_TV_HD.m3u8?_t=b7edec88ba4bc47fa72d3f89ef85b5f6ce9ad8330426aae6b5ab977fc81043cb
+
+#EXTINF:-1 tvg-id="ZEE_CINEMA_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Cinema HD
+https://sflex.fun/Artl-Digital/ZEE_CINEMA_HD.m3u8?_t=828d5979d4e5b6c424eeee173c2fe1518824204fff2573fd96ad8dab401b9761
+
+#EXTINF:-1 tvg-id="AND_PICTURES_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMAND_PICTURES_HD/images/LOGO_HD/LOGO_HD_image.png",& Pictures HD
+https://sflex.fun/Artl-Digital/AND_PICTURES_HD.m3u8?_t=8fdeb044d9e98ecf8cd06d20c304c09c41ade6be4463ebdc9e9f752f34ec3a50
+
+#EXTINF:-1 tvg-id="ACTION_CINEMA" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ACTION_CINEMA/images/LANDSCAPE_169_HD/image.png",Action Cinema
+https://sflex.fun/Artl-Digital/ACTION_CINEMA.m3u8?_t=28e96a530e0cce7d60cebdebf5d68f75d09e6b1f25652597e6e1e6d13018c4e3
+
+#EXTINF:-1 tvg-id="ZEE_CLASSIC" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CLASSIC/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Classic
+https://sflex.fun/Artl-Digital/ZEE_CLASSIC.m3u8?_t=e8e06098d9a3055e665575da626718902025ec47fec63c95459aefc89462c9d9
+
+#EXTINF:-1 tvg-id="ZING" group-title="Music" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZING/images/LANDSCAPE_169_HD/image.png",Zing
+https://sflex.fun/Artl-Digital/ZING.m3u8?_t=24353878e527f86d0b6f93bdd4ed8147acaf56ca89a57139b1a84fd7c0d2ee55
+
+#EXTINF:-1 tvg-id="STAR_UTSAV_MOVIES" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_UTSAV_MOVIES/images/LANDSCAPE_169_HD/image.png",STAR UTSAV MOVIES
+https://sflex.fun/Artl-Digital/STAR_UTSAV_MOVIES.m3u8?_t=a7fbe6613fef06fd9c79f7b5f4691c21f08e2bc35249f8adef1806273f875686
+
+#EXTINF:-1 tvg-id="STAR_UTSAV" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_UTSAV/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Star Utsav
+https://sflex.fun/Artl-Digital/STAR_UTSAV.m3u8?_t=eac15b1df6be4f3e81b9adfbdc30f2743af090ebc4da8c71e4caa771e616c292
+
+#EXTINF:-1 tvg-id="STAR_BHARAT_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_BHARAT_HD/images/LANDSCAPE_169_HD/image.png",Star Bharat HD
+https://sflex.fun/Artl-Digital/STAR_BHARAT_HD.m3u8?_t=0454bc69d4e28b77416977fe8c393c3b66165ccf4f9e70a43135864cc7f44893
+
+#EXTINF:-1 tvg-id="STAR_GOLD_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_GOLD_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Star Gold HD
+https://sflex.fun/Artl-Digital/STAR_GOLD_HD.m3u8?_t=9a989ba7eda2dfc5423837207dced8e05033c7a02923be8e06a6c70e49bcbe86
+
+#EXTINF:-1 tvg-id="STAR_GOLD_2_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_GOLD_2_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Star Gold 2 HD
+https://sflex.fun/Artl-Digital/STAR_GOLD_2_HD.m3u8?_t=3cca2f9d14f31ea4698e499aaecb613885668d1c1e56cd85324d67f2510e63de
+
+#EXTINF:-1 tvg-id="STAR_GOLD_SELECT_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_GOLD_SELECT_HD/images/LANDSCAPE_169_HD/image.png",Star Gold Select HD
+https://sflex.fun/Artl-Digital/STAR_GOLD_SELECT_HD.m3u8?_t=9623b6329283f9cbf757f79511d4ac726d35a770367c646536071b81b4372e0c
+
+#EXTINF:-1 tvg-id="STAR_PLUS_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_PLUS_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Star Plus HD
+https://sflex.fun/Artl-Digital/STAR_PLUS_HD.m3u8?_t=6de162a804d23c7e3b76329832a69655422728bc8b2b932344139cb4a5b6581c
+
+#EXTINF:-1 tvg-id="STAR_PLUS_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_PLUS_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Star Plus HD
+https://sflex.fun/Artl-Digital/STAR_PLUS_HD.m3u8?_t=6de162a804d23c7e3b76329832a69655422728bc8b2b932344139cb4a5b6581c
+
+#EXTINF:-1 tvg-id="SET_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SET_HD/images/LANDSCAPE_169_HD/image.png",SET HD
+https://sflex.fun/Artl-Digital/SET_HD.m3u8?_t=818e29417cde08985b1ac7f59c089b4f72cd52e1205f1fc5d20ec254b6d1fec6
+
+#EXTINF:-1 tvg-id="SONY_MAX_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_MAX_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Sony MAX HD
+https://sflex.fun/Artl-Digital/SONY_MAX_HD.m3u8?_t=d9ba092131baf4e54b4fde0e5c46b62ebf37c5652296f89f73fc138b38f51522
+
+#EXTINF:-1 tvg-id="SONY_PIX_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_PIX_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Sony Pix HD
+https://sflex.fun/Artl-Digital/SONY_PIX_HD.m3u8?_t=c3c66151ede2562906d724ec5cca874d4a6476dc39a423ce9a9c592c79cebf20
+
+#EXTINF:-1 tvg-id="SONY_BBC_EARTH_HD" group-title="Infotainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_BBC_EARTH_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Sony BBC earth HD
+https://sflex.fun/Artl-Digital/SONY_BBC_EARTH_HD.m3u8?_t=6d30e6d956d7b6f2d586099495519bf39eb84a41051775109fc8c629bef54b64
+
+#EXTINF:-1 tvg-id="SONY_SAB_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SAB_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Sony SAB HD
+https://sflex.fun/Artl-Digital/SONY_SAB_HD.m3u8?_t=c108295e20b0be1193387e80a26daa207648d1223574cfb9541e6f536f28f1ad
+
+#EXTINF:-1 tvg-id="SONY_WAH" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_WAH/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Sony Wah
+https://sflex.fun/Artl-Digital/SONY_WAH.m3u8?_t=29148d7a18387f0ff8f992efe1c2526bd4a0c6f6298cd7003ee5a55fd45f9def
+
+#EXTINF:-1 tvg-id="SONY_PAL" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_PAL/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Sony Pal
+https://sflex.fun/Artl-Digital/SONY_PAL.m3u8?_t=29ab040fba2a9bf06a406215baffaf0bdd38c169f7087d5397d7d8dccf95fbf6
+
+#EXTINF:-1 tvg-id="SONY_YAY" group-title="Kids" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_YAY/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Sony Yay
+https://sflex.fun/Artl-Digital/SONY_YAY.m3u8?_t=6d88c18a820e7bf5c43579e4466420ea1a9bc22e4395b73ee80a77367f3a9c70
+
+#EXTINF:-1 tvg-id="7" group-title="Movies" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-16-j5f9ui8g-v1/imageContent-16-j5f9ui8g-m1.jpg",B4U Movies
+https://sflex.fun/Artl-Digital/7.m3u8?_t=656aa34089ce169cb761f4dfc25f13586b791393ab85cd904888efd7ee9e2eb1
+
+#EXTINF:-1 tvg-id="COLORS_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Colors HD
+https://sflex.fun/Artl-Digital/COLORS_HD.m3u8?_t=5fe75f47cd21a681a8c7f2469bd10040a94750b043f34b21afa3869ed4fc1c99
+
+#EXTINF:-1 tvg-id="COLORS_CINEPLEX_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Colors Cineplex HD
+https://sflex.fun/Artl-Digital/COLORS_CINEPLEX_HD.m3u8?_t=2cfa8f0c59386d89f3a8ed9bc3b4c12d50450d3b197328b3f7753eb5e131a17a
+
+#EXTINF:-1 tvg-id="40" group-title="Entertainment" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-115-j5fl6g6w-v1/imageContent-115-j5fl6g6w-m1.jpg",&tv HD
+https://sflex.fun/Artl-Digital/40.m3u8?_t=3b72c77a574239fd6029bec37d96d6887b0b5c052b247cc9a2d5b78adaf80724
+
+#EXTINF:-1 tvg-id="BIG_MAGIC" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BIG_MAGIC/images/LANDSCAPE_169_HD/image.png",Big Magic
+https://sflex.fun/Artl-Digital/BIG_MAGIC.m3u8?_t=21c1eeee58a1f1131fd8fb0f43c017b4b7a03181b4cc29ddbb4c9fe8d322588d
+
+#EXTINF:-1 tvg-id="DISCOVERY_HD_WORLD" group-title="Infotainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISCOVERY_HD_WORLD/images/LANDSCAPE_169_HD/image.png",Discovery HD World
+https://sflex.fun/Artl-Digital/DISCOVERY_HD_WORLD.m3u8?_t=e849669d2724b324b4bbe10b724d17eed5589ed64ef5bc7fe531ce9c489077cf
+
+#EXTINF:-1 tvg-id="EPIC" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_EPIC/images/LANDSCAPE_169_HD/image.png",Epic
+https://sflex.fun/Artl-Digital/EPIC.m3u8?_t=0a563b020b61405f7829f4f3a0ec4969f787592dd794086ebc6e0014df5ff43d
+
+#EXTINF:-1 tvg-id="HISTORY_TV18_HD" group-title="Infotainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HISTORY_TV18_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",History TV18 HD
+https://sflex.fun/Artl-Digital/HISTORY_TV18_HD.m3u8?_t=1735938c57f4cfff5d594b52f83c65a10b4e837daad0f65272aefe8d28e6d055
+
+#EXTINF:-1 tvg-id="AIRTEL_MINIPLEX" group-title="Airtel Special" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AIRTEL_MINIPLEX/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Airtel Miniplex
+https://sflex.fun/Artl-Digital/AIRTEL_MINIPLEX.m3u8?_t=3347d743787fa5588d40edbe0b143243639c5f39ebd57b4a1d8fc48b16ea8b97
+
+#EXTINF:-1 tvg-id="NAT_GEO_WILD_HD" group-title="Infotainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NAT_GEO_WILD_HD/images/LANDSCAPE_169_HD/image.png",Nat Geo Wild HD
+https://sflex.fun/Artl-Digital/NAT_GEO_WILD_HD.m3u8?_t=1b1603d4275707c265984d61ab8f5c676cb8af999d4663b554346161f2ac8fbb
+
+#EXTINF:-1 tvg-id="JALSHA_MOVIES" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JALSHA_MOVIES/images/LANDSCAPE_169_HD/image.png",Jalsha Movies
+https://sflex.fun/Artl-Digital/JALSHA_MOVIES.m3u8?_t=bd81587c82c1286159557020fca6f1f7faf43bb21db4b990ec2b95aeba2b0ce2
+
+#EXTINF:-1 tvg-id="STAR_JALSHA_HD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/HOTSTARLIVETV/LIVECHANNEL/66e879751838555841d57fcc/images/LANDSCAPE_169/LANDSCAPE_169_NYu82yUQc_STAR-JALSHA-HD.png",Star Jalsha HD
+https://sflex.fun/Artl-Digital/STAR_JALSHA_HD.m3u8?_t=acffd79d47ca099ce1e647902e0b3f8a4cb712e8c15d03a5da05932fcd18a14b
+
+#EXTINF:-1 tvg-id="STAR_GOLD_THRILLS" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_GOLD_THRILLS/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Star Gold Thrills
+https://sflex.fun/Artl-Digital/STAR_GOLD_THRILLS.m3u8?_t=179aeb57602e7c84a8236b3bc54382b1be38e53c01db45da315572baa2831dae
+
+#EXTINF:-1 tvg-id="523" group-title="Entertainment" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-11967-j9luigc0-v2/imageContent-11967-j9luigc0-m2.jpg",Zee Anmol
+https://sflex.fun/Artl-Digital/523.m3u8?_t=1784b305594c284b7954240facbf9e1c21c4030fa686100a636db68cc95a536d
+
+#EXTINF:-1 tvg-id="64" group-title="Movies" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-11091-j95hdiq8-v1/imageContent-11091-j95hdiq8-m1.jpg",Zee Anmol Cinema
+https://sflex.fun/Artl-Digital/64.m3u8?_t=c0fa37c293ae80f198d6563de0f6b06d29a156ad09609bbe4d56a3a3e0d042c7
+
+#EXTINF:-1 tvg-id="ZEE_BHARAT" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BHARAT/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Bharat
+https://sflex.fun/Artl-Digital/ZEE_BHARAT.m3u8?_t=78702d9ffaf1f94ab192e328b6fe9eeba0ef82f6b00897e9a7908270e7065c8c
+
+#EXTINF:-1 tvg-id="ZEE_NEWS" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_NEWS/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee News
+https://sflex.fun/Artl-Digital/ZEE_NEWS.m3u8?_t=21b23abe6ab0e6a30831e760d3f1689a0fc97c32b1f952fe1f4385d80c0d31b5
+
+#EXTINF:-1 tvg-id="ZEE_NEWS" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_NEWS/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee News
+https://sflex.fun/Artl-Digital/ZEE_NEWS.m3u8?_t=21b23abe6ab0e6a30831e760d3f1689a0fc97c32b1f952fe1f4385d80c0d31b5
+
+#EXTINF:-1 tvg-id="ZEE_RAJASTHAN_NEWS" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_RAJASTHAN_NEWS/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Rajasthan News
+https://sflex.fun/Artl-Digital/ZEE_RAJASTHAN_NEWS.m3u8?_t=f92c332bdf43f2807d413eff20a837b306039e1668a1ef42294c64b27604652e
+
+#EXTINF:-1 tvg-id="POGO" group-title="Kids" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_POGO/images/LANDSCAPE_169_HD/image.png",Pogo
+https://sflex.fun/Artl-Digital/POGO.m3u8?_t=2acb85449f41e1da77a5e5f141a98f6717bba4e1e59e24836be73eb5583b828e
+
+#EXTINF:-1 tvg-id="DISNEY_CHANNEL" group-title="Kids" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL/images/LANDSCAPE_169_HD/image.png",Disney Channel
+https://sflex.fun/Artl-Digital/DISNEY_CHANNEL.m3u8?_t=b6343e9cc30c76fbd2ca75225306cf3e2ece6c3f67766320700596e1a709315a
+
+#EXTINF:-1 tvg-id="NICK_HDSYMPLUS" group-title="Kids" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NICK_HDSYMPLUS/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",NICK HD+
+https://sflex.fun/Artl-Digital/NICK_HDSYMPLUS.m3u8?_t=ebda22656e1b45b8fbcde7d46485cd41273f741b6407f22f8afc88f29dd459f9
+
+#EXTINF:-1 tvg-id="MNX_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MNX_HD/images/LANDSCAPE_169_HD/image.png",MNX HD
+https://sflex.fun/Artl-Digital/MNX_HD.m3u8?_t=a8d465e76453a7925716e14e229f7115a62154807dcc4f52516c918496dd5cd8
+
+#EXTINF:-1 tvg-id="562" group-title="Movies" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-12093-j9ooixfs-v1/imageContent-12093-j9ooixfs-m1.jpg",Movies Now HD
+https://sflex.fun/Artl-Digital/562.m3u8?_t=bad5e5efb773b9a96cc9dcca0f47e358183a56a0508f53c1f677e11568f24b38
+
+#EXTINF:-1 tvg-id="DISNEY_INTERNATIONAL_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Disney International HD
+https://sflex.fun/Artl-Digital/DISNEY_INTERNATIONAL_HD.m3u8?_t=359e38ffda1baa6f7151bf10317ddf0e4221bffd07081a1293b766338eab774a
+
+#EXTINF:-1 tvg-id="7" group-title="Movies" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-16-j5f9ui8g-v1/imageContent-16-j5f9ui8g-m1.jpg",B4U Movies
+https://sflex.fun/Artl-Digital/7.m3u8?_t=656aa34089ce169cb761f4dfc25f13586b791393ab85cd904888efd7ee9e2eb1
+
+#EXTINF:-1 tvg-id="CARTOON_NETWORK" group-title="Kids" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Cartoon Network
+https://sflex.fun/Artl-Digital/CARTOON_NETWORK.m3u8?_t=1530171bedd559f91f1b893e62f5521adb17a20f2877f5baffd79caf634480ec
+
+#EXTINF:-1 tvg-id="DANGAL" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL/images/LANDSCAPE_169_HD/image.png",Dangal
+https://sflex.fun/Artl-Digital/DANGAL.m3u8?_t=9ad53a487ac97813c8b50699284642b007b4df1ee6404658e22f72e5434494da
+
+#EXTINF:-1 tvg-id="DISCOVERY_KIDS" group-title="Kids" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISCOVERY_KIDS/images/LANDSCAPE_169_HD/image.png",Discovery Kids
+https://sflex.fun/Artl-Digital/DISCOVERY_KIDS.m3u8?_t=f417cc3080312d83ad2fa94f8f7f074a3f6336bacfb2a2e157d346ff70745849
+
+#EXTINF:-1 tvg-id="ZEE_BOLLYWOOD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BOLLYWOOD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Bollywood
+https://sflex.fun/Artl-Digital/ZEE_BOLLYWOOD.m3u8?_t=cf1a1da87ab006b1fe213dc94362362dfc181fa04453e14123c02be8079b5494
+
+#EXTINF:-1 tvg-id="ALANKAR" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ALANKAR/images/LANDSCAPE_169_HD/image.png",Alankar
+https://sflex.fun/Artl-Digital/ALANKAR.m3u8?_t=9fe2392bc6bc5bbf2bccc4fb8bc9be4f492e0000a4019db1eafb294260596263
+
+#EXTINF:-1 tvg-id="730" group-title="Movies" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/B4UKad_BoxCover-v9/B4UKad_BoxCover.jpg",B4U Kadak
+https://sflex.fun/Artl-Digital/730.m3u8?_t=e5aa66394845cd1ba66657857a8d5f9042b6d0f05a147e0790bd1301ccccbe85
+
+#EXTINF:-1 tvg-id="SYMANDFLIX_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDFLIX_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",&flix HD
+https://sflex.fun/Artl-Digital/SYMANDFLIX_HD.m3u8?_t=2fc1af6c85d94bec30523ec443cceee54b985d0502bc035941f2af45ddbbc0cf
+
+#EXTINF:-1 tvg-id="DANGAL_2" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL_2/images/LANDSCAPE_169_HD/image.png",Dangal 2
+https://sflex.fun/Artl-Digital/DANGAL_2.m3u8?_t=ed2527b91d706b59c266d0417a293bedba16ef34880a663fae927b3aa4ee49c7
+
+#EXTINF:-1 tvg-id="DISCOVERY_KIDS" group-title="Kids" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISCOVERY_KIDS/images/LANDSCAPE_169_HD/image.png",Discovery Kids
+https://sflex.fun/Artl-Digital/DISCOVERY_KIDS.m3u8?_t=f417cc3080312d83ad2fa94f8f7f074a3f6336bacfb2a2e157d346ff70745849
+
+#EXTINF:-1 tvg-id="DISNEY_JUNIOR" group-title="Kids" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_JUNIOR/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Disney Junior
+https://sflex.fun/Artl-Digital/DISNEY_JUNIOR.m3u8?_t=dd61b1fbd105fd8fcbeafbc11f70e28c79fc17074a59bcde65967cfaa7deb1f5
+
+#EXTINF:-1 tvg-id="1499" group-title="Movies" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/GoldminesMovies_BoxCover_8b2f4929-47ca-44a6-a491-9ecc80b73fb0.png",Goldmines Movies
+https://sflex.fun/Artl-Digital/1499.m3u8?_t=95a7227c32b2f93c3a2f1e3a8e98a06957fc27d1e29324744dc9a7662d960093
+
+#EXTINF:-1 tvg-id="HUNGAMA" group-title="Kids" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HUNGAMA/images/LANDSCAPE_169_HD/image.png",HUNGAMA
+https://sflex.fun/Artl-Digital/HUNGAMA.m3u8?_t=78b5dabe48bdc16ab06a6a39b1ab5d45707f4a503129bcccc80056853afb8219
+
+#EXTINF:-1 tvg-id="ISHARA_TV" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ISHARA_TV/images/LANDSCAPE_169_HD/image.png",Ishara TV
+https://sflex.fun/Artl-Digital/ISHARA_TV.m3u8?_t=556414ac10532d4e28ca507e0882be62a0960d4c6f22f43bc968d13d73c5a03a
+
+#EXTINF:-1 tvg-id="STAR_GOLD_ROMANCE" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_GOLD_ROMANCE/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Star Gold Romance
+https://sflex.fun/Artl-Digital/STAR_GOLD_ROMANCE.m3u8?_t=85b0db2e671bf45053d3925f4b5b1b64ad4f811273f26fadbccde341e615dfc4
+
+#EXTINF:-1 tvg-id="54" group-title="Entertainment" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-58022-khxpmalc-v1/imageContent-58022-khxpmalc-m4.png",The Q
+https://sflex.fun/Artl-Digital/54.m3u8?_t=389e7a38d9378c50d90bbfc6ad34bcc93e90569964d6b92387f580a8f757941d
+
+#EXTINF:-1 tvg-id="ZEE_ZEST_HD" group-title="Infotainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_ZEST_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",ZEE ZEST HD
+https://sflex.fun/Artl-Digital/ZEE_ZEST_HD.m3u8?_t=d284c8bb75f43a17efcc715f5c48a15fdf27a04c4cc03de943eef278679b29cc
+
+#EXTINF:-1 tvg-id="STAR_SPORTS_1_HD" group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HD/images/LANDSCAPE_169_HD/image.png",Star Sports 1 HD
+https://sflex.fun/Artl-Digital/STAR_SPORTS_1_HD.m3u8?_t=aaf4d27873e471b8b47eb0b8ae588422e2e1418d048ad19c9428ed34422e1d7c
+
+#EXTINF:-1 tvg-id="STAR_SPORTS_1_HD_HINDI" group-title="Sports" tvg-logo="https://oriby-streaming-proxy.sultanarabi161.workers.dev/https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HD_HINDI/images/LANDSCAPE_169_HD/image.png",Star Sports 1 HD Hindi
+https://sflex.fun/Artl-Digital/STAR_SPORTS_1_HD_HINDI.m3u8?_t=ee6622c65f386a05ea3f72ed0a1bb16bdaac9d5b68567209227374232dbdc5c9
+
+#EXTINF:-1 tvg-id="STAR_SPORTS_2_HD" group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_2_HD/images/LANDSCAPE_169_HD/image.png",Star Sports 2 HD
+https://sflex.fun/Artl-Digital/STAR_SPORTS_2_HD.m3u8?_t=9cd5bc10e730b7c358db51f40df7046433789e9ac232aebda87abf6bb8ba6f5e
+
+#EXTINF:-1 tvg-id="STAR_SPORTS_2_HINDI_HD" group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SPORTS18_SYMHYP_1_HD/images/LOGO_HD/image.png",Star Sports 2 Hindi HD
+https://sflex.fun/Artl-Digital/STAR_SPORTS_2_HINDI_HD.m3u8?_t=ef634a2cc63308599551bf7c587cc66b93d0a557afed800b328fd53790272ca3
+
+#EXTINF:-1 tvg-id="STAR_SPORTS_3" group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_3/images/LOGO_HD/image.png",Star Sports 3
+https://sflex.fun/Artl-Digital/STAR_SPORTS_3.m3u8?_t=ceaaf2dcd18873df8fe2e763a919e0d0d7bdebce2f103e6da5e858bfeb821de5
+
+#EXTINF:-1 tvg-id="STAR_SPORTS_SELECT_1_HD" group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_1_HD/images/LANDSCAPE_169_HD/image.png",Star Sports Select 1 HD
+https://sflex.fun/Artl-Digital/STAR_SPORTS_SELECT_1_HD.m3u8?_t=f5bc793e057b269e169c97f82648cbb8b66ad79124bd2674dd7798114cbced90
+
+#EXTINF:-1 tvg-id="STAR_SPORTS_SELECT_2_HD" group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_2_HD/images/LANDSCAPE_169_HD/image.png",Star Sports Select 2 HD
+https://sflex.fun/Artl-Digital/STAR_SPORTS_SELECT_2_HD.m3u8?_t=967febf280ed6325b618d1929e0408a4e6de474b80ddf45fbdf1377500a9302e
+
+#EXTINF:-1 tvg-id="SONY_SPORTS_TEN_1_HD" group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",SONY SPORTS TEN 1 HD
+https://sflex.fun/Artl-Digital/SONY_SPORTS_TEN_1_HD.m3u8?_t=ae425de4330571c325b2925d0ac9b0ea99b4a7800dcf62b581051352cb3ff5dd
+
+#EXTINF:-1 tvg-id="SONY_SPORTS_TEN_2_HD" group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",SONY SPORTS TEN 2 HD
+https://sflex.fun/Artl-Digital/SONY_SPORTS_TEN_2_HD.m3u8?_t=eeaa04304dda987cd18daaa8959ac8739204c1c539000288f9e25761a2f3c313
+
+#EXTINF:-1 tvg-id="464" group-title="Sports" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-11785-j9kynnm0-v3/imageContent-11785-j9kynnm0-m3.jpg",SONY SPORTS TEN 3 HD
+https://sflex.fun/Artl-Digital/464.m3u8?_t=38a1802c88acddf10edcb6eed3057a769318ed533e6bff09f562dec8ecab5397
+
+#EXTINF:-1 tvg-id="SONY_SPORTS_TEN_5_HD" group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",SONY SPORTS TEN 5 HD
+https://sflex.fun/Artl-Digital/SONY_SPORTS_TEN_5_HD.m3u8?_t=3a32eafa821f75546bc4d616bc940a1a79cd9d3e823e60af9c3f7e680dea76fc
+
+#EXTINF:-1 tvg-id="SPORTS18SYMHYP3" group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SPORTS18SYMHYP3/images/LANDSCAPE_169_HD/image.png",Star Sports 2 Tamil
+https://sflex.fun/Artl-Digital/SPORTS18SYMHYP3.m3u8?_t=5ab31e3e12caca754c0ad6a3bb4d7c126785fdcefde29718a9edd17139f832f4
+
+#EXTINF:-1 tvg-id="ZEE_CAFE_HD" group-title="Sports" tvg-logo="https://res.cloudinary.com/dlzxf85nw/image/upload/q_auto/f_auto/v1780558291/unite1hd_vc1diq.png",Unite8 Sports 1 Hindi HD
+https://sflex.fun/Artl-Digital/ZEE_CAFE_HD.m3u8?_t=be0763308027e41d6840daa961c4fe1d3dba6828f914883a78070afff30873e1
+
+#EXTINF:-1 tvg-id="AND_FLIX_HD" group-title="Sports" tvg-logo="https://res.cloudinary.com/dlzxf85nw/image/upload/q_auto/f_auto/v1780558291/unite2hd_wdpxkw.png",Unite8 Sports 2 HD
+https://sflex.fun/Artl-Digital/AND_FLIX_HD.m3u8?_t=0abac5f71a70592319529a6c5b1999604a5c765c26f65a14ef9a7cb2a5df4f1e
+
+#EXTINF:-1 tvg-id="COLORS_KANNADA_HD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_KANNADA_HD/images/LANDSCAPE_169_HD/image.png",Colors Kannada HD
+https://sflex.fun/Artl-Digital/COLORS_KANNADA_HD.m3u8?_t=ad7b41da94391d527d629ac2be9e0388d0021a52a81791fd391ac879579c52dc
+
+#EXTINF:-1 tvg-id="COLORS_KANNADA_CINEMA" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_KANNADA_CINEMA/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Colors Kannada Cinema
+https://sflex.fun/Artl-Digital/COLORS_KANNADA_CINEMA.m3u8?_t=64c3b4d19711091f6377c3f543b142ede16046d5e6f6183359f84630910de3cd
+
+#EXTINF:-1 tvg-id="COLORS_SUPER" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_SUPER/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Colors Super
+https://sflex.fun/Artl-Digital/COLORS_SUPER.m3u8?_t=8172864128d2cb7ffda2b5069fa3a72cefe0a8d4d0122620501db0ee655fced4
+
+#EXTINF:-1 tvg-id="1380" group-title="News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/News21_BoxCover-v1/News21_BoxCover.png",News 21
+https://sflex.fun/Artl-Digital/1380.m3u8?_t=80430301dd45867b20bad16e372113e8d913fc89050e5aa6af4eaffd999845ff
+
+#EXTINF:-1 tvg-id="425" group-title="Regional" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-11680-j9khxjoo-v1/imageContent-11680-j9khxjoo-m1.jpg",Raj Musix
+https://sflex.fun/Artl-Digital/425.m3u8?_t=8678dfeac59808032021843d853a814206bf873a9b33a5714204ee59dee40c32
+
+#EXTINF:-1 tvg-id="RAJ_NEWS_KANNADA" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_KANNADA/images/LANDSCAPE_169_HD/image.png",Raj News Kannada
+https://sflex.fun/Artl-Digital/RAJ_NEWS_KANNADA.m3u8?_t=4ce85c5126f454e2f04c7f1a6798aefd8c06dfa9c10558fdcb81c32763eb4434
+
+#EXTINF:-1 tvg-id="STAR_SUVARNA_HD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SUVARNA_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Star Suvarna HD
+https://sflex.fun/Artl-Digital/STAR_SUVARNA_HD.m3u8?_t=050536d804905ca1ba5f766b587b895afe0abe4192d4dcde1219dc9c4429dc9a
+
+#EXTINF:-1 tvg-id="STAR_SUVARNA" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SUVARNA/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",STAR SUVARNA
+https://sflex.fun/Artl-Digital/STAR_SUVARNA.m3u8?_t=eebc1abf83f1cd8c6b05d7fe598094c1928984620fe82b3f4fb6eae7c9281f29
+
+#EXTINF:-1 tvg-id="TV9_KANNADA" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_KANNADA/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",TV9 Kannada
+https://sflex.fun/Artl-Digital/TV9_KANNADA.m3u8?_t=0b46bef3abf41658dea42712334b5a6c8687ac4eeddf8282f71b74ab4e783b0f
+
+#EXTINF:-1 tvg-id="UDAYA_HD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_UDAYA_HD/images/LANDSCAPE_169_HD/image.png",Udaya HD
+https://sflex.fun/Artl-Digital/UDAYA_HD.m3u8?_t=c72f1cc1e7bfa94052b9327c7fa5d44d97fcef2fd8f6763bab1429034a026f15
+
+#EXTINF:-1 tvg-id="UDAYA_COMEDY" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_UDAYA_COMEDY/images/LANDSCAPE_169_HD/image.png",Udaya Comedy
+https://sflex.fun/Artl-Digital/UDAYA_COMEDY.m3u8?_t=4371087c4421e457edaa86d5e3b540557801d0234a305190f1b4fbbfe332f775
+
+#EXTINF:-1 tvg-id="UDAYA_MOVIES" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_UDAYA_MOVIES/images/LANDSCAPE_169_HD/image.png",UDAYA MOVIES
+https://sflex.fun/Artl-Digital/UDAYA_MOVIES.m3u8?_t=59092a241dadb9e2a5a7f1741ab7359467a12b840a6448f76f21523fb2f60b7a
+
+#EXTINF:-1 tvg-id="SUN_NEWS" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUN_NEWS/images/LANDSCAPE_169_HD/image.png",Sun News
+https://sflex.fun/Artl-Digital/SUN_NEWS.m3u8?_t=48dd0072feed0f656dbaca38c62089dad275f916b1adb78baed8efaa4bc1eb71
+
+#EXTINF:-1 tvg-id="ZEE_TV_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee TV HD
+https://sflex.fun/Artl-Digital/ZEE_TV_HD.m3u8?_t=b7edec88ba4bc47fa72d3f89ef85b5f6ce9ad8330426aae6b5ab977fc81043cb
+
+#EXTINF:-1 tvg-id="DD_CHANDANA" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_CHANDANA/images/LANDSCAPE_169_HD/image.png",DD Chandana
+https://sflex.fun/Artl-Digital/DD_CHANDANA.m3u8?_t=b4ec44cb1bc835281f758d723c197414f838f46ac944b154c6467d29172e7adb
+
+#EXTINF:-1 tvg-id="UDAYA_MUSIC" group-title="Music" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_UDAYA_MUSIC/images/LANDSCAPE_169_HD/image.png",Udaya Music
+https://sflex.fun/Artl-Digital/UDAYA_MUSIC.m3u8?_t=21b455eb853109539ac6eda731e40b1e312093047ee4fad7f84472c5643ec8b3
+
+#EXTINF:-1 tvg-id="342" group-title="Regional" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/RKANN_BoxCover-v2/RKANN_BoxCover.png",R Kannada
+https://sflex.fun/Artl-Digital/342.m3u8?_t=12c84b22a7462ca12370363ce790745e8401f02bc7c5977f23d3e52fa8273e14
+
+#EXTINF:-1 tvg-id="PUBLIC_TV" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_TV/images/LANDSCAPE_169_HD/image.png",Public TV
+https://sflex.fun/Artl-Digital/PUBLIC_TV.m3u8?_t=7b945a6d08ec3ede9b5eb00378cfe37e1dc4520d8640bcd45ed1454b7987a825
+
+#EXTINF:-1 tvg-id="ZEE_KANNADA_HD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_KANNADA_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Kannada HD
+https://sflex.fun/Artl-Digital/ZEE_KANNADA_HD.m3u8?_t=eb6de662d791223b05a35bae5097e0cb13bbc51f1c65e44627f115c6da82382a
+
+#EXTINF:-1 tvg-id="COLORS_MARATHI_HD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_MARATHI_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Colors Marathi HD
+https://sflex.fun/Artl-Digital/COLORS_MARATHI_HD.m3u8?_t=ae85e20ac8f342703d00f482377a86e634cafde2aed0ba4a4da0c11ff725170c
+
+#EXTINF:-1 tvg-id="SANGEET_MARATHI" group-title="Music" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANGEET_MARATHI/images/LANDSCAPE_169_HD/image.png",Sangeet Marathi
+https://sflex.fun/Artl-Digital/SANGEET_MARATHI.m3u8?_t=696315e4c06f2c071bcaad4d00df7295cdfbee281912b57bd7fb7d2c7a0993f3
+
+#EXTINF:-1 tvg-id="SONY_MARATHI" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_MARATHI/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Sony Marathi
+https://sflex.fun/Artl-Digital/SONY_MARATHI.m3u8?_t=bc8519ad5ccee4f37acbb9449d78f4b7cefd1c8e0e323d817554f38ee18b756b
+
+#EXTINF:-1 tvg-id="SONY_8" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",SONY AATH
+https://sflex.fun/Artl-Digital/SONY_8.m3u8?_t=d5b0368e9a3c2c913f53a7dbfc6a5d2b567066e92d1f4a37546d55e1da48643b
+
+#EXTINF:-1 tvg-id="SUN_MARATHI_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUN_MARATHI_HD/images/LANDSCAPE_169_HD/image.png",Sun Marathi HD
+https://sflex.fun/Artl-Digital/SUN_MARATHI_HD.m3u8?_t=0f71b23d9c78a17c2686de04e53653afae558ff065c1e3ebf906ef6e13fb2fa5
+
+#EXTINF:-1 tvg-id="ZEE_MARATHI_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_MARATHI_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Marathi HD
+https://sflex.fun/Artl-Digital/ZEE_MARATHI_HD.m3u8?_t=8a3ace1f3c3e2efd336fd976dd8ca7b452fbe434719ba2bb31dffab2b40131d0
+
+#EXTINF:-1 tvg-id="ZEE_TALKIES_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Talkies HD
+https://sflex.fun/Artl-Digital/ZEE_TALKIES_HD.m3u8?_t=d6eb491702d5527245d0c1752902335bf15c7390d13242c0cf9b9c7ba1776dd9
+
+#EXTINF:-1 tvg-id="DD_SAHYADRI" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SAHYADRI/images/LANDSCAPE_169_HD/image.png",DD Sahyadri
+https://sflex.fun/Artl-Digital/DD_SAHYADRI.m3u8?_t=dd9b8dc57e9a670ecdb74fe66104278303f7ba06a63537c8d7f1b0c80ace0864
+
+#EXTINF:-1 tvg-id="ZEE_24_TAAS" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_24_TAAS/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee 24 Taas
+https://sflex.fun/Artl-Digital/ZEE_24_TAAS.m3u8?_t=7e78e33fac66d2d7d6da4ece2051bc9e724511c95b6335a17db31f3ac8e4720c
+
+#EXTINF:-1 tvg-id="TV9_MARATHI" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_MARATHI/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",TV9 Marathi
+https://sflex.fun/Artl-Digital/TV9_MARATHI.m3u8?_t=c8dc811da2d7a997b4d1972fc3cd98c69ef7f749b8e6ff43da5a5546397efba5
+
+#EXTINF:-1 tvg-id="192" group-title="Regional" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-799-j5m7jg34-v2/imageContent-799-j5m7jg34-m2.jpg",Fakt Marathi
+https://sflex.fun/Artl-Digital/192.m3u8?_t=dac90d28684bcbb8a1bf97101d675c56e2dcee7e355624f0515e81b2e6990965
+
+#EXTINF:-1 tvg-id="ABP_MAJHA" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ABP_MAJHA/images/LANDSCAPE_169_HD/image.png",ABP Majha
+https://sflex.fun/Artl-Digital/ABP_MAJHA.m3u8?_t=86dd118971d3821e83e29a488005f8624f33f9e9b0d41f85b988415fb4bb078d
+
+#EXTINF:-1 tvg-id="CHARDIKLA_TIME_TV" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CHARDIKLA_TIME_TV/images/LANDSCAPE_169_HD/image.png",Chardikla Time TV
+https://sflex.fun/Artl-Digital/CHARDIKLA_TIME_TV.m3u8?_t=4dd56a5807c83034bcb8ff68863e540d7ebf50c8f5bc02020b1bd8b5d4b287da
+
+#EXTINF:-1 tvg-id="CHARDIKLA_TIME_TV" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CHARDIKLA_TIME_TV/images/LANDSCAPE_169_HD/image.png",Chardikla Time TV
+https://sflex.fun/Artl-Digital/CHARDIKLA_TIME_TV.m3u8?_t=4dd56a5807c83034bcb8ff68863e540d7ebf50c8f5bc02020b1bd8b5d4b287da
+
+#EXTINF:-1 tvg-id="DD_PUNJABI" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_PUNJABI/images/LANDSCAPE_169_HD/image.png",DD Punjabi
+https://sflex.fun/Artl-Digital/DD_PUNJABI.m3u8?_t=94887f56edc1950234fb3be77d3c97e7d21bc7de7067f441760f27fcbf7edeea
+
+#EXTINF:-1 tvg-id="791" group-title="Regional" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-48802-k4m7nz2w-v1/imageContent-48802-k4m7nz2w-m1.jpg",Fateh TV
+https://sflex.fun/Artl-Digital/791.m3u8?_t=b7a3ddf9c7d8e76d5d9c62136ccd40c70b33b27854a867464e77a82154563694
+
+#EXTINF:-1 tvg-id="366" group-title="Regional" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/INWPUB_BoxCover-v2/INWPUB_BoxCover.png",India News Punjab
+https://sflex.fun/Artl-Digital/366.m3u8?_t=3dab8c0b688d0089ada1113fe0e00ea47e2b9438dd175ff5bfa8a90f7320a98e
+
+#EXTINF:-1 tvg-id="NDTV_INDIA" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",NDTV India
+https://sflex.fun/Artl-Digital/NDTV_INDIA.m3u8?_t=a682933d9010cd07929afc34ad0223c018cc34b03d768971e637c4d0bd5ed2fd
+
+#EXTINF:-1 tvg-id="1060" group-title="News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/LIVPU_BoxCover-v1/LIVPU_BoxCover.jpg",Live Punjabi
+https://sflex.fun/Artl-Digital/1060.m3u8?_t=ea6391b52d9d694983d5cc9f5998087f88e59b342a4757d09c5248b5def42355
+
+#EXTINF:-1 tvg-id="LIVING_INDIA_NEWS" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_LIVING_INDIA_NEWS/images/LANDSCAPE_169_HD/image.png",Living India News
+https://sflex.fun/Artl-Digital/LIVING_INDIA_NEWS.m3u8?_t=433f30c69a3394ca63e0bd643f89ec2199e86f7c79c87fd5d31792f26de72edc
+
+#EXTINF:-1 tvg-id="FM_NEWS" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FM_NEWS/images/LANDSCAPE_169_HD/image.png",FM NEWS
+https://sflex.fun/Artl-Digital/FM_NEWS.m3u8?_t=f517dc4509ae491d53d9d41940659c74c232c42cc48c2394b7ed83eca15a8655
+
+#EXTINF:-1 tvg-id="MH_ONE_SHRADDHA" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MH_ONE_SHRADDHA/images/LANDSCAPE_169_HD/image.png",MH One Shraddha
+https://sflex.fun/Artl-Digital/MH_ONE_SHRADDHA.m3u8?_t=300ecf75411bde6c107e35fee8e97b63b50202c481b7164b9706637800df5218
+
+#EXTINF:-1 tvg-id="NEWS18_PUNJAB_HARYANA" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",News18 Punjab Haryana
+https://sflex.fun/Artl-Digital/NEWS18_PUNJAB_HARYANA.m3u8?_t=891e5a742be7046e74ded9f53d263dc9976f1c289d0ee588f6b34a5eb0a22d45
+
+#EXTINF:-1 tvg-id="PITAARA" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PITAARA/images/LANDSCAPE_169_HD/image.png",Pitaara
+https://sflex.fun/Artl-Digital/PITAARA.m3u8?_t=3cefdf8c80976bc0eac2ed8f346c660bc54f3d05debb39ccc0c3107f639378c9
+
+#EXTINF:-1 tvg-id="PTC_CHAKDE" group-title="Music" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_CHAKDE/images/LANDSCAPE_169_HD/image.png",PTC Chakde
+https://sflex.fun/Artl-Digital/PTC_CHAKDE.m3u8?_t=981ba6a076c537e66ebd006ddadbca735cbcb7d545667999051a074eb9b65efe
+
+#EXTINF:-1 tvg-id="PTC_NEWS" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_NEWS/images/LANDSCAPE_169_HD/image.png",PTC News
+https://sflex.fun/Artl-Digital/PTC_NEWS.m3u8?_t=b8db48bae8862735f79b7c7e4062f4fec19545d875eda6178178411eca7f3d6a
+
+#EXTINF:-1 tvg-id="PTC_PUNJABI" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_PUNJABI/images/LANDSCAPE_169_HD/image.png",PTC Punjabi
+https://sflex.fun/Artl-Digital/PTC_PUNJABI.m3u8?_t=fd288bab9df8e3adc69f0f73e4295fffe636e994bcf2f77f66867259972ee507
+
+#EXTINF:-1 tvg-id="PTC_PUNJABI" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_PUNJABI/images/LANDSCAPE_169_HD/image.png",PTC Punjabi
+https://sflex.fun/Artl-Digital/PTC_PUNJABI.m3u8?_t=fd288bab9df8e3adc69f0f73e4295fffe636e994bcf2f77f66867259972ee507
+
+#EXTINF:-1 tvg-id="PTC_SIMRAN" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_SIMRAN/images/LANDSCAPE_169_HD/image.png",PTC Simran
+https://sflex.fun/Artl-Digital/PTC_SIMRAN.m3u8?_t=c04eaf2538d80b85f0660c9dc60b4675b76b7dff6bde5d835c7d7ee542fa2091
+
+#EXTINF:-1 tvg-id="ZEE_PUNJAB_HARYANA_HIMACHAL" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_PUNJAB_HARYANA_HIMACHAL/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Punjab Haryana Himachal
+https://sflex.fun/Artl-Digital/ZEE_PUNJAB_HARYANA_HIMACHAL.m3u8?_t=3706c51e575af2f3d5ee4e88eef7661b5f021acd048e897fc7ba75d22cf65f3b
+
+#EXTINF:-1 tvg-id="ZEE_PUNJABI" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_PUNJABI/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Punjabi
+https://sflex.fun/Artl-Digital/ZEE_PUNJABI.m3u8?_t=b90c243319419e4470fdc81c467d3fc19bd1a7a061cf1ab9d368d060007b141b
+
+#EXTINF:-1 tvg-id="PERMAN_kid" group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ40BGblxkPEXTTm9ei2y2TLok6LsxuyO4_AQ&s",PERMAN HINDI
+https://sflex.fun/Artl-Digital/PERMAN_kid.m3u8?_t=e6db839e29db1eb21f347b4049e95da0ef25b399390f9a4495bbc87e8414d093
+
+#EXTINF:-1 tvg-id="MASHA_AND_BEAR_kid" group-title="Kids" tvg-logo="https://play-lh.googleusercontent.com/x-0xi5j42U7XuvyoPQBTSjGjA_a8yA_nkgqlgm0VjykuzySBBP9kczwh0YpCRU_x51o=w526-h296-rw",MASHA AND BEAR
+https://sflex.fun/Artl-Digital/MASHA_AND_BEAR_kid.m3u8?_t=130d1b877445e5ef829f4827c9a0b260f827262b770280349d4142302f3ca1b2
+
+#EXTINF:-1 tvg-id="NINJA_HATTORI_kid" group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKYvUxQgr_Mr_lGGrYbMWNG2Becq-_iCqnJg&s",NINJA HATTORI RETURNS HINDI
+https://sflex.fun/Artl-Digital/NINJA_HATTORI_kid.m3u8?_t=e4e50bc024c26890de9c0a504ee0d629527f884cc5735109bb43b428faaf34a0
+
+#EXTINF:-1 tvg-id="NINJA_kid" group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKYvUxQgr_Mr_lGGrYbMWNG2Becq-_iCqnJg&s",NINJA HATTORI HINDI
+https://sflex.fun/Artl-Digital/NINJA_kid.m3u8?_t=dbab98209b7873043797e1279fe265d05db388f11b658cdf20ad6dff36f7bb37
+
+#EXTINF:-1 tvg-id="SHINCHAN_kid" group-title="Kids" tvg-logo="https://www.partysuppliesindia.com/cdn/shop/products/A1_39_cdd62d5e-1c73-4b7d-a9a6-afa5cf22a7e5.jpg",SHINCHAN HINDI
+https://sflex.fun/Artl-Digital/SHINCHAN_kid.m3u8?_t=94929594f4fb819749942a3bce9c06a8d3ec443cec72d9b243c529f957825c31
+
+#EXTINF:-1 tvg-id="DORAEMON_kid" group-title="Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReJSPyLeBXQstZ_EwDIxE_QmD-i3yLK-5FBg&s",DORAEMON HINDI
+https://sflex.fun/Artl-Digital/DORAEMON_kid.m3u8?_t=073a6903bb4b0145394148675e001f6864b854721000245d9012c7432d752da3
+
+#EXTINF:-1 tvg-id="CVR_NEWS" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CVR_NEWS/images/LANDSCAPE_169_HD/image.png",CVR NEWS1
+https://sflex.fun/Artl-Digital/CVR_NEWS.m3u8?_t=8ead09358c438de27bebfef16a872cff7a3d57dbd040f654f91d553c37c54533
+
+#EXTINF:-1 tvg-id="BHAKTI_TV" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHAKTI_TV/images/LANDSCAPE_169_HD/image.png",Bhakti TV
+https://sflex.fun/Artl-Digital/BHAKTI_TV.m3u8?_t=cf2f0d11bd1965f06f40b2a0ac8b8d18e0e3c4536d9d30188098b323835da253
+
+#EXTINF:-1 tvg-id="ETV_CINEMA" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ETV_CINEMA/images/LANDSCAPE_169_HD/image.png",ETV Cinema
+https://sflex.fun/Artl-Digital/ETV_CINEMA.m3u8?_t=c33444ac8629493627cbc22b109b9efcf6fa5f86dd51839ba4baa291c42c012c
+
+#EXTINF:-1 tvg-id="ETV_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ETV_HD/images/LANDSCAPE_169_HD/image.png",ETV HD
+https://sflex.fun/Artl-Digital/ETV_HD.m3u8?_t=ff483a284892ed254c3aff7b3de34a4b71e0d9786b6591785e097cd068d37fe1
+
+#EXTINF:-1 tvg-id="GEMINI_TV_HD" group-title="Entertainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GEMINI_TV_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Gemini TV HD
+https://sflex.fun/Artl-Digital/GEMINI_TV_HD.m3u8?_t=5692eb448894ec264e8c0b775c308b5e0422a044c193ab3c9a3d270d6a4b12a2
+
+#EXTINF:-1 tvg-id="GEMINI_MOVIES_HD" group-title="Movies" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GEMINI_MOVIES_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Gemini Movies HD
+https://sflex.fun/Artl-Digital/GEMINI_MOVIES_HD.m3u8?_t=06556003f849f6941794c1747a113574541673b0f1b62279f7a57da5414ea901
+
+#EXTINF:-1 tvg-id="GEMINI_COMEDY" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GEMINI_COMEDY/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Gemini Comedy
+https://sflex.fun/Artl-Digital/GEMINI_COMEDY.m3u8?_t=5d29f714e47f60db8233483e26e320b91f2a34fdf5a4b5b6f0331683e2eec732
+
+#EXTINF:-1 tvg-id="STAR_MAA_MOVIES_HD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_MAA_MOVIES_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Star Maa Movies HD
+https://sflex.fun/Artl-Digital/STAR_MAA_MOVIES_HD.m3u8?_t=eac10bd1c9add0aa9a3b9107f4a253ebcee70931b3d8897e3500fca0aa73db17
+
+#EXTINF:-1 tvg-id="RAJ_MUSIX_TELUGU" group-title="Music" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TELUGU/images/LANDSCAPE_169_HD/image.png",Raj Musix Telugu
+https://sflex.fun/Artl-Digital/RAJ_MUSIX_TELUGU.m3u8?_t=dc4af597d2ce889b6a2a7dd8938b72556a1fbd9024dafd5044eae1d8b41a2257
+
+#EXTINF:-1 tvg-id="RAJ_NEWS_TELUGU" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_TELUGU/images/LANDSCAPE_169_HD/image.png",Raj News Telugu
+https://sflex.fun/Artl-Digital/RAJ_NEWS_TELUGU.m3u8?_t=72ddf11a674fd109b1b237a0718ac94309a55f3e67fdd75b3e663cf60c2a6ff4
+
+#EXTINF:-1 tvg-id="SONY_BBC_EARTH_HD" group-title="Infotainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_BBC_EARTH_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Sony BBC earth HD
+https://sflex.fun/Artl-Digital/SONY_BBC_EARTH_HD.m3u8?_t=6d30e6d956d7b6f2d586099495519bf39eb84a41051775109fc8c629bef54b64
+
+#EXTINF:-1 tvg-id="ANIMAL_PLANET_HD" group-title="Infotainment" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANIMAL_PLANET_WORLD_HD/images/LOGO_HD/image.png",Animal Planet HD
+https://sflex.fun/Artl-Digital/ANIMAL_PLANET_HD.m3u8?_t=3f4c03330290d90ed5f09dec1d761466f2175e6aea73cce637bc9042e89ffc10
+
+#EXTINF:-1 tvg-id="STAR_MAA_GOLD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_MAA_GOLD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",STAR MAA GOLD
+https://sflex.fun/Artl-Digital/STAR_MAA_GOLD.m3u8?_t=e75e91630961edb28fdb3e130178750f7bf31e0e3374eb6f66ee4bcdb52efb2c
+
+#EXTINF:-1 tvg-id="STAR_MAA_HD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_MAA_HD/images/LANDSCAPE_169_HD/image.png",Star MAA HD
+https://sflex.fun/Artl-Digital/STAR_MAA_HD.m3u8?_t=5861f30182e0b105fcd18f87db31384480b8443fbb233ddc7452dd59739f9b92
+
+#EXTINF:-1 tvg-id="497" group-title="Regional" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-11910-j9l58n8w-v2/imageContent-11910-j9l58n8w-m5.jpg",VTV News
+https://sflex.fun/Artl-Digital/497.m3u8?_t=c59fb917a0abba5374ec23cf15fc3f625704101130e853e68939c477d416d53f
+
+#EXTINF:-1 tvg-id="V6_NEWS" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_V6_NEWS/images/LANDSCAPE_169_HD/image.png",V6 NEWS
+https://sflex.fun/Artl-Digital/V6_NEWS.m3u8?_t=81dff0356b7e28b9dd8dcc30cd1fbd2cdf09c29f066823edcd7c8af1a6a7e36d
+
+#EXTINF:-1 tvg-id="ETV_PLUS" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ETV_PLUS/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",ETV PLUS
+https://sflex.fun/Artl-Digital/ETV_PLUS.m3u8?_t=3df8763e5a0f1cc33e59e15874bda2f1c3221baa2699546353f52509ce131619
+
+#EXTINF:-1 tvg-id="ZEE_CINEMALU_HD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMALU_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Cinemalu HD
+https://sflex.fun/Artl-Digital/ZEE_CINEMALU_HD.m3u8?_t=0040dd7112c87b3f9f9fda18fffb64f58b2cc6ce3df295c14071ef0c6dec6210
+
+#EXTINF:-1 tvg-id="ZEE_TELUGU_HD" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TELUGU_HD/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Zee Telugu HD
+https://sflex.fun/Artl-Digital/ZEE_TELUGU_HD.m3u8?_t=89ceb3a5fe161c5b5f7f89d67bdf1260be5ec1fec000e1a49468935d1438ce4c
+
+#EXTINF:-1 tvg-id="GEMINI_MUSIC" group-title="Music" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GEMINI_MUSIC/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Gemini Music
+https://sflex.fun/Artl-Digital/GEMINI_MUSIC.m3u8?_t=935729266be5be089b7805758fec213e1ad3c7716824ef0d76def4a7efe24003
+
+#EXTINF:-1 tvg-id="GEMINI_LIFE" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GEMINI_LIFE/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Gemini Life
+https://sflex.fun/Artl-Digital/GEMINI_LIFE.m3u8?_t=cac34713fec30a188c28582e4cccf7a5aaed02781bf7d0511a0a07ac27fe9aaa
+
+#EXTINF:-1 tvg-id="ETV_LIFE" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ETV_LIFE/images/LANDSCAPE_169_HD/image.png",ETV Life
+https://sflex.fun/Artl-Digital/ETV_LIFE.m3u8?_t=24803ed75338da6effc0132d4b664f22d0bad819c74cabe8e58e97722c74ce8e
+
+#EXTINF:-1 tvg-id="320" group-title="Regional" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-11327-j9jot000-v2/imageContent-11327-j9jot000-m2.jpg",TV5 News
+https://sflex.fun/Artl-Digital/320.m3u8?_t=cc8c377ffc3af4075ac194f8e19dd2ebcdb576bb2f85819e9b8d444c6b257388
+
+#EXTINF:-1 tvg-id="266" group-title="Regional" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-17565-jclrkakg-v1/imageContent-17565-jclrkakg-m1.jpg",10 TV
+https://sflex.fun/Artl-Digital/266.m3u8?_t=a0adb3599b39c11b23084c8010506ed08c81fe12a64c800b780b1323390232f7
+
+#EXTINF:-1 tvg-id="DD_SAPTAGIRI" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SAPTAGIRI/images/LANDSCAPE_169_HD/image.png",DD Saptagiri
+https://sflex.fun/Artl-Digital/DD_SAPTAGIRI.m3u8?_t=ceefe4613fd741b68f7097f300aa8a1d483e9ed9b18b43674232fca2f117aa17
+
+#EXTINF:-1 tvg-id="VANITHA" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VANITHA/images/LANDSCAPE_169_HD/image.png",Vanitha
+https://sflex.fun/Artl-Digital/VANITHA.m3u8?_t=5d7e372d21afdd525ad7d4d015689ba9ff5571bd4b01ce5a7f250064ca5b1fd2
+
+#EXTINF:-1 tvg-id="VISSA_TV" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VISSA_TV/images/LANDSCAPE_169_HD/image.png",Vissa TV
+https://sflex.fun/Artl-Digital/VISSA_TV.m3u8?_t=080c541a3f99f155e31da42ae533afc59a2dce93689a1c7a2bd4b1ce88237254
+
+#EXTINF:-1 tvg-id="STAR_MAA" group-title="Regional" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_MAA/images/LANDSCAPE_169_HD/LANDSCAPE_169_HD_image.png",Star Maa
+https://sflex.fun/Artl-Digital/STAR_MAA.m3u8?_t=3e30d343eb23e958530c8a16154110fa86baa7b8277fbdc146cbe479be3e1603
+
+#EXTINF:-1 tvg-id="SAKSHI_TV" group-title="News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAKSHI_TV/images/LANDSCAPE_169_HD/image.png",Sakshi TV
+https://sflex.fun/Artl-Digital/SAKSHI_TV.m3u8?_t=5472f5ea72073237a93b933817524d6b33829b2ff0ec2926187bcc5614f13c45
