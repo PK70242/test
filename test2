@@ -1,35 +1,231 @@
-#extm3u
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/colorsmarathi.png" group-title="ASIA| MARATHI",MARATHI: COLORS MARATHI HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443017&extension=ts&play_token=KSFtK4llOe
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/zeetalkies.png" group-title="ASIA| MARATHI",MARATHI: ZEE TALKIES HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443015&extension=ts&play_token=RHb3qj3NhF
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/ZEE-MARTHI-HD.jpg" group-title="ASIA| MARATHI",MARATHI: ZEE MARTHI HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443014&extension=ts&play_token=w3YNjU5cwX
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/ZEE-MARTHI-HD.jpg" group-title="ASIA| MARATHI",MARATHI: ZEE MARATHI
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443013&extension=ts&play_token=Qy5luKmsW2
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/STAR-PARVAH.png" group-title="ASIA| MARATHI",MARATHI: STAR PARVAH HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443012&extension=ts&play_token=akaDlbgvTK
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/9X-JHAKAAS.jpg" group-title="ASIA| MARATHI",MARATHI: 9X JHAKAAS
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443011&extension=ts&play_token=hRxlqYao6r
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/DD-SAHYADRI.jpg" group-title="ASIA| MARATHI",MARATHI: DD SAHYADRI
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443010&extension=ts&play_token=otJKYnIh3q
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/FAKHT-MARATHI.jpeg" group-title="ASIA| MARATHI",MARATHI: FAKHT MARATHI
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443009&extension=ts&play_token=Zjv8qfQzlb
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/SANGEET-MARATHI.jpeg" group-title="ASIA| MARATHI",MARATHI: SANGEET MARATHI
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443008&extension=ts&play_token=hAFoxuxmth
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/ABP-MAJHA.jpeg" group-title="ASIA| MARATHI",MARATHI: ABP MAJHA
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443004&extension=ts&play_token=1odX6xnD1z
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3141.jpg?98021" group-title="ASIA| MARATHI",MARATHI: MKN
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443003&extension=ts&play_token=bOyKVebWlt
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/ZEE-24-TAAS.jpg" group-title="ASIA| MARATHI",MARATHI: ZEE 24 TAAS
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443002&extension=ts&play_token=c4Fm9ZOGb7
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/MAIBOLI.png" group-title="ASIA| MARATHI",MARATHI: MAIBOLI
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443001&extension=ts&play_token=hDBoqBmGnw
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/MARATHIBANA.jpeg" group-title="ASIA| MARATHI",MARATHI: MARATHIBANA
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443000&extension=ts&play_token=9ehnHPyZeM
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/STAR-PARVAH.png" group-title="ASIA| MARATHI",MARATHI: STAR PRAVAH
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=442998&extension=ts&play_token=ueG7HHYeov
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/tv9.png" group-title="ASIA| MARATHI",MARATHI: TV9
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=442997&extension=ts&play_token=rlVrX5b6XZ
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/COLORS-KANNADA-HD.jpg" group-title="ASIA| KANNADA",KANNADA: TATA PLAY HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=441258&extension=ts&play_token=KAiLyH1Fd4
+#EXTM3U url-tvg="https://etv.ankitn.duckdns.org/iptv/xmltv.xml" x-tvg-url="https://etv.ankitn.duckdns.org/iptv/xmltv.xml"
+
+#EXTINF:0 tvg-id="C1.145.ersatztv.org" channel-id="_whHHgabPE2enqjqbbwIUg" channel-number="1" CUID="_whHHgabPE2enqjqbbwIUg" tvg-chno="1" tvg-name="ErsatzTV" tvg-logo="https://etv.ankitn.duckdns.org/iptv/logos/63109608917AD15463841510E3D7F82C.jpg" group-title="All" tvc-stream-vcodec="hevc" tvc-stream-acodec="aac", ErsatzTV
+https://etv.ankitn.duckdns.org/iptv/channel/1.m3u8?mode=segmenter
+
+#EXTINF:-1 tvg-id="2424" tvg-name="Sun Marathi" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Sun_Marathi.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="All", Sun Marathi
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/2424
+https://jiotv.ankitn.duckdns.org/live/mpd/2424
+
+#EXTINF:-1 tvg-id="1452" tvg-name="Shemaroo MarathiBana" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Shemaroo_MarathiBana.png" tvg-language="Marathi" tvg-type="Movies" group-title="All", Shemaroo MarathiBana
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/1452
+https://jiotv.ankitn.duckdns.org/live/mpd/1452
+
+#EXTINF:-1 tvg-id="474" tvg-name="Sony Pal" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/SonyPAL.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="All", Sony Pal
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/474?q=high
+https://jiotv.ankitn.duckdns.org/live/mpd/474?q=high
+
+#EXTINF:-1 tvg-id="279" tvg-name="Colors Rishtey" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/ColorsRishtey.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="All", Colors Rishtey
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/279
+https://jiotv.ankitn.duckdns.org/live/mpd/279
+
+#EXTINF:-1 tvg-id="291" tvg-name="SET HD" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Sony_HD.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="All", SET HD
+https://cloudplay-sonyliv.pages.dev/sethd.m3u8
+
+#EXTINF:-1 tvg-id="1143" tvg-name="Star Utsav" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Star_Utsav.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="All", Star Utsav
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/1143
+https://jiotv.ankitn.duckdns.org/live/mpd/1143
+
+#EXTINF:-1 tvg-id="1393" tvg-name="Sony Wah" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/SonyWAH.png" tvg-language="Hindi" tvg-type="Movies" group-title="All", Sony Wah
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/1393?q=high
+https://jiotv.ankitn.duckdns.org/live/mpd/1393?q=high
+
+#EXTINF:-1 tvg-id="1136" tvg-name="Star Utsav Movies" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Star_Utsav_Movies.png" tvg-language="Hindi" tvg-type="Movies" group-title="All", Star Utsav Movies
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/1136
+https://jiotv.ankitn.duckdns.org/live/mpd/1136
+
+#EXTINF:-1 tvg-id="1295" tvg-name="B4U Kadak" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/B4U_Kadak.png" tvg-language="Hindi" tvg-type="Movies" group-title="All", B4U Kadak
+https://jiotv.ankitn.duckdns.org/live/1295.m3u8
+
+#EXTINF:-1 tvg-id="1763" tvg-name="Colors Cineplex Bollywood" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/ColorsCineplexBollywood.png" tvg-language="Hindi" tvg-type="Movies" group-title="All", Colors Cineplex Bollywood
+https://jiotv.ankitn.duckdns.org/live/1763.m3u8
+
+#EXTINF:-1 tvg-id="1450" tvg-name="Colors Cineplex Superhit" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/ColorsCineplexSuperhit.png" tvg-language="Hindi" tvg-type="Movies" group-title="All", Colors Cineplex Superhit
+https://jiotv.ankitn.duckdns.org/live/1450.m3u8
+
+#EXTINF:-1 tvg-id="1961" tvg-name="Shemaroo TV" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Shemaroo_TV.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="All", Shemaroo TV
+https://jiotv.ankitn.duckdns.org/live/1961.m3u8
+
+#EXTINF:0 tvg-id="C2.146.ersatztv.org" channel-id="PwfnODZ1D0aGbTrh0nc29w" channel-number="2" CUID="PwfnODZ1D0aGbTrh0nc29w" tvg-chno="2" tvg-name="ETV Action" tvg-logo="https://etv.ankitn.duckdns.org/iptv/logos/38F9638BCD29FA2B5527512ED133808A.jpg" group-title="All" tvc-stream-vcodec="hevc" tvc-stream-acodec="aac", ETV Action
+https://etv.ankitn.duckdns.org/iptv/channel/2.m3u8?mode=segmenter
+
+#EXTINF:0 tvg-id="C20.194.ersatztv.org" channel-id="okjGh9_-lkel7xnw5proXw" channel-number="20" CUID="okjGh9_-lkel7xnw5proXw" tvg-chno="20" tvg-name="Cartoon Network" tvg-logo="https://etv.ankitn.duckdns.org/iptv/logos/C8C88BDE04CB849108C0E7CD4F930648.jpg" group-title="All" tvc-stream-vcodec="hevc" tvc-stream-acodec="aac", Cartoon Network
+https://etv.ankitn.duckdns.org/iptv/channel/20.m3u8?mode=segmenter
+
+#EXTINF:0 tvg-id="C21.195.ersatztv.org" channel-id="Fvxs8lDk9k6tW9OckdzHZQ" channel-number="21" CUID="Fvxs8lDk9k6tW9OckdzHZQ" tvg-chno="21" tvg-name="TV Kawaii" tvg-logo="https://etv.ankitn.duckdns.org/iptv/logos/95B0CE84F1CD0B450FDD47B450D906E8.jpg" group-title="All" tvc-stream-vcodec="hevc" tvc-stream-acodec="aac", TV Kawaii
+https://etv.ankitn.duckdns.org/iptv/channel/21.m3u8?mode=segmenter
+
+#EXTINF:0 tvg-id="C22.196.ersatztv.org" channel-id="iLwdx5aUAUy7CkI39Tvauw" channel-number="22" CUID="iLwdx5aUAUy7CkI39Tvauw" tvg-chno="22" tvg-name="TV Kawaii Classic" tvg-logo="https://etv.ankitn.duckdns.org/iptv/logos/C4C666AD659F69B683D8191B5256F014.jpg" group-title="All" tvc-stream-vcodec="hevc" tvc-stream-acodec="aac", TV Kawaii Classic
+https://etv.ankitn.duckdns.org/iptv/channel/22.m3u8?mode=segmenter
+
+#EXTINF:0 tvg-id="C23.197.ersatztv.org" channel-id="zpTeNJTRF069HFDY9XKsqQ" channel-number="23" CUID="zpTeNJTRF069HFDY9XKsqQ" tvg-chno="23" tvg-name="TV Kurai" tvg-logo="https://etv.ankitn.duckdns.org/iptv/logos/98B5AFF3BB444BCFAC03495411DC49CD.jpg" group-title="All" tvc-stream-vcodec="hevc" tvc-stream-acodec="aac", TV Kurai
+https://etv.ankitn.duckdns.org/iptv/channel/23.m3u8?mode=segmenter
+
+#EXTINF:0 tvg-id="C24.198.ersatztv.org" channel-id="VU7ddiSFAkaEmLDUo4FfKg" channel-number="24" CUID="VU7ddiSFAkaEmLDUo4FfKg" tvg-chno="24" tvg-name="TV Kurai Classic" tvg-logo="https://etv.ankitn.duckdns.org/iptv/logos/F9A3491DA3E70DC97331321A5838FB46.jpg" group-title="All" tvc-stream-vcodec="hevc" tvc-stream-acodec="aac", TV Kurai Classic
+https://etv.ankitn.duckdns.org/iptv/channel/24.m3u8?mode=segmenter
+
+#News
+
+#EXTINF:-1 tvg-id="691" tvg-name="Saam Tv" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Saam_Tv.png" tvg-language="Marathi" tvg-type="News" group-title="All", Saam Tv
+https://jiotv.ankitn.duckdns.org/live/691.m3u8
+
+#EXTINF:-1 tvg-id="1293" tvg-name="Lokshahi News" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Lokshahi_News.png" tvg-language="Marathi" tvg-type="News" group-title="All", Lokshahi News
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/1293
+https://jiotv.ankitn.duckdns.org/live/mpd/1293
+
+#EXTINF:-1 tvg-id="1394" tvg-name="Jai Maharashtra" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Jai_Maharashtra.png" tvg-language="Marathi" tvg-type="News" group-title="All", Jai Maharashtra
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/1394
+https://jiotv.ankitn.duckdns.org/live/mpd/1394
+
+#EXTINF:-1 tvg-id="3095" tvg-name="NDTV Marathi" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/NDTV_Marathi.png" tvg-language="Marathi" tvg-type="News" group-title="All", NDTV Marathi
+https://jiotv.ankitn.duckdns.org/live/3095.m3u8
+
+#EXTINF:-1 tvg-id="412" tvg-name="Wion" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Wion1.png" tvg-language="English" tvg-type="News" group-title="All", Wion
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/412
+https://jiotv.ankitn.duckdns.org/live/mpd/412
+
+#EXTINF:-1 tvg-id="3154" tvg-name="Bloomberg Originals" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Bloomberg_Originals.png" tvg-language="English" tvg-type="Business" group-title="All", Bloomberg Originals
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/3154?q=high
+https://jiotv.ankitn.duckdns.org/live/mpd/3154?q=high
+
+#EXTINF:-1 tvg-id="3155" tvg-name="Bloomberg TV+" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Bloomberg_TV.png" tvg-language="English" tvg-type="Business" group-title="All", Bloomberg TV+
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/3155?q=high
+https://jiotv.ankitn.duckdns.org/live/mpd/3155?q=high
+
+#Music
+
+#EXTINF:-1 tvg-id="183" tvg-name="B4U Music" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/B4U_Music.png" tvg-language="Hindi" tvg-type="Music" group-title="All", B4U Music
+https://jiotv.ankitn.duckdns.org/live/183.m3u8
+
+#EXTINF:-1 tvg-id="592" tvg-name="ZOOM" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Zoom.png" tvg-language="Hindi" tvg-type="Music" group-title="All", ZOOM
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/592
+https://jiotv.ankitn.duckdns.org/live/mpd/592
+
+#EXTINF:-1 tvg-id="735" tvg-name="Sangeet Marathi" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Sangeet_Marathi.png" tvg-language="Marathi" tvg-type="Music" group-title="All", Sangeet Marathi
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/735
+https://jiotv.ankitn.duckdns.org/live/mpd/735
+
+#Sports
+
+#ENGLISH
+
+#EXTINF:-1 tvg-id="151" tvg-name="Movies Now HD" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Movies_Now_HD.png" tvg-language="English" tvg-type="Movies" group-title="All", Movies Now HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/151
+https://jiotv.ankitn.duckdns.org/live/mpd/151
+
+#EXTINF:0 tvg-id="C40.196.ersatztv.org" channel-id="r9yjlzv8102jirVv3X68yA" channel-number="40" CUID="r9yjlzv8102jirVv3X68yA" tvg-chno="40" tvg-name="EBO" tvg-logo="https://etv.ankitn.duckdns.org/iptv/logos/7B071E6827998F31F0C18DC96874FA74.jpg" group-title="All" tvc-stream-vcodec="hevc" tvc-stream-acodec="aac", EBO
+https://etv.ankitn.duckdns.org/iptv/channel/40.m3u8?mode=segmenter
+
+#EXTINF:-1 tvg-id="1401" tvg-name="Romedy Now" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Romedy_Now_HD.png" tvg-language="English" tvg-type="Movies" group-title="All", Romedy Now
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/1401
+https://jiotv.ankitn.duckdns.org/live/mpd/1401
+
+#EXTINF:-1 tvg-id="477" tvg-name="MN+ HD" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/MNPLUS.png" tvg-language="English" tvg-type="Movies" group-title="All", MN+ HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/477
+https://jiotv.ankitn.duckdns.org/live/mpd/477
+
+#EXTINF:-1 tvg-id="877" tvg-name="MNX HD" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Movies_Now2_HD.png" tvg-language="English" tvg-type="Movies" group-title="All", MNX HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/877
+https://jiotv.ankitn.duckdns.org/live/mpd/877
+
+#INFOTAINMENT
+
+#EXTINF:-1 tvg-id="578" tvg-name="History TV18 HD Hindi" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/History_18_Hindi.png" tvg-language="Hindi" tvg-type="Infotainment" group-title="All", History TV18 HD Hindi
+https://jiotv.ankitn.duckdns.org/live/high/578.m3u8
+
+#EXTINF:-1 tvg-id="3451" tvg-name="Animal Planet HD Hindi" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/AnimalPlanetHDHin.png" tvg-language="Hindi" tvg-type="Infotainment" group-title="All", Animal Planet HD Hindi
+https://jiotv.ankitn.duckdns.org/live/high/3451.m3u8
+
+#LIFESTYLE
+
+#EXTINF:-1 tvg-id="561" tvg-name="Food Food" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Food_Food.png" tvg-language="Hindi" tvg-type="Lifestyle" group-title="All", Food Food
+https://jiotv.ankitn.duckdns.org/live/561.m3u8
+
+#EXTINF:-1 tvg-id="1955" tvg-name="Foodxp" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Food_XP.png" tvg-language="Hindi" tvg-type="Lifestyle" group-title="All", Foodxp
+https://jiotv.ankitn.duckdns.org/live/1955.m3u8
+
+#EXTINF:-1 tvg-id="560" tvg-name="GOOD TiMES" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/NDTV_Good_Times.png" tvg-language="English" tvg-type="Lifestyle" group-title="All", GOOD TiMES
+https://jiotv.ankitn.duckdns.org/live/560.m3u8
+
+#EXTINF:-1 tvg-id="562" tvg-name="Travelxp HD Hindi" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Travel_XP.png" tvg-language="Hindi" tvg-type="Lifestyle" group-title="All", Travelxp HD Hindi
+https://jiotv.ankitn.duckdns.org/live/562.m3u8
+
+#EXTINF:-1 tvg-id="3213" tvg-name="Gusto TV" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Gusto_TV.png" tvg-language="English" tvg-type="Lifestyle" group-title="All", Gusto TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/3213?q=high
+https://jiotv.ankitn.duckdns.org/live/mpd/3213?q=high
+
+#EXTINF:-1 tvg-id="1598" tvg-name="FTV HD" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/FTV_HD.png" tvg-language="English" tvg-type="Lifestyle" group-title="All", FTV HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://jiotv.ankitn.duckdns.org/live/key/1598?q=high
+https://jiotv.ankitn.duckdns.org/live/mpd/1598?q=high
+
+#EXTINF:-1 tvg-id="2031" tvg-name="Fashion India" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Fashion_India.png" tvg-language="English" tvg-type="Lifestyle" group-title="All", Fashion India
+https://jiotv.ankitn.duckdns.org/live/2031.m3u8
+
+#EXTINF:-1 tvg-id="1736" tvg-name="LUXE TV" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Luxe_TV.png" tvg-language="English" tvg-type="Lifestyle" group-title="All", LUXE TV
+https://jiotv.ankitn.duckdns.org/live/1736.m3u8
+
+#EXTINF:-1 tvg-id="3626" tvg-name="Globetrotter" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/Globetrotter.png" tvg-language="English" tvg-type="Lifestyle" group-title="All", Globetrotter
+https://jiotv.ankitn.duckdns.org/live/3626.m3u8
+
+#EXTINF:-1 tvg-id="3627" tvg-name="Wild Stuff" tvg-logo="https://jiotv.ankitn.duckdns.org/jtvimage/WildStuff.png" tvg-language="English" tvg-type="Lifestyle" group-title="All", Wild Stuff
+https://jiotv.ankitn.duckdns.org/live/3627.m3u8
