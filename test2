@@ -1,1 +1,18 @@
-
+#extm3u
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2269223&extension=ts&play_token=qBGEj0IoIn
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" group-title="US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",##### AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2163350&extension=ts&play_token=KCnll6dlwk
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: 123 GO! ᴿᴬᵂ
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2163349&extension=ts&play_token=cAFleonYTL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: 365BLK ᴿᴬᵂ
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2163348&extension=ts&play_token=kdKiAQqgGb
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: 40 Y 20 ᴿᴬᵂ
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2163347&extension=ts&play_token=WjopKNWCk9
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: 4UV ᴿᴬᵂ
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2163346&extension=ts&play_token=6tZGJ39hmt
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: 5-MINUTE CRAFTS ᴿᴬᵂ
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2163345&extension=ts&play_token=PFPaurdql4
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: 50 CENT ACTION ᴿᴬᵂ
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2163344&extension=ts&play_token=4mgnCfcu2s
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: A WEALTH OF ENTERTAINMENT ᴿᴬᵂ
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2163343&extension=ts&play_token=zNEAqcOE7q
