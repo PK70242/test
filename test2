@@ -1,9 +1,9 @@
 #extm3u
 
 #EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/WWE.png" group-title="|NA| USA SPORTS",SP - WWE HD
-http://mytv4k.com:80/play/live.php?mac=00:1A:79:15:2F:73&stream=487679&extension=ts
+http://mytv4k.com:80/play/live.php?mac=00:1A:79:8D:21:A2:73&stream=487679&extension=ts
 #EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/YES-NETWORK.png" group-title="|NA| USA SPORTS",SP - YES NETWORK HD
-http://mytv4k.com:80/play/live.php?mac=00:1A:79:15:2F:73&stream=487657&extension=ts
+http://mytv4k.com:80/play/live.php?mac=00:1A:79:8D:21:A2:73&stream=487657&extension=ts
 #EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/GEO-SUPER.png" group-title="|NA| USA SPORTS",SP - GEO SUPER HD
 http://mytv4k.com:80/play/live.php?mac=00:1A:79:15:2F:73&stream=487795&extension=ts
 #EXTINF:-1 tvg-logo="http://103.176.90.118/picons-dino/logos/SONY-SIX.png" group-title="|NA| USA SPORTS",SP - SONY SIX HD
