@@ -1,19 +1,67 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="|EU| DAZN LA LIGA",FR - DAZN 1 FHD
-http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1410044&extension=ts&play_token=LZ8FZQsIvd
-#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="|EU| DAZN LA LIGA",FR - DAZN 2 FHD
-http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1410043&extension=ts&play_token=T2PN6VfDWB
-#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="|EU| DAZN LA LIGA",FR - DAZN 3 FHD
-http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1410042&extension=ts&play_token=QLDn0vXWNJ
-#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="|EU| DAZN LA LIGA",FR - DAZN 4 FHD
-http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1410041&extension=ts&play_token=GIMOdTf4k1
-#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="|EU| DAZN LA LIGA",FR - DAZN 5 FHD
-http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1410040&extension=ts&play_token=oRmdMI3YNG
-#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="|EU| DAZN LA LIGA",FR - DAZN 6 FHD
-http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1410039&extension=ts&play_token=1TyrSYNzRn
-#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="|EU| DAZN LA LIGA",FR - DAZN 7 FHD
-http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1410038&extension=ts&play_token=iKDeHJvjvs
-#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="|EU| DAZN LA LIGA",FR - DAZN 8 FHD
-http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1410037&extension=ts&play_token=KCgc4hBbj3
-#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="|EU| DAZN LA LIGA",FR - DAZN 9 FHD
-http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1410036&extension=ts&play_token=3ZcNLSXAv2
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX DOCUMENTARY
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1006846&extension=ts&play_token=onliL2ctHb
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX BARAEEM
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1006845&extension=ts&play_token=laLphA77FT
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX DISNEY XD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1006844&extension=ts&play_token=d7St5PKgZV
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX LIFE
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1006843&extension=ts&play_token=WhK2yVTPfj
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX MAX
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1006842&extension=ts&play_token=pranQMgvEc
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX PRIME
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1006841&extension=ts&play_token=pcekaiTVdW
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX REWAYAT
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1006840&extension=ts&play_token=MoPl5aKnKO
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX SIGNAL
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1006839&extension=ts&play_token=4NWctQ35sk
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX BARAEEM UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007040&extension=ts&play_token=GU8Rfj2sAB
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX DISNEY XD UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007039&extension=ts&play_token=HnMowwo8qS
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX PRIME UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007038&extension=ts&play_token=VxH1qjeKVT
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX MAX UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007037&extension=ts&play_token=cZ3n7PqWGb
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX DOCUMENTARY UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007036&extension=ts&play_token=fwsBZtEumE
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX LIFE UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007035&extension=ts&play_token=ggSnlDmcRO
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX REWAYAT UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007034&extension=ts&play_token=rR2CShP1OT
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/WATCHBOX.png" group-title="|AR| WATCHBOX 4K",AR - WATCHBOX SIGNAL UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007033&extension=ts&play_token=swOrbfwIMG
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER CLIPS UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007032&extension=ts&play_token=tahUYA8FA1
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER FITNESS W UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007031&extension=ts&play_token=91HWmb9zAd
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER FITNESS M UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007030&extension=ts&play_token=SIepRFowyj
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER SERIES UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007029&extension=ts&play_token=QQvcyBiate
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER DISNEY UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007028&extension=ts&play_token=NRGG6BcDBA
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER SPIDER UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007027&extension=ts&play_token=97ndSftLq7
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER FILMBOX UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007026&extension=ts&play_token=uBUhgPA2j2
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER FOX MOVIES UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007025&extension=ts&play_token=tbw6CbwiTl
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER THOR UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007024&extension=ts&play_token=t3wkUjp14z
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER AVANGERS UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007023&extension=ts&play_token=4ZroF9U66w
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER MARVEL UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007022&extension=ts&play_token=hrQMqXRDUZ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER DRAMA UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007021&extension=ts&play_token=GZ5Rv8NKs5
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/POWER.png" group-title="|AR| WATCHBOX 4K",AR - POWER ACTION  UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=1007020&extension=ts&play_token=rwhxWQb6gj
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/507539.png" group-title="|EU| LE MEILLEUR DES FILMS",FR - 24/7 BRUCE LEE
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=507539&extension=ts&play_token=PAoYycgGki
+
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/ITALYNEW/MoviesOnDemand.png" group-title="|IT| CINEMA",IT - HARRY POTTER CHANNEL UHD
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=602021&extension=ts&play_token=xClY0re0YC
+
+#EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/france/507544.png" group-title="|EU| LE MEILLEUR DES FILMS",FR - 24/7 HARRY POTTER
+http://dinooo.online:80/play/live.php?mac=00:1A:79:A1:F6:59&stream=507544&extension=ts&play_token=9zm6nVaHZJ
