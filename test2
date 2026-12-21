@@ -1,19 +1,35 @@
 #extm3u
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12260.jpg?42580" group-title="US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",US: WILLOW CRICKET HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=324993&extension=ts&play_token=g80jB3oJgC
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12260.jpg?42580" group-title="US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",US: WILLOW CRICKET EXTRA HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=508003&extension=ts&play_token=77BKfDA6tf
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9383.png?96126" group-title="US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",US: HSN
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=436113&extension=ts&play_token=WmcH9aU4do
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11489.png?86049" group-title="US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",US: SHOP LC 4K
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=436114&extension=ts&play_token=IVo1fyU5hF
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15051.png?21065" group-title="US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",US: SPACE CITY HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1965755&extension=ts&play_token=FI19h816tl
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8308.png?25995" group-title="US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",US: FANTASY SPORTS NETWORK
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=736024&extension=ts&play_token=7ozw5K0x6X
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/668.png?15947" group-title="US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",US: SPIKE HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=436112&extension=ts&play_token=FhV3TLSf2b
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8132.jpg?18046" group-title="US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",US: SEC NETWORK HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=549252&extension=ts&play_token=fASTMu2ZSb
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13445.png?15243" group-title="US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",US: UFC HD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=325059&extension=ts&play_token=5LGNEsHf7u
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/colorsmarathi.png" group-title="ASIA| MARATHI",MARATHI: COLORS MARATHI HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443017&extension=ts&play_token=KSFtK4llOe
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/zeetalkies.png" group-title="ASIA| MARATHI",MARATHI: ZEE TALKIES HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443015&extension=ts&play_token=RHb3qj3NhF
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/ZEE-MARTHI-HD.jpg" group-title="ASIA| MARATHI",MARATHI: ZEE MARTHI HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443014&extension=ts&play_token=w3YNjU5cwX
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/ZEE-MARTHI-HD.jpg" group-title="ASIA| MARATHI",MARATHI: ZEE MARATHI
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443013&extension=ts&play_token=Qy5luKmsW2
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/STAR-PARVAH.png" group-title="ASIA| MARATHI",MARATHI: STAR PARVAH HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443012&extension=ts&play_token=akaDlbgvTK
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/9X-JHAKAAS.jpg" group-title="ASIA| MARATHI",MARATHI: 9X JHAKAAS
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443011&extension=ts&play_token=hRxlqYao6r
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/DD-SAHYADRI.jpg" group-title="ASIA| MARATHI",MARATHI: DD SAHYADRI
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443010&extension=ts&play_token=otJKYnIh3q
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/FAKHT-MARATHI.jpeg" group-title="ASIA| MARATHI",MARATHI: FAKHT MARATHI
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443009&extension=ts&play_token=Zjv8qfQzlb
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/SANGEET-MARATHI.jpeg" group-title="ASIA| MARATHI",MARATHI: SANGEET MARATHI
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443008&extension=ts&play_token=hAFoxuxmth
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/ABP-MAJHA.jpeg" group-title="ASIA| MARATHI",MARATHI: ABP MAJHA
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443004&extension=ts&play_token=1odX6xnD1z
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3141.jpg?98021" group-title="ASIA| MARATHI",MARATHI: MKN
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443003&extension=ts&play_token=bOyKVebWlt
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/ZEE-24-TAAS.jpg" group-title="ASIA| MARATHI",MARATHI: ZEE 24 TAAS
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443002&extension=ts&play_token=c4Fm9ZOGb7
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/MAIBOLI.png" group-title="ASIA| MARATHI",MARATHI: MAIBOLI
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443001&extension=ts&play_token=hDBoqBmGnw
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/MARATHIBANA.jpeg" group-title="ASIA| MARATHI",MARATHI: MARATHIBANA
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=443000&extension=ts&play_token=9ehnHPyZeM
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/STAR-PARVAH.png" group-title="ASIA| MARATHI",MARATHI: STAR PRAVAH
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=442998&extension=ts&play_token=ueG7HHYeov
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/tv9.png" group-title="ASIA| MARATHI",MARATHI: TV9
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=442997&extension=ts&play_token=rlVrX5b6XZ
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/logos/COLORS-KANNADA-HD.jpg" group-title="ASIA| KANNADA",KANNADA: TATA PLAY HD
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=441258&extension=ts&play_token=KAiLyH1Fd4
