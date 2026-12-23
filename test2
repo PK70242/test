@@ -1,4 +1,3 @@
-
 #EXTM3U
 #EXTINF:-1 tvg-id="143" tvg-name="CNBC TV18 Prime" tvg-chno="2007" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18Prime1.png" group-title="Business News" catchup="default",CNBC TV18 Prime
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.8 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
