@@ -1,4 +1,8 @@
 #extm3u
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zbioskop.png" group-title="INDIA TV",Starrrr sportsss
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/starsports.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zbioskop.png" group-title="INDIA TV",Zee Bioskop
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
