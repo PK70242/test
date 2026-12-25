@@ -1,7 +1,14 @@
 #extm3u
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zbioskop.png" group-title="INDIA TV",Starrrr sportsss
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/starsports.m3u8
+#EXTM3U
+#EXTINF:-1 tvg-id="\u2503GR\u2503 EPT 1 FHD" tvg-name="\u2503GR\u2503 EPT 1 FHD" tvg-logo="https://github.io%5Cu2503gr%5Cu2503%20ept%201%20fhd.png" group-title="Portal_2",\u2503GR\u2503 EPT 1 FHD
+http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:78:31:42&stream=670952&extension=ts&play_token=MNDvW4g2FE
+#EXTINF:-1 tvg-id="\u2503GR\u2503 EPT 1 HD" tvg-name="\u2503GR\u2503 EPT 1 HD" tvg-logo="https://github.io%5Cu2503gr%5Cu2503%20ept%201%20hd.png" group-title="Portal_2",\u2503GR\u2503 EPT 1 HD
+http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:78:31:42&stream=671261&extension=ts&play_token=D57KFQBi0n
+#EXTINF:-1 tvg-id="\u2503GR\u2503 EPT 1 SD" tvg-name="\u2503GR\u2503 EPT 1 SD" tvg-logo="https://github.io%5Cu2503gr%5Cu2503%20ept%201%20sd.png" group-title="Portal_2",\u2503GR\u2503 EPT 1 SD
+http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:78:31:42&stream=671405&extension=ts&play_token=uw4bS9NArj
+#EXTINF:-1 tvg-id="\u2503GR\u2503 EPT 2 FHD" tvg-name="\u2503GR\u2503 EPT 2 FHD" tvg-logo="https://github.io%5Cu2503gr%5Cu2503%20ept%202%20fhd.png" group-title="Portal_2",\u2503GR\u2503 EPT 2 FHD
+http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:78:31:42&stream=671353&extension=ts&play_token=JWtZEgZyH1
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zbioskop.png" group-title="INDIA TV",Zee Bioskop
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
