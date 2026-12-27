@@ -1,1 +1,67 @@
 
+#EXTM3U
+#EXTINF:0 tvg-country="IN" tvg-logo="" group-title="",Star Movies HD (1080p)
+https://livetv.shamon-cable.net:8443/Star-Movies/index.m3u8?checkedby:iptvcat.net
+
+#EXTM3U
+#EXTINF:0 tvg-country="IN" tvg-logo="https://logo.m3uassets.com/starmoviesselect.png" group-title="",Star Movies Select ()
+https://p4kp.rjmbts.workers.dev/353.m3u8?checkedby:iptvcat.net
+
+#EXTM3U
+#EXTINF:0 tvg-country="IN" tvg-logo="https://logo.m3uassets.com/starmoviesselect.png" group-title="",Star Movies ()
+https://p4kp.rjmbts.workers.dev/349.m3u8?checkedby:iptvcat.net
+
+#EXTINF:-1 tvg-id="ts506" catchup-type="append" catchup-days="4" catchup-source="&begin={utc}&end={utcend}" tvg-type="live" tvg-logo="https://res.cloudinary.com/dlzxf85nw/image/upload/q_auto/f_auto/v1780558291/unite2hd_wdpxkw.png" group-logo="https://res.cloudinary.com/dlzxf85nw/image/upload/q_auto/f_auto/v1781082033/fifa_cqeyqc.png" group-title="ZEE5 LIVE",Unite8 Sports 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://watch.tataplay.com/
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://uplink.lazyspace.online/unite8/public/license/1782246600/LdQHMz2KopjgbRkD/ts506/keys.json
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_type=live
+https://falcon-en-conn.zee5.com/hls/live/2125522/NOR-vs-FRA-27-con_ENG/index-connected.m3u8?hdnts=st=1782496913~exp=1782511313~acl=/hls/live/2125522/NOR-vs-FRA-27-con_ENG/index-connected.m3u8*~id=0-1-6z5974933_4F5A716C-63E8-4CF4-B6A4-28DF87F42840~hmac=a5babbdc739f353c8886dbe9a7ee21ef0c2d86927d0f0bbded5b98c53730398f&req_id=f05fb09a-fcb8-4147-af6a-75be2140b4c6
+
+#EXTINF:-1 tvg-id="ts502" catchup-type="append" catchup-days="4" catchup-source="&begin={utc}&end={utcend}" tvg-type="live" tvg-logo="https://res.cloudinary.com/dlzxf85nw/image/upload/q_auto/f_auto/v1780558291/unite1hd_vc1diq.png" group-logo="https://res.cloudinary.com/dlzxf85nw/image/upload/q_auto/f_auto/v1781082033/fifa_cqeyqc.png" group-title="ZEE5 LIVE",Unite8 Sports 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://watch.tataplay.com/
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://uplink.lazyspace.online/unite8/public/license/1782246600/LdQHMz2KopjgbRkD/ts502/keys.json
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_type=live
+https://falcon-en-conn.zee5.com/hls/live/2125522/NOR-vs-FRA-27-con_ENG/index-connected.m3u8?hdnts=st=1782496913~exp=1782511313~acl=/hls/live/2125522/NOR-vs-FRA-27-con_ENG/index-connected.m3u8*~id=0-1-6z5974933_4F5A716C-63E8-4CF4-B6A4-28DF87F42840~hmac=a5babbdc739f353c8886dbe9a7ee21ef0c2d86927d0f0bbded5b98c53730398f&req_id=f05fb09a-fcb8-4147-af6a-75be2140b4c6
+
+#EXTINF:-1 tvg-id="skysportsaction.uk" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports Action FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=280
+#EXTINF:-1 tvg-id="skysportscricket.uk" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports Cricket FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=281
+#EXTINF:-1 tvg-id="skysportsf1.uk" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports F1 FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=282
+#EXTINF:-1 tvg-id="skysportsfootball.uk" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports Football FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=308
+#EXTINF:-1 tvg-id="skysportsgolf.uk" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports Golf FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=283
+#EXTINF:-1 tvg-id="skysportsmainevent.uk" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports Main Event FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=284
+#EXTINF:-1 tvg-id="skysportsmix.uk" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports Mix FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=32489
+#EXTINF:-1 tvg-id="skysportsnews.uk" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports News FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=285
+#EXTINF:-1 tvg-id="skysportspremierleague.uk" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports Premier League FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=286
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports Racing FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=132131
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports Tennis FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=132530
+#EXTINF:-1 tvg-id="skysportsarena.uk" tvg-logo="" group-title="WORLD TV 2",SP: Sky Sports+ FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=36132
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="WORLD TV 2",SP: Sony Liv FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=128699
+#EXTINF:-1 tvg-id="81" tvg-logo="" group-title="WORLD TV 2",SP: Sony Sports 1 FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=289
+#EXTINF:-1 tvg-id="462" tvg-logo="" group-title="WORLD TV 2",SP: Sony Sports 2 FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=290
+#EXTINF:-1 tvg-id="464" tvg-logo="" group-title="WORLD TV 2",SP: Sony Sports 3 FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=291
+#EXTINF:-1 tvg-id="914" tvg-logo="" group-title="WORLD TV 2",SP: Sony Sports 4 FHD Telugu
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=105349
+#EXTINF:-1 tvg-id="35" tvg-logo="" group-title="WORLD TV 2",SP: Sony Sports 5 FHD
+https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=105350
