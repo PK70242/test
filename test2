@@ -1,55 +1,11 @@
-#extm3u
-
-#EXTINF:-1 tvg-name="Animal Planet HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Animal%20Planet%20HD.jpg",Animal Planet HD
-https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
-
-#EXTINF:-1 tvg-name="Discovery HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Discovery%20HD.jpg",Discovery HD
-https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
-
-
-#EXTINF:-1 tvg-name="Discovery Kids" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Discovery%20Kids.png",Discovery Kids
-https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8
-
-#EXTINF:-1 tvg-name="Pogo" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Pogo.png",Pogo
-https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8
-
-#EXTINF:-1 tvg-name="Sony Entertainment Television HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Sony%20Entertainment%20Television.jpg",Sony Entertainment Television HD
-http://38.96.178.205/SONYHD/index.m3u8
-
-
-#EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Sony%20Max%202.png",Sony Max 2
-https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
-
-
-#EXTINF:-1 tvg-name="Sony MAX HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/SONY_MAX_Logo.png",Sony MAX HD
-https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
-
-
-#EXTINF:-1 tvg-name="Sony SAB HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Sony%20SAB%20HD.png",Sony SAB HD
-https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
-
-
-#EXTINF:-1 tvg-name="Sony YAY" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Sony%20Yay.png",Sony YAY
-https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
-
-
-#EXTINF:-1 tvg-name="Star Gold HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/StarGold%20HD.jpg" ,Star Gold HD
-https://livetv.shamon-cable.net:8443/StarGold/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-name="T Sports HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/T%20Sports.png",T Sports HD
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-
-#EXTINF:-1 tvg-name="Zee Action" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Zee%20Action.png",Zee Action
-http://103.175.73.12:8080/live/270/270_0.m3u8
-
-#EXTINF:-1 tvg-name="Zee Cinema HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Zee%20Cinema%20HD.png",Zee Cinema HD
-https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
-
-
-#EXTINF:-1 tvg-name="Zee TV HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Zee%20TV.png",Zee TV HD
-https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
-
-
-
-#EXTINF:-1 tvg-name="Zing" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/ZING.png",Zing
-https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m_720/index.m3u8
+#EXTM3U
+#EXTINF:-1 tvg-id="pishow-10" group-title="PiSHOW OTT",PiSHOW 10
+https://cdn.pishow.tv/ott/live/10/master.m3u8
+#EXTINF:-1 tvg-id="pishow-11" group-title="PiSHOW OTT",PiSHOW 11
+https://cdn.pishow.tv/ott/live/11/master.m3u8
+#EXTINF:-1 tvg-id="pishow-12" group-title="PiSHOW OTT",PiSHOW 12
+https://cdn.pishow.tv/ott/live/12/master.m3u8
+#EXTINF:-1 tvg-id="pishow-13" group-title="PiSHOW OTT",PiSHOW 13
+https://cdn.pishow.tv/ott/live/13/master.m3u8
+#EXTINF:-1 tvg-id="pishow-14" group-title="PiSHOW OTT",PiSHOW 14
+https://cdn.pishow.tv/ott/live/14/master.m3u8
