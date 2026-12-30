@@ -1,3 +1,5 @@
-#EXTM3U
-#EXTINF:-1, doomsday
+#EXTINF:-1 tvg-name="Pornhub Video" group-title="Adult",Pornhub Video1
 https://de.pornhub.org/view_video.php?viewkey=6b2623a955d4d
+
+#EXTINF:-1 tvg-name="Pornhub Video" group-title="Adult",Pornhub Video2
+https://de.pornhub.org/view_video.php?viewkey=6b1c423236809
