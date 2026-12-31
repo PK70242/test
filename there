@@ -384,6 +384,17 @@ https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playli
 #EXTINF:-1 tvg-id="ShemarooFilmiGaane.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/0d5b07555b2d4415aa9f145273095ed7.png" group-title="Movies;Music",Shemaroo Filmi Gaane (1080p)
 https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
 
+#EXTM3U
+#EXTINF:0 tvg-country="IN" tvg-logo="" group-title="",Star Movies HD (1080p)
+https://livetv.shamon-cable.net:8443/Star-Movies/index.m3u8?checkedby:iptvcat.net
+
+#EXTM3U
+#EXTINF:0 tvg-country="IN" tvg-logo="https://logo.m3uassets.com/starmoviesselect.png" group-title="",Star Movies Select ()
+https://p4kp.rjmbts.workers.dev/353.m3u8?checkedby:iptvcat.net
+
+#EXTM3U
+#EXTINF:0 tvg-country="IN" tvg-logo="https://logo.m3uassets.com/starmoviesselect.png" group-title="",Star Movies ()
+https://p4kp.rjmbts.workers.dev/349.m3u8?checkedby:iptvcat.net
 
 
 
@@ -429,24 +440,24 @@ https://linear-1023.frequency.stream/dist/rakuten-uk/1023/hls/master/playlist.m3
 https://amg02451-c3-amg02451c1-tclideo-na-4296.playouts.now.amagi.tv/playlist/amg02451-c3entertainmentinc-thethreestooges-tclideona/playlist.m3u8?device[did]=REPLACE_ME&device[dnt]=REPLACE_ME&gender=REPLACE_ME&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&url=REPLACE_ME&genre=REPLACE_ME&ic=REPLACE_ME&us_privacy=REPLACE_ME&gdpr=REPLACE_ME&gdpr_consent=REPLACE_ME&coppa=0&schain=REPLACE_ME&ifa_type=REPLACEME&device_make=REPLACE_ME&device_model=REPLACE_ME
 
 
-#EXTINF:-1, Always Funny
+Always Funny
 https://s1host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config2/dist/localnow/12/hls/master/playlist.m3u8?ads.cdnhost=s1host5.localnow.api.cms.amdvids.com&ads.playbackid=5EEC076F-D640-49C0-A621-09A30D247889&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=5EEC076F-D640-49C0-A621-09A30D247889&ads.n4=content_name&ads.v4=Always%20Funny&ads.n21=network_name&ads.v21=afv-family&ads.n22=channel_title&ads.v22=Always%20Funny&ads.n23=content_custom_2_param&ads.v23=AMDB013561&ads.n24=device_type&ads.v24=&ads.n25=pos&ads.v25=midroll&ads.n26=channel_ext_id&ads.v26=5f5951e3959fe100171ef9b2&ads.n27=ifa_type&ads.v27=&ads.n28=gpp_sid&ads.v28=&ads.n29=content_type&ads.v29=channel&ads.n30=ua&ads.v30=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n31=content_provider&ads.v31=afv-family&ads.n32=channel_genre&ads.v32=Comedy&ads.n33=device_model&ads.v33=&ads.n34=h&ads.v34=1080&ads.n35=channel_company_id&ads.v35=AMDP500558&ads.n36=url&ads.v36=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n37=app_store_url&ads.v37=&ads.n38=dnt&ads.v38=&ads.n39=channel_id&ads.v39=5EEC076F-D640-49C0-A621-09A30D247889&ads.n40=us_privacy&ads.v40=1NYY&ads.n41=w&ads.v41=1920&ads.n42=content_producer_name&ads.v42=Hollywood%20Licensing%20LLC&ads.n43=app_name&ads.v43=&ads.n44=did&ads.v44=&ads.n45=cust_devicename&ads.v45=desktop_web&ads.n46=channel_brand_id&ads.v46=AMDB013561&ads.n47=channel_name&ads.v47=Always%20Funny&ads.n48=ip&ads.v48=187.14.239.54&ads.n49=content_custom_3_param&ads.v49=channel&ads.n50=device_make&ads.v50=&ads.n51=app_version&ads.v51=0.0.0&ads.n52=app_bundle&ads.v52=&ads.n53=content_livestream&ads.v53=1&ads.n54=channel_rating&ads.v54=TV-PG&ads.n55=gpp&ads.v55=&ads.n56=channel_corp&ads.v56=Hollywood%20Licensing%20LLC&ads.n57=content_custom_1_param&ads.v57=5EEC076F-D640-49C0-A621-09A30D247889&ads.n58=channel_language&ads.v58=en
 
 
-#EXTINF:-1, Drone TV
+Drone TV
 https://c5c391eb5d6c43019e76edc4ea5c726b.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/LocalNow_DroneTV/playlist.m3u8?ads.ip=187.14.239.54&ads.coppa=0&ads.device_type=&ads.cust_devicename=&ads.wurl_name=DroneTV&ads.channel_brand_id=AMDB012798&ads.us_privacy=1YNY&ads.wurl_channel=1072&ads.app_bundle=&ads.content_id=5B906B36-29CB-441B-ADCD-921E22A67BDD&ads.channel_corp=Air%20Vuz%20LLC&ads.channel_ext_id=627bff101985ad459d0e3c22&ads.app_name=&ads.app_store_url=&ads.did=&ads.ifa_type=&ads.content_title=5B906B36-29CB-441B-ADCD-921E22A67BDD&ads.device_make=&ads.content_genre=Technology&ads.channel_company_id=AMDP500408&ads.device_model=&ads.ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.dnt=&ads.content_provider=drone-tv&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&width=1920&app_version=0.0.0&device_devicetype=desktop_web&height=1080
 
-#EXTINF:-1, Fail Army
+Fail Army
 
 https://s4host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config5/dist/localnow/295/hls/master/playlist.m3u8?ads.cdnhost=s4host5.localnow.api.cms.amdvids.com&ads.playbackid=27B297E5-83A0-457F-B9EC-33C5A020F040&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=27B297E5-83A0-457F-B9EC-33C5A020F040&ads.n4=content_name&ads.v4=EPG%20%7C%20FailArmy&ads.n21=channel_brand_id&ads.v21=AMDB012769&ads.n22=channel_language&ads.v22=en&ads.n23=app_version&ads.v23=0.0.0&ads.n24=did&ads.v24=&ads.n25=network_name&ads.v25=fail-army&ads.n26=channel_title&ads.v26=EPG%20%20FailArmy&ads.n27=content_custom_1_param&ads.v27=27B297E5-83A0-457F-B9EC-33C5A020F040&ads.n28=channel_rating&ads.v28=TV-PG&ads.n29=w&ads.v29=1920&ads.n30=content_type&ads.v30=channel&ads.n31=app_name&ads.v31=&ads.n32=ip&ads.v32=187.14.239.54&ads.n33=channel_corp&ads.v33=JukinMedia%20INC&ads.n34=content_custom_2_param&ads.v34=AMDB012769&ads.n35=content_producer_name&ads.v35=JukinMedia%20INC&ads.n36=content_custom_3_param&ads.v36=channel&ads.n37=gpp&ads.v37=&ads.n38=app_store_url&ads.v38=&ads.n39=cust_devicename&ads.v39=desktop_web&ads.n40=channel_name&ads.v40=EPG%20%20FailArmy&ads.n41=app_bundle&ads.v41=&ads.n42=channel_id&ads.v42=27B297E5-83A0-457F-B9EC-33C5A020F040&ads.n43=pos&ads.v43=midroll&ads.n44=content_provider&ads.v44=fail-army&ads.n45=ua&ads.v45=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n46=channel_ext_id&ads.v46=62740037e46279618f2b5933&ads.n47=dnt&ads.v47=&ads.n48=gpp_sid&ads.v48=&ads.n49=channel_company_id&ads.v49=AMDP500402&ads.n50=h&ads.v50=1080&ads.n51=device_type&ads.v51=&ads.n52=ifa_type&ads.v52=&ads.n53=content_livestream&ads.v53=1&ads.n54=us_privacy&ads.v54=1NYY&ads.n55=device_model&ads.v55=&ads.n56=channel_genre&ads.v56=Comedy&ads.n57=url&ads.v57=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n58=device_make&ads.v58=
 
-T#EXTINF:-1, NA Wrestling
+TNA Wrestling
 https://s5host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config7/playlist.m3u8?ads.cdnhost=s5host5.localnow.api.cms.amdvids.com&ads.playbackid=C2C6DDAF-C202-44A1-AE9E-FEA0666F20DC&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=C2C6DDAF-C202-44A1-AE9E-FEA0666F20DC&ads.n4=content_name&ads.v4=EPG%20%7C%20TNA%20Wrestling&ads.n21=app_bundle&ads.v21=&ads.n22=channel_language&ads.v22=en&ads.n23=content_livestream&ads.v23=1&ads.n24=content_custom_2_param&ads.v24=AMDB013265&ads.n25=channel_brand_id&ads.v25=AMDB013265&ads.n26=network_name&ads.v26=impact-wrestling&ads.n27=did&ads.v27=&ads.n28=ip&ads.v28=187.14.239.54&ads.n29=url&ads.v29=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n30=us_privacy&ads.v30=1NYY&ads.n31=h&ads.v31=1080&ads.n32=ua&ads.v32=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n33=channel_id&ads.v33=C2C6DDAF-C202-44A1-AE9E-FEA0666F20DC&ads.n34=device_model&ads.v34=&ads.n35=pos&ads.v35=midroll&ads.n36=dnt&ads.v36=&ads.n37=content_producer_name&ads.v37=Anthem%20Wrestling%20Exhibitions%20LLC&ads.n38=content_custom_1_param&ads.v38=C2C6DDAF-C202-44A1-AE9E-FEA0666F20DC&ads.n39=gpp_sid&ads.v39=&ads.n40=app_version&ads.v40=0.0.0&ads.n41=channel_ext_id&ads.v41=60419f9b80981542903f4552&ads.n42=channel_name&ads.v42=EPG%20%20TNA%20Wrestling&ads.n43=app_name&ads.v43=&ads.n44=device_make&ads.v44=&ads.n45=device_type&ads.v45=&ads.n46=cust_devicename&ads.v46=desktop_web&ads.n47=content_provider&ads.v47=impact-wrestling&ads.n48=content_type&ads.v48=channel&ads.n49=channel_genre&ads.v49=Sports&ads.n50=channel_company_id&ads.v50=AMDP500125&ads.n51=gpp&ads.v51=&ads.n52=w&ads.v52=1920&ads.n53=channel_corp&ads.v53=Anthem%20Wrestling%20Exhibitions%20LLC&ads.n54=channel_rating&ads.v54=TV-PG&ads.n55=ifa_type&ads.v55=&ads.n56=app_store_url&ads.v56=&ads.n57=content_custom_3_param&ads.v57=channel&ads.n58=channel_title&ads.v58=EPG%20%20TNA%20Wrestling
 
-#EXTINF:-1, Wipeout Extra
+Wipeout Extra
 https://s7host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config9/playlist.m3u8?ads.cdnhost=s7host5.localnow.api.cms.amdvids.com&ads.playbackid=42903FD3-42A2-4352-A2F2-293575CA4C4F&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=42903FD3-42A2-4352-A2F2-293575CA4C4F&ads.n4=content_name&ads.v4=Wipeout%20Extra%3A%20powered%20by%20Banijay&ads.n21=channel_company_id&ads.v21=AMDP500504&ads.n22=content_custom_3_param&ads.v22=channel&ads.n23=did&ads.v23=&ads.n24=channel_name&ads.v24=Wipeout%20Extra%3A%20powered%20by%20Banijay&ads.n25=dnt&ads.v25=&ads.n26=channel_corp&ads.v26=Banijay%20Rights%20LTD&ads.n27=w&ads.v27=1920&ads.n28=us_privacy&ads.v28=1NYY&ads.n29=app_store_url&ads.v29=&ads.n30=app_name&ads.v30=&ads.n31=ua&ads.v31=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n32=channel_id&ads.v32=42903FD3-42A2-4352-A2F2-293575CA4C4F&ads.n33=app_bundle&ads.v33=&ads.n34=ip&ads.v34=187.14.239.54&ads.n35=channel_rating&ads.v35=TV-PG&ads.n36=channel_brand_id&ads.v36=AMDB013294&ads.n37=app_version&ads.v37=0.0.0&ads.n38=content_livestream&ads.v38=1&ads.n39=ifa_type&ads.v39=&ads.n40=content_custom_1_param&ads.v40=42903FD3-42A2-4352-A2F2-293575CA4C4F&ads.n41=content_custom_2_param&ads.v41=AMDB013294&ads.n42=channel_ext_id&ads.v42=&ads.n43=content_type&ads.v43=channel&ads.n44=channel_genre&ads.v44=Game%20Show&ads.n45=url&ads.v45=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n46=channel_title&ads.v46=Wipeout%20Extra%3A%20powered%20by%20Banijay&ads.n47=channel_language&ads.v47=en&ads.n48=device_type&ads.v48=&ads.n49=gpp&ads.v49=&ads.n50=gpp_sid&ads.v50=&ads.n51=device_make&ads.v51=&ads.n52=network_name&ads.v52=wipeout-extra-powered-by-banijay&ads.n53=h&ads.v53=1080&ads.n54=device_model&ads.v54=&ads.n55=content_producer_name&ads.v55=Banijay%20Rights%20LTD&ads.n56=cust_devicename&ads.v56=desktop_web&ads.n57=pos&ads.v57=midroll&ads.n58=content_provider&ads.v58=wipeout-extra-powered-by-banijay
 
-#EXTINF:-1, World Poker tour
+World Poker tour
 https://s3host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config4/scheduler/scheduleMaster/95.m3u8?ads.cdnhost=s3host4.localnow.api.cms.amdvids.com&ads.playbackid=9C74C2C7-6B77-4AFD-A514-4EF082394381&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=9C74C2C7-6B77-4AFD-A514-4EF082394381&ads.n4=content_name&ads.v4=EPG%20%7C%20World%20Poker%20Tour&ads.n21=ip&ads.v21=187.14.239.54&ads.n22=device_type&ads.v22=&ads.n23=content_provider&ads.v23=world-poker-tour&ads.n24=channel_brand_id&ads.v24=AMDB012133&ads.n25=app_store_url&ads.v25=&ads.n26=channel_title&ads.v26=EPG%20%20World%20Poker%20Tour&ads.n27=channel_language&ads.v27=en&ads.n28=content_producer_name&ads.v28=WPT%20Enterprises%20INC&ads.n29=app_bundle&ads.v29=&ads.n30=content_type&ads.v30=channel&ads.n31=channel_ext_id&ads.v31=5f734a4a0a6064513436ac12&ads.n32=device_model&ads.v32=&ads.n33=gpp&ads.v33=&ads.n34=channel_name&ads.v34=EPG%20%20World%20Poker%20Tour&ads.n35=dnt&ads.v35=&ads.n36=did&ads.v36=&ads.n37=channel_corp&ads.v37=WPT%20Enterprises%20INC&ads.n38=content_custom_3_param&ads.v38=channel&ads.n39=url&ads.v39=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n40=ua&ads.v40=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n41=pos&ads.v41=midroll&ads.n42=gpp_sid&ads.v42=&ads.n43=w&ads.v43=1920&ads.n44=content_livestream&ads.v44=1&ads.n45=channel_rating&ads.v45=TV-PG&ads.n46=channel_genre&ads.v46=Gaming&ads.n47=channel_company_id&ads.v47=AMDP500162&ads.n48=app_name&ads.v48=&ads.n49=app_version&ads.v49=0.0.0&ads.n50=channel_id&ads.v50=9C74C2C7-6B77-4AFD-A514-4EF082394381&ads.n51=content_custom_1_param&ads.v51=9C74C2C7-6B77-4AFD-A514-4EF082394381&ads.n52=us_privacy&ads.v52=1NYY&ads.n53=device_make&ads.v53=&ads.n54=network_name&ads.v54=world-poker-tour&ads.n55=cust_devicename&ads.v55=desktop_web&ads.n56=content_custom_2_param&ads.v56=AMDB012133&ads.n57=ifa_type&ads.v57=&ads.n58=h&ads.v58=1080
 
 #EXTINF:-1,Zee Bollymovies (Australia)
@@ -455,219 +466,127 @@ https://amg17931-zee-amg17931c8-samsung-au-8871.playouts.now.amagi.tv/playlist.m
 https://amg17931-zee-amg17931c5-samsung-au-8873.playouts.now.amagi.tv/playlist.m3u8
 
 
-#EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD (5)
-http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
-
-#EXTINF:-1 tvg-id="d2152bbb-64e0-4822-826b-60853ca1d056" tvg-name="WOF 1" tvg-logo="https://s3.aynaott.com/storage/1a580ee2636a0c4761e623bc131ba7a6" group-title="Sports",WOF 1
-https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
-
-#EXTINF:-1 tvg-id="6d75259a-cecb-4905-8146-358ec6938c62" tvg-name="Bahrain Sports 1" tvg-logo="https://s3.aynaott.com/storage/f55bea3263be1af187fe1122e4f44142" group-title="Sports",Bahrain Sports 1
-https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
-
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Cricket" tvg-name="South Africa W vs India W" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg",Willow 2
-http://193.47.62.41/hls/MUUUAA.m3u8
-
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Cricket" tvg-name="Australia vs New Zealand" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg",TNT1
-http://193.47.62.41/hls/A333Q.m3u8
-
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="India",Star Sports Khel (1080p)
-http://103.175.73.12:8080/live/151/151_0.m3u8
 
 
 
+#EXTM3U
+#EXTINF:-1,Star Gold HD
+https://delta45tatasky.akamaized.net/out/i/1633.mpd
+#EXTINF:-1,REPUBLIC TV
+https://vg-republictataplay.akamaized.net/v1/dash/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-380287/index.mpd
+#EXTINF:-1,35mm
+https://cable63tataplay.akamaized.net/live6/35mm/index.mpd
+#EXTINF:-1,In24 News
+https://cable62tataplay.akamaized.net/in24news/in24news/index.mpd
+#EXTINF:-1,Vande Bharat News
+https://cable60tataplay.akamaized.net/vandebharat/vandebharat/index.mpd
+#EXTINF:-1,Media9
+https://delta45tatasky.akamaized.net/out/i/1445.mpd
+#EXTINF:-1,Haryana Beats
+https://delta45tatasky.akamaized.net/out/i/1201.mpd
+#EXTINF:-1,,7x Punjabi
+https://delta45tatasky.akamaized.net/out/i/1331.mpd
+#EXTINF:-1,Fateh TV
+https://delta45tatasky.akamaized.net/out/i/1147.mpd
+#EXTINF:-1,Garv Gurbani
+https://delta45tatasky.akamaized.net/out/i/1155.mpd
+#EXTINF:-1,In Goa 24x7
+https://delta45tatasky.akamaized.net/out/i/1175.mpd
+#EXTINF:-1,Tata Play Toons+
+https://delta14tatasky.akamaized.net/out/i/7253194.mpd
+#EXTINF:-1,Tata Play Toons+
+https://delta13tatasky.akamaized.net/out/i/5615195.mpd
+#EXTINF:-1,Tata Play Toons+
+https://delta13tatasky.akamaized.net/out/i/5616001.mpd
+#EXTINF:-1,Mahakaleshwar Temple, Ujjain
+https://delta45tatasky.akamaized.net/out/i/1299.mpd
+#EXTINF:-1,Live Patna Sahib Patna
+https://delta45tatasky.akamaized.net/out/i/496.mpd
+#EXTINF:-1,Live Sri Naga Sai Mandir Coimbatore
+https://delta45tatasky.akamaized.net/out/i/1347.mpd
+#EXTINF:-1,Shri ISKCON Girgaon, Mumbai
+https://delta45tatasky.akamaized.net/out/i/910.mpd
+#EXTINF:-1,Shri Ganga Aarti, Varanasi
+https://delta45tatasky.akamaized.net/out/i/905.mpd
+#EXTINF:-1,Shree Ichchhapuran Balaji Mandir
+https://delta45tatasky.akamaized.net/out/i/1412.mpd
+#EXTINF:-1,Somnath Temple
+https://delta45tatasky.akamaized.net/out/i/722.mpd
+#EXTINF:-1,Shirdi Sai Baba
+https://delta45tatasky.akamaized.net/out/i/554.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zbioskop.png" group-title="INDIA TV",Zee Bioskop
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/zeebioskop/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zeechinema.png" group-title="INDIA TV",Zee Chinema
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/zeecinema.m3u8
-#EXTINF:-1 group-title="INDIA TV" tvg-id="Zee Bioskop" tvg-url="mmm" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zeebolly.png",zee bollywood
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/zeebolly.m3u8
-#EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zeebangla.png",Zee Bangla
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ZeeAction2.png" group-title="INDIA TV",Zee Action
+
+#extm3u
+
+#EXTINF:-1 tvg-name="Animal Planet HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Animal%20Planet%20HD.jpg",Animal Planet HD
+https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
+
+#EXTINF:-1 tvg-name="Discovery HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Discovery%20HD.jpg",Discovery HD
+https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
+
+
+#EXTINF:-1 tvg-name="Discovery Kids" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Discovery%20Kids.png",Discovery Kids
+https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8
+
+#EXTINF:-1 tvg-name="Pogo" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Pogo.png",Pogo
+https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8
+
+#EXTINF:-1 tvg-name="Sony Entertainment Television HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Sony%20Entertainment%20Television.jpg",Sony Entertainment Television HD
+http://38.96.178.205/SONYHD/index.m3u8
+
+
+#EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Sony%20Max%202.png",Sony Max 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
+
+
+#EXTINF:-1 tvg-name="Sony MAX HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/SONY_MAX_Logo.png",Sony MAX HD
+https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
+
+
+#EXTINF:-1 tvg-name="Sony SAB HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Sony%20SAB%20HD.png",Sony SAB HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
+
+
+#EXTINF:-1 tvg-name="Sony YAY" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Sony%20Yay.png",Sony YAY
+https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
+
+
+#EXTINF:-1 tvg-name="Star Gold HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/StarGold%20HD.jpg" ,Star Gold HD
+https://livetv.shamon-cable.net:8443/StarGold/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-name="T Sports HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/T%20Sports.png",T Sports HD
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+
+#EXTINF:-1 tvg-name="Zee Action" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Zee%20Action.png",Zee Action
 http://103.175.73.12:8080/live/270/270_0.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ZeeTV.png" group-title="INDIA TV",Zee TV HD
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/zeetv.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ZeeNews.png" group-title="INDIA TV",Zee News 
-https://dknttpxmr0dwf.cloudfront.net/index_2.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Zee24.png" group-title="INDIA TV",Zee 24 Ghanta
-https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8
-#EXTINF:-1 tvg-id="&TV HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/dantv.png" group-title="INDIA TV",&TV HD
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dantv.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/danpic.png" group-title="INDIA TV",&PICTURES HD
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/danpic.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ZeeAnmol.png" group-title="INDIA TV",Zee Anmol TV
-http://103.175.73.12:8080/live/256/256_0.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/AnmolCinema.png" group-title="INDIA TV",Anmol Cinema (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://103.175.73.12:8080/live/271/271_0.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/AnmolCinema2.png" group-title="INDIA TV",Anmol Cinema 2 (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://103.175.73.12:8080/live/257/257_0.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/SonyMax.png" group-title="INDIA TV",Sony Max (720p)
-https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/MBCBollywood.png" group-title="INDIA TV",MBC Bollywood (1080p) [Geo-blocked]
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/TheMovieClub.png" group-title="INDIA TV",The Movie Club 
-https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/TheMovieClub.png" group-title="INDIA TV",The Movie Club +2
-https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/StarBharat.png" group-title="INDIA TV",Star Bharat (576p)
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/StarPlus.png" group-title="INDIA TV",StarPlus (576p)
-https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/B4UMovies.png" group-title="INDIA TV",B4U Movies (1080p)
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/H9QPUTMHUAMY5Y/6569/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/B4UKadak.png" group-title="INDIA TV",B4U Kadak (1080p)
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/b4uKadak.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/eurosport.png" group-title="INDIA TV",Euro Sports
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosports.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/willsport.png" group-title="INDIA TV",Willow Cricket 
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/willsports.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ddsports.png" group-title="INDIA TV",DD Sports
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/tracesports.png" group-title="INDIA TV",Trace Sports
-https://lightning-tracesport-samsungau.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/asports.png" group-title="INDIA TV",A Sports
-#https://cdn-6.pishow.tv/live/13/master.m3u8
-https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/sonysports.png" group-title="INDIA TV",Sony Sports 1
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/sonysport.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/sonysports2.png" group-title="INDIA TV",Sony Sports 2
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/sonysport2.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/starsports.png" group-title="INDIA TV",Star Sports 1
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/starsports.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/starsports2.png" group-title="INDIA TV",Star Sports 2
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/starsport2.m3u8
-#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/sonykids.png" group-title="INDIA TV",Sony YAY HD
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/sonykids.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EpicBharat.png" group-title="INDIA TV",Epic Bharat (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/471/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EpicBharat.png" group-title="INDIA TV",Epic Bharat Digital (1080p)
-https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EPIKcrime.png" group-title="INDIA TV",Epic Crimes (1080p)
-https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EPICkids.png" group-title="INDIA TV",Epic Kids Digital (1080p)
-https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EPIKmusic.png" group-title="INDIA TV",Epic Music (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/469/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EPIKmusic.png" group-title="INDIA TV",Epic Music Digital (1080p)
-https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EPICTV.png" group-title="INDIA TV",Epic TV Digital (1080p)
-https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooTV.png" group-title="INDIA TV",Shemaroo TV
-https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooJosh.png" group-title="INDIA TV",Shemaroo Josh (720p)
-https://cdn.pishow.tv/ott/live/337/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooMarathi.png" group-title="INDIA TV",Shemaroo Marathi Bana (720p)
-https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooUmang.png" group-title="INDIA TV",Shemaroo Umang (720p)
-https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooFilm.png" group-title="INDIA TV",Shemaroo Film music (720p)
-https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
-#EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/bigtv.png",Big TV HD
-https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
-#EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/asianet.png",Asianet Movies HD
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/asianet.m3u8
-#EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/asianetmid.png",Asianet Middle HD
-https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8
-#EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/amirta.png",Amrita TV HD
-https://ddash74r36xqp.cloudfront.net/master.m3u8
-#EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/24news.png",24 News HD
-https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
-#EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/anandtv.png",Anand TV HD
-https://live.legitpro.co.in/anandtv/index.m3u8
-#EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Deshi.png",Deshi TV (720p)
-https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Ananda.png" group-title="INDIA TV",Ananda TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Nexus.png" group-title="INDIA TV",Nexus TV (576p)
-https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Ekushey.png" group-title="INDIA TV",Ekushey ETV TV HD
-https://ekusheyserver.com/etvlivesn.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/StarJalsha.png" group-title="INDIA TV",Star Jalsha HD
-http://premiumtvs.space/live/YqXTywueEV/damp2purchase/198.ts
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Boishakhi.png" group-title="INDIA TV",Boishakhi TV
-https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Chattogram.png" group-title="INDIA TV",BTV Chattogram
-https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Bijoy.png" group-title="INDIA TV",Bijoy TV
-https://stream.ottplus.live/live/bijoy_tv_abr/live/bijoy_tv_720/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/bigtv.png" group-title="INDIA TV",Ekhon TV
-https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/N-TV.png" group-title="INDIA TV",N TV HD
-https://tvsen5.aynaott.com/xV4jEKf3D9zc/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Global.png" group-title="INDIA TV",Global TV
-https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Pardesi.png" group-title="INDIA TV",Pardesi TV
-http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Bhojpuri.png" group-title="INDIA TV",Bhojpuri Cinema
-https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/SA-TV.png" group-title="INDIA TV",SA TV
-https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Actionb.png" group-title="INDIA TV",Action Bollywood Movies
-https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Mohona.png" group-title="INDIA TV",Mohona TV
-https://stream.ottplus.live/live/mohona_tv_abr/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Odia.png" group-title="INDIA TV",Odia TV
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/DDNews.png" group-title="INDIA TV",DD News 
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/NewsNation.png" group-title="INDIA TV",News Nation
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/9Bharat.png" group-title="INDIA TV",Tv 9 Bharat 
-https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/pub-iotv9hinjzgtpe/live_360p/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/AngelTV.png" group-title="INDIA TV",Angel TV
-https://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/PTCMusic.png" group-title="INDIA TV",PTC Music (720p)
-https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/PTCPunjabi2.png" group-title="INDIA TV",PTC Punjabi (1080p)
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/PTCPunjabi.png" group-title="INDIA TV",PTC Punjabi Gold (1080p)
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/GreenGold.png" group-title="INDIA TV",Green Gold TV
-https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/AmarBangla.png" group-title="INDIA TV",Amar Bangla
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/10Bangla.png" group-title="INDIA TV",Enter 10 Bangla
-https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/BanglaMovies.png" group-title="INDIA TV",Bangla Movies 
-https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Goldmines.png" group-title="INDIA TV",Goldmines Bollywood 
-http://103.175.73.12:8080/live/52/52_0.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Goldmines.png" group-title="INDIA TV",Goldmines 2 (576p)
-https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Goldmines.png" group-title="INDIA TV",Goldmines Action (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/584/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Goldmines.png" group-title="INDIA TV",Good News Today (1080p)
-https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/DDIndia.png" group-title="INDIA TV",DD India (1080p)
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/SonyKAL.png" group-title="INDIA TV",Sony KAL Hindi (1080p)
-https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/NDTVIndia.png" group-title="INDIA TV",NDTV India (480p) [Not 24/7]
-https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/News18Bangla.png" group-title="INDIA TV",News18 Bangla (1080p)
-https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/News18India.png" group-title="INDIA TV",News18 India (1080p)
-https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/AwaazIndia.png" group-title="INDIA TV",Awaaz India TV (720p) [Not 24/7]
-https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/IndiaDaily.png" group-title="INDIA TV",India Daily Live (1080p)
-https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL/images/LOGO_HD/image.png" group-title="INDIA TV",Dangal TV (720p)
-https://live-dangal.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png" group-title="INDIA TV",Gyandarshan (720p)
-https://cdn.pishow.tv/ott/live/14/master.m3u8
+
+#EXTINF:-1 tvg-name="Zee Cinema HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Zee%20Cinema%20HD.png",Zee Cinema HD
+https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+
+
+#EXTINF:-1 tvg-name="Zee TV HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Zee%20TV.png",Zee TV HD
+https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
+
+
+
+#EXTINF:-1 tvg-name="Zing" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/ZING.png",Zing
+https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m_720/index.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-name="Ten",Ten sports
+https://live.msnetworks.net/ten-sports/720p.m3u8
+
+#EXTINF:-1 tvg-name="A sports",A sports
+https://live.msnetworks.net/a-sports/720p.m3u8
