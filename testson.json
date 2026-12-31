@@ -1,23 +1,24 @@
 {
-  "name": "TNT Sports 1",
-  "url": "https://livetv954.me/export/webplayer.iframe.php?t=tvope&c=269484&lang=en&eid=821355689&lid=3093257&ci=403&si=18",
-  "group": "Sports"
-}
-
-{
-  "name": "Fox Sports 501 AU",
-  "url": "https://walterfile.lol/player.html?channel=fox-sports-501:au",
-  "group": "Sports"
-}
-
-{
-  "name": "TNT Sports 1 GB",
-  "url": "https://walterfile.lol/player.html?channel=tnt-sports-1:gb",
-  "group": "Sports"
-}
-
-{
-  "name": "Sky Sports2 NZ",
-  "https://walterfile.lol/player.html?channel=sky-sport-2:nz"
-  "group": "Sports"
+  "channels": [
+    {
+      "name": "TNT Sports 1",
+      "url": "https://livetv954.me/export/webplayer.iframe.php?t=tvope&c=269484&lang=en&eid=821355689&lid=3093257&ci=403&si=18",
+      "group": "Sports"
+    },
+    {
+      "name": "Fox Sports 501 AU",
+      "url": "https://walterfile.lol/player.html?channel=fox-sports-501:au",
+      "group": "Sports"
+    },
+    {
+      "name": "TNT Sports 1 GB",
+      "url": "https://walterfile.lol/player.html?channel=tnt-sports-1:gb",
+      "group": "Sports"
+    },
+    {
+      "name": "Sky Sports2 NZ",
+      "url": "https://walterfile.lol/player.html?channel=sky-sport-2:nz",
+      "group": "Sports"
+    }
+  ]
 }
