@@ -1,5 +1,9 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-name="Pornhub Video" group-title="Adult",Pornhub Video
+#EXTVLCOPT:http-referrer=https://de.pornhub.org/
+https://ev-h.phncdn.com/hls/c6541/videos/202612/19/73348345/720P_4000K_73348345.mp4/master.m3u8?validfrom=1798643617&validto=1798650817&ipa=1&hdl=-1&hash=nbC%2Fvo32uLCfUOQcXCyMtFtSaYY%3D
 
-https://xhamster.desi/videos/gali-me-aaj-chand-nikla-new-moon-arise-full-movie-xhhaLMn
+
 #EXTINF:-1 tvg-name="32:17" group-title="xHamster MILF",32:17
+https://xhamster.desi/videos/gali-me-aaj-chand-nikla-new-moon-arise-full-movie-xhhaLMn
